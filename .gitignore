@@ -1,0 +1,24 @@
+/scratch/*
+!/scratch/.gitkeep
+/build/
+/.venv/
+/docs/internal/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env*
+.codex/
+.gemini/
+AGENTS.override.md
+# Shared Claude Code files are tracked. Personal ones stay local.
+/.claude/*
+!/.claude/settings.json
+!/.claude/rules/
+!/.claude/skills/
+CLAUDE.local.md
+*.pem
+*.key
+*.p12
+*.pfx
+*.docx
+*.xlsx

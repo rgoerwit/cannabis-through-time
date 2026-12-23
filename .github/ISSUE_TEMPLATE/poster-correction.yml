@@ -1,0 +1,28 @@
+name: Poster addition or correction
+description: Suggest an event, finding, use, link, date or wording change.
+title: "Poster: "
+body:
+  - type: input
+    id: poster-version
+    attributes:
+      label: Poster version
+      description: Copy the version line under the title. For a working proof, include both the proof code and the “Based on” tag if shown.
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: Say what should change and where it appears, or where you would put it. Include the date and place.
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why it belongs
+      description: Say whether it was a turning point for the plant or its use, or what connection it explains that the poster leaves out. For a layout issue, say what was hard to read.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Evidence
+      description: Link the study, law, historical text or dated figures, if you have them. Say if you have only seen a summary.

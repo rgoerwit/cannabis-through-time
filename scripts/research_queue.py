@@ -1,0 +1,37 @@
+"""Show what research to do next. Uses only the Python standard library."""
+from collections import Counter
+from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
+
+from content import READ_DIRECTLY, Content, score, split, unregistered_background
+
+
+def main():
+    content = Content()
+    waiting = unregistered_background(content.sources)
+    print('Background files to register in data/sources.tsv:')
+    print('\n'.join(f'  {name}' for name in waiting) or '  none')
+
+    print('\nCandidates, highest score first (out of 24):')
+    open_rows = [row for row in content.candidates.values() if row['decision'] in {'Queue', 'Verify'}]
+    for row in sorted(open_rows, key=lambda row: (-score(row), row['id'])):
+        print(f"  {score(row):>2}  {row['decision']:<6}  {row['id']:<20} {row['question']}")
+
+    print('\nDraft entries that need a source read directly:')
+    for key, row in content.entries.items():
+        if row['status'] == 'draft':
+            print(f"  {key:<20} {row['evidence_note']}")
+    cited = {source for row in (*content.entries.values(), *content.relationships) for source in split(row['sources'])}
+    unread = sorted(key for key in cited if content.sources[key]['read_extent'] not in READ_DIRECTLY)
+    print(f"\nCited sources nobody has opened yet: {', '.join(unread) or 'none'}")
+
+    print('\nPoster entries by lane:')
+    counts = Counter(row['lane'] for row in content.entries.values() if row['placement'] != 'Register')
+    for key, lane in content.lanes.items():
+        print(f"  {counts[key]:>2}  {lane['printed_name']}")
+
+
+if __name__ == '__main__':
+    main()

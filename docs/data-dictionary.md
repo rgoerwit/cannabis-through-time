@@ -1,0 +1,69 @@
+# Data dictionary
+
+Tables are UTF-8 text with tabs between fields and one header row. Quotation marks are ordinary characters. Entry IDs join the chart tables, and source IDs join everything to `sources.tsv`. List fields use commas. `src/content.py` enforces the rules below.
+
+## Editing rules
+
+- One tab separates fields. A field cannot contain a tab or line break.
+- Every row needs as many fields as the header, so empty fields keep their tabs.
+- `sources` fields hold source IDs, never web addresses. Register the source first.
+- Tier 5 sources can appear in the research tables. They cannot support an entry or relationship.
+- `year` is for sorting. Put "c." and ranges in `date_label`.
+- Printed titles fit in about 28 characters. Set `print_title` in `map-layout.tsv` when the full title is longer.
+- Run `make research` to check every table. It reports the file and line at fault.
+
+## Research tables
+
+| File | Fields |
+| --- | --- |
+| `sources.tsv` | `id`; `tier` 1–5; `kind`; `title`; `locator`, a web address or a path in this repo; `read_extent` (Full, Partial, Abstract, Secondary, Unread); `read_date`; `notes` |
+| `candidates.tsv` | `id`; `proposal`; `lane`; `approx_date`; `lead_sources`; `question` to answer; `explains`, `gap`, `evidence`, `prominence`, each 0–3; `decision` (Queue, Verify, Promoted, Register, Reject); `rationale` |
+| `evidence-review.tsv` | `claim`; `assessment`; `reasoning`; `sources`. Corrections, conflicts and settled arguments. |
+| `adjacent-topic-review.tsv` | `id`; `decision` (Lineage or Archive); `cannabis_ids` it helps explain; `rationale`; `sources` |
+
+Tiers and scoring are explained in the [research guide](research-intake.md).
+
+## Chart tables
+
+**`entries.tsv`** holds one row for each event, finding, practice or population.
+
+| Field | Meaning |
+| --- | --- |
+| `id` | Short, permanent, lowercase name |
+| `title`, `summary` | Working title and a one-sentence explanation. The summary is not printed. |
+| `date_label`, `year` | The date readers see, and a whole number for sorting. BCE is negative. |
+| `lane`, `also_lane` | Main lane and an optional second one, by `lane_id` |
+| `placement` | Map, Card (lineage card only) or Register |
+| `box` | Cannabis for an event, finding or landrace; Cultivar; or Related for another organism or compound |
+| `chem_type` | I to V, or empty if no source gives it |
+| `breeder` | Person or firm credited. Required for a cultivar, even if it is "Unknown" or "Disputed." |
+| `lineage` | The lineage card, 1–9, named on its blue tab. The entry must appear on that card. |
+| `region`, `evidence_window` | Where it applies, and what the evidence covers or its as-of date |
+| `evidence_code` | G genetic, F fossil or archaeological, C chemical, D documentary, T trial or experiment, R reported by growers or sellers |
+| `status` | verified, reported or draft. Reported goes with evidence code R. |
+| `evidence_note`, `sources` | Limits of the claim, and source IDs |
+
+| File | Fields |
+| --- | --- |
+| `relationships.tsv` | `source_id`, `target_id`; `type` (Descent, Influence, Naming, Parallel, Proposed); for Descent only, `strength` (Strong, Reported, Disputed) and `role` (Parent, at most two for each cultivar, or Ancestor); `rank` among the target's inputs; `contribution`; `status`; `evidence_note`; `sources`. Record each pair once. |
+| `map-connectors.tsv` | `source_id`, `target_id`; `style`, either `Route` or `Letter A` through `Letter Z` |
+| `map-layout.tsv` | Optional overrides: `slot` 0–2 for the card row; `x` 0–1 across the band; `highlight` yes; `print_title`; `print_note`; `turning_point`, the short label for the numbered row. Leave a field empty to use the default. A card with letters prints them in place of its note. A cultivar prints its type and breeder. |
+| `lineages.tsv` | `panel` 1–9; `title`; `main_types` and `also_types`, such as `I, II`; `type_note`; `status`; `evidence_note`; `sources` |
+| `lineage-rows.tsv` | `panel`; `row`; `strand` heading; `sequence`, such as `a, b > c:Short label`; `caption`. Use `?:Name` for a plant with no entry. |
+| `chemical-types.tsv` | `id` I to V, or a leading `+` for a separate trait; `label`; `description`; `status`; `evidence_note`; `sources` |
+| `before-chart.tsv` | `label`; `date_label`; `status`; `evidence_note`; `sources` |
+| `lanes.tsv` | `lane_id`; `printed_name`; `description`; `stripe` and `fill` colors |
+| `time-bands.tsv` | `label`; `first_year`; `last_year`; `width_pt`, in drawing units; `era` (Earlier or Modern, which sets the shading) |
+
+## Generated tables
+
+`make release` writes these to `data/reference/`. Do not edit them.
+
+| File | Records |
+| --- | --- |
+| `entry-roster.tsv` | Every entry with its lane, lineage card and audit result |
+| `relationships.tsv` | Every link with titles and where it is drawn |
+| `ranked-inputs.tsv` | Inputs to each entry, strongest first |
+| `map-entries.tsv`, `map-routes.tsv`, `lineage-rows.tsv`, `turning-points.tsv` | Exact printed text, positions and connections |
+| `chronology.tsv` | Time bands with positions and entry counts |
+| `research-queue.tsv` | Open candidates by score |

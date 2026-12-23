@@ -1,0 +1,10 @@
+panel	title	main_types	also_types	type_note	status	evidence_note	sources
+1	Fiber and seed hemp	III	I, II	CBD leads. A minority of plants in some hemp varieties carry the THC form.	verified	Measured in 62 European varieties. Older Asian hemp may differ.	borroto2020,henry2020
+2	South Asian ganja and charas	I		THC leads by 7 to 1 or more in landraces. THCV is often present.	verified	Landraces collected in the 1970s–1990s.	mcpartland_small2020,hillig2004
+3	Afghan and hashish plants	I	II	THC leads by less than 7 to 1, so some plants fall in Type II.	verified	The source gives ratios. Mapping them to Type II is this project’s reading.	mcpartland_small2020
+4	Tropical landraces	I		THC leads, as in their South Asian ancestors. THCV is common in Africa.	verified	Ratios were pooled for landraces of South Asian heritage.	mcpartland_small2020,hillig2004
+5	Skunk and Haze	I		THC leads in the Skunk #1 listing. Haze still needs a source.	reported	Seller averages, not a survey.	leafly_skunk1
+6	Northern Lights and Dutch seed	I		THC leads in seller listings.	reported	Seller averages, not a survey.	leafly_nl
+7	Chemdog, Diesel and OG Kush	I		THC leads in seller listings.	reported	Seller averages, not a survey.	leafly_sour,leafly_og
+8	Cookies and descendants	I		THC leads in seller listings.	reported	Seller averages, not a survey.	leafly_gsc,leafly_gelato,leafly_sherbert
+9	CBD, CBG and autoflowering	III	IV	CBD lines are III, CBG lines IV. Autoflowering is a separate trait.	reported	ACDC from a seller listing. Type IV from Henry. No CBG line is charted yet.	leafly_acdc,henry2020

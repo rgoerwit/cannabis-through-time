@@ -1,0 +1,17 @@
+name: Poster build problem
+description: Report a problem building or opening the poster files.
+title: "Build: "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: macOS or other operating system, Python version, and tag or commit
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Command, expected result, and error
+      description: Include the relevant output with credentials and private paths removed.
+    validations:
+      required: true

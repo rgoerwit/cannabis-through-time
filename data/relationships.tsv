@@ -1,0 +1,42 @@
+source_id	target_id	type	strength	role	rank	contribution	status	evidence_note	sources
+hops_split	oldest_pollen	Descent	Strong	Ancestor	1	The Cannabis lineage after the split	verified	The pollen is consistent with Cannabis. It is 8 million years younger than the estimated split.	mcpartland2019
+oldest_pollen	europe_dispersal	Descent	Strong	Ancestor	1	Westward spread of wild populations	verified	Same synthesis. The route is inferred from pollen dates.	mcpartland2019
+oldest_pollen	domestication	Descent	Strong	Ancestor	1	Wild Asian populations supply the founding gene pool	verified	The two studies agree on Asia. No single wild source population has been identified.	mcpartland2019,ren2021
+domestication	divergence	Descent	Strong	Ancestor	1	Early domesticates give rise to hemp and drug types	verified	Direct finding of the genome study.	ren2021
+domestication	chinese_landraces	Descent	Strong	Ancestor	1	Living descendants of the basal pool	verified	Identified as closest descendants of the ancestral pool.	ren2021
+early_seeds	domestication	Proposed			2	Early seeds may reflect the start of cultivation	draft	Dates overlap. Presence alone does not show domestication.	mcpartland2019
+tunnug	jirzankal	Parallel			1	Psychoactive cannabis in burial rites	verified	Comparable chemistry and setting, about 300 years apart. No transmission shown.	gothenburg2026,ren2019
+yanghai	jirzankal	Parallel			2	Psychoactive cannabis placed with the dead	verified	Both in present-day Xinjiang. No direct link shown.	russo2008,ren2019
+linnaeus	lamarck	Naming			1	Lamarck splits a second species from Linnaeus’s one	verified	McPartland and Small describe the break.	mcpartland_small2020
+lamarck	small_cronquist	Naming			1	Indica kept as a subspecies	verified	The 1976 treatment carries both older names at a new rank.	mcpartland_small2020
+linnaeus	small_cronquist	Naming			2	Sativa kept as the species and a subspecies	verified	The 1976 treatment carries both older names at a new rank.	mcpartland_small2020
+lamarck	label_test	Naming			1	“Indica” becomes a retail label	verified	The word passes on. The tested labels do not track ancestry.	mcpartland_small2020,watts2021
+small_cronquist	us_law	Influence			1	The 0.3% THC line moves from taxonomy into law	verified	McPartland and Small say many countries adopted the criterion. The 2018 US definition uses the same figure.	mcpartland_small2020,crs2018
+inheritance	genome_map	Influence			1	The mapped genes determine the types seen in crosses	draft	The abstracts address the same trait. Confirm the citation in the full text.	demeijer2003,laverty2019
+thc	cb1	Influence			1	Receptor identified by its response to cannabinoids	verified	The receptor responds more to psychoactive than to non-psychoactive cannabinoids.	matsuda1990
+cb1	anandamide	Influence			1	The receptor becomes the test for a natural partner	verified	Anandamide was found in a screen for ligands of this receptor.	devane1992
+sinsemilla	potency	Influence			1	More seedless flower in the sample raises the average	verified	The authors tie the rise to the shift in production.	elsohly2016
+divergence	potency	Descent	Strong	Ancestor	2	Modern drug types descend from the drug lineage	verified	The genome study places current drug cultivars on this branch.	ren2021
+genome_map	pangenome	Influence			1	Later genomes widen the picture	draft	Confirm that the 2025 study builds on this map.	lynch2025
+divergence	south_asian	Descent	Strong	Ancestor	1	The drug branch of the crop	verified	Genomes place drug types on one branch. McPartland and Small see an older natural split between South and Central Asia.	ren2021,mcpartland_small2020
+divergence	hemp_types	Descent	Strong	Ancestor	1	The fiber and seed branch of the crop	verified	Genomes group hemp-type cultivars together.	ren2021
+divergence	finola	Descent	Strong	Ancestor	1	A modern oilseed member of the hemp branch	draft	Confirm its place on the hemp branch in the full papers.	laverty2019
+south_asian	tropical_landraces	Descent	Strong	Ancestor	1	South Asian heritage of tropical landraces	verified	Direct statement of both reviews.	mcpartland2018,mcpartland_small2020
+south_asian	ihdc	Influence			1	Ganja, charas and bhang are the subject of the inquiry	verified	The report’s stated subject.	ihdc1894
+afghan_landraces	skunk1	Descent	Reported	Ancestor	1	Compact habit and early flowering	reported	The breeder’s account and two trade accounts agree on Afghan ancestry.	sensi_skunk,cannaconnection_skunk
+tropical_landraces	skunk1	Descent	Reported	Ancestor	2	Colombian and Mexican parents	reported	Accounts agree on Colombian Gold and Acapulco Gold, not on the order of crosses.	sensi_skunk,cannaconnection_skunk
+tropical_landraces	haze	Descent	Disputed	Ancestor	1	Mexican, Colombian and Thai plants	reported	The source calls the story unconfirmed.	weedmaps_haze
+tropical_landraces	durban_poison	Descent	Reported	Ancestor	1	A South African landrace line	reported	The trade account names Durban. Another gives an Amsterdam source for the seed.	hightimes_durban
+afghan_landraces	northern_lights	Descent	Disputed	Parent	1	Afghan parent	reported	Listed without a named informant.	leafly_nl
+tropical_landraces	northern_lights	Descent	Disputed	Parent	2	Thai parent	reported	Listed without a named informant.	leafly_nl
+haze	neville_haze	Descent	Reported	Parent	1	Haze used as a parent twice	reported	One trade account.	weedmaps_haze
+northern_lights	neville_haze	Descent	Reported	Ancestor	2	Northern Lights #5, one generation back	reported	One trade account.	weedmaps_haze
+chemdog	sour_diesel	Descent	Reported	Parent	1	Seed parent	reported	Every account read names Chemdog.	alchimia_diesel,leafly_sour
+chemdog	og_kush	Descent	Disputed	Parent	1	Possible parent	reported	One of several accounts.	alchimia_diesel,leafly_og
+og_kush	gsc	Descent	Reported	Parent	1	An OG Kush type	reported	Listing credits the breeder but no document.	leafly_gsc
+durban_poison	gsc	Descent	Reported	Parent	2	A Durban hybrid called F1 Durban	reported	Listing credits the breeder but no document.	leafly_gsc
+gsc	sherbert	Descent	Reported	Parent	1	One parent	reported	The other is Pink Panties.	leafly_sherbert
+sherbert	gelato	Descent	Reported	Parent	1	One parent	reported	Listed without a named informant.	leafly_gelato
+gsc	gelato	Descent	Reported	Parent	2	The Thin Mint form	reported	The page’s own pedigree box omits this parent.	leafly_gelato
+mexico_ban	tax_act	Influence			1	Mexican ideas and policy shape the US debate	draft	Read Campos on how far this holds. Mexican influence and Mexican immigration are separate arguments.	campos2012
+us_law	us_hemp_amended	Influence			1	The amendment rewrites the 2018 definition	verified	The amending section strikes and replaces the 2018 text.	usc_1639o,crs2026

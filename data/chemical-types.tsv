@@ -1,0 +1,7 @@
+id	label	description	status	evidence_note	sources
+I	THC leads	Most drug cultivars. Terpenes divide them further.	verified	CBD to THC ratio below 0.5.	henry2020,smith2022
+II	THC and CBD	Both in quantity. Plants come from several lineages.	verified	CBD to THC ratio from 0.5 to 3.	henry2020
+III	CBD leads	Fiber and seed hemp, plus CBD-rich resin plants.	verified	CBD to THC ratio above 3. Hemp and CBD resin plants form separate genetic groups.	henry2020
+IV	CBG leads	The shared starting compound builds up.	verified	CBGA accumulates.	henry2020
+V	Almost none	Little or no cannabinoid of any kind.	verified	Cannabinoid-free.	henry2020
++V	THCV or CBDV	Not a sixth type. A shorter side chain, inherited separately.	verified	The sources treat propyl content as its own character.	mcpartland_small2020,haiden2026

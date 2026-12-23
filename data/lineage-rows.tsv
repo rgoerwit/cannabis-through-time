@@ -1,0 +1,20 @@
+panel	row	strand	sequence	caption
+1	1	FROM CROP TO TYPE	domestication:Domestication > divergence:Types part > hemp_types:Hemp today	A crop with many uses splits. One branch is kept for stalk and seed.
+1	2	OILSEED	divergence:Types part > finola	Bred in Finland for seed, from northern Russian stock.
+2	1	THE DRUG BRANCH	divergence:Types part > south_asian:Ganja and charas > tropical_landraces	Ganja is the flower. Charas is the resin, rubbed or brushed from living plants.
+2	2	UNDER INQUIRY	south_asian:Ganja and charas > ihdc	British officials survey growing and use across India in 1893–94.
+3	1	INTO SKUNK	afghan_landraces > skunk1	Western breeders first noticed these compact, pungent plants in the early 1970s.
+3	2	INTO INDOOR LINES	afghan_landraces > northern_lights	Short stature and early flowering suit small spaces.
+4	1	OUT OF INDIA	south_asian:Ganja and charas > tropical_landraces > durban_poison	Tall, narrow-leaved, late-flowering plants adapt to Thailand, Africa, Colombia and Mexico.
+5	1	SKUNK	afghan_landraces, tropical_landraces > skunk1	An Afghan × Colombian plant, then crossed with Acapulco Gold. These are ancestors, not two direct parents.
+5	2	HAZE	tropical_landraces > haze	Mexican, Colombian and Thai plants, by the usual story. Who bred it is disputed.
+6	1	NORTHERN LIGHTS	afghan_landraces, tropical_landraces:Thai landrace > northern_lights	Sellers list Afghan × Thai. The Seattle origin is told as rumor.
+6	2	HAZE IN HOLLAND	haze, ?:NL #5 × Haze > neville_haze	Haze is used twice, first with Northern Lights #5 and then again.
+7	1	SOUR DIESEL	chemdog, ?:Skunk or DNL > sour_diesel	Accounts agree on Chemdog. The pollen parent is Mass Super Skunk or DNL.
+7	2	OG KUSH	chemdog, ?:Kush hybrid > og_kush	One of several stories. Another makes it a self-pollinated Chemdog.
+8	1	COOKIES	og_kush, durban_poison:Durban line > gsc	An OG Kush type crossed with a Durban hybrid.
+8	2	SHERBERT	gsc, ?:Pink Panties > sherbert	Credited to the breeder known as Mr. Sherbinski.
+8	3	GELATO	sherbert, gsc:Thin Mint GSC > gelato	A cross back to a selected form of Cookies.
+9	1	CBD	?:Cannatonic > acdc	A selection from one plant line, listed at 13% CBD and 1% THC.
+9	2	HEMP EXTRACT	?:Drug type, ?:Hemp > charlottes_web	Said to cross marijuana with hemp. Still to be checked.
+9	3	AUTOFLOWERING	?:Mexican Rudy > lowryder	Flowers by age. Its “ruderalis” background is still to be checked.

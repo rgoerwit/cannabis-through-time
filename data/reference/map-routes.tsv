@@ -1,0 +1,30 @@
+source_id	target_id	style	type	contribution
+hops_split	oldest_pollen	Route	Descent	The Cannabis lineage after the split
+oldest_pollen	europe_dispersal	Route	Descent	Westward spread of wild populations
+oldest_pollen	domestication	Route	Descent	Wild Asian populations supply the founding gene pool
+domestication	divergence	Route	Descent	Early domesticates give rise to hemp and drug types
+domestication	chinese_landraces	Letter A	Descent	Living descendants of the basal pool
+tunnug	jirzankal	Route	Parallel	Psychoactive cannabis in burial rites
+linnaeus	lamarck	Route	Naming	Lamarck splits a second species from Linnaeus’s one
+lamarck	small_cronquist	Route	Naming	Indica kept as a subspecies
+lamarck	label_test	Letter C	Naming	“Indica” becomes a retail label
+small_cronquist	us_law	Route	Influence	The 0.3% THC line moves from taxonomy into law
+inheritance	genome_map	Route	Influence	The mapped genes determine the types seen in crosses
+thc	cb1	Route	Influence	Receptor identified by its response to cannabinoids
+cb1	anandamide	Route	Influence	The receptor becomes the test for a natural partner
+sinsemilla	potency	Route	Influence	More seedless flower in the sample raises the average
+divergence	south_asian	Route	Descent	The drug branch of the crop
+divergence	hemp_types	Letter B	Descent	The fiber and seed branch of the crop
+afghan_landraces	skunk1	Route	Descent	Compact habit and early flowering
+tropical_landraces	skunk1	Route	Descent	Colombian and Mexican parents
+tropical_landraces	haze	Route	Descent	Mexican, Colombian and Thai plants
+tropical_landraces	durban_poison	Route	Descent	A South African landrace line
+chemdog	sour_diesel	Letter D	Descent	Seed parent
+chemdog	og_kush	Route	Descent	Possible parent
+og_kush	gsc	Route	Descent	An OG Kush type
+durban_poison	gsc	Route	Descent	A Durban hybrid called F1 Durban
+gsc	sherbert	Route	Descent	One parent
+gsc	gelato	Route	Descent	The Thin Mint form
+mexico_ban	tax_act	Route	Influence	Mexican ideas and policy shape the US debate
+south_asian	ihdc	Letter E	Influence	Ganja, charas and bhang are the subject of the inquiry
+us_law	us_hemp_amended	Route	Influence	The amendment rewrites the 2018 definition
