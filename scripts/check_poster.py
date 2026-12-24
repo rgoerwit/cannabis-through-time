@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 
 from content import (DATA, DEFAULT_SIZE, PAGE_POINTS, REPOSITORY_URL, SHEET_INCHES, SHEET_LABEL, STEM, Content, table,
                      unregistered_background)
-from lineage_audit import XLINK, check_artwork, placements, svg_groups
+from lineage_audit import check_artwork, placements, svg_groups
 
 import bibliography
 from release_poster import ART, MANIFEST, input_digests, output_digests
@@ -62,17 +62,18 @@ def check_reference(content):
 def check_print_files(content):
     groups = svg_groups(ART / f'{STEM}.svg')
     check_artwork(content, groups)
-    svg = (ART / f'{STEM}.svg').read_text(encoding='utf-8')[:400]
+    svg = (ART / f'{STEM}.svg').read_text(encoding='utf-8')
     wide, high = SHEET_INCHES
-    require(f'width="{wide}in" height="{high}in"' in svg, f'The checked-in SVG is not {SHEET_LABEL}. {STALE}')
+    require(f'width="{wide}in" height="{high}in"' in svg[:400], f'The checked-in SVG is not {SHEET_LABEL}. {STALE}')
     pdf = PdfReader(ART / f'{STEM}.pdf')
     require(len(pdf.pages) == 1 and tuple(pdf.pages[0].mediabox) == (0, 0, *PAGE_POINTS),
             f'The checked-in PDF must be one {SHEET_LABEL} page. {STALE}')
     page = pdf.pages[0]
-    annotations = page.get('/Annots', [])
+    require(not page.get('/Annots') and 'href=' not in svg, 'Use a printed address for poster provenance')
     require({'version-label', 'print-provenance'} <= groups.keys(), 'The SVG is missing a version label')
     version, footer = groups['version-label'][0].text, groups['print-provenance']
-    require(footer[0].text == version and page.extract_text().count(version) == 2,
+    printed_text = page.extract_text()
+    require(footer[0].text == version and printed_text.count(version) == 2,
             'The title and footer must show the same version in the PDF and SVG')
     tag = r'print-\d{4}-\d{2}-\d{2}(?:-r\d+)?'
     printed = re.fullmatch(rf'Print edition ({tag})', version)
@@ -80,16 +81,8 @@ def check_print_files(content):
     require(printed or proof, 'The poster needs a print tag or a working-proof code')
     base = (printed or proof)[1]
     expected = f'{REPOSITORY_URL}/releases/download/{base}/{STEM}.pdf' if base else REPOSITORY_URL
-    require(footer[1].get(XLINK) == expected, 'The SVG footer links to the wrong place')
-    require(any(item.get_object().get('/A', {}).get('/URI') == expected for item in annotations),
-            'The PDF footer must carry the same link as the SVG')
-    ref = printed[1] if printed else 'main'
-    source_links = {f'{REPOSITORY_URL}/blob/{ref}/{path}'
-                    for path in ('data/sources.tsv', 'docs/research-intake.md')}
-    require(source_links <= {node.get(XLINK) for node in groups['Sources and scope']},
-            'The SVG footer links must match the edition')
-    require(source_links <= {item.get_object().get('/A', {}).get('/URI') for item in annotations},
-            'The PDF footer links must match the edition')
+    require(footer[1].text and footer[1].text.endswith(expected) and expected in printed_text,
+            'Both footers must print the correct project or edition address')
     if printed:
         require(not content.drafts(), f'A print edition cannot contain drafts: {", ".join(content.drafts())}')
     return version

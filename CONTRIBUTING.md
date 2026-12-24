@@ -53,7 +53,7 @@ A working proof carries a code derived from its artwork and coverage date. A pri
 2. Add a section to [CHANGELOG.md](CHANGELOG.md) with the tag, such as `print-2027-03-01`. Use `-r2` for a second edition on one day.
 3. Settle the sheet size with `DEFAULT_SIZE` in [src/content.py](src/content.py). A tag covers one size. Run `make`. Copy the full `Artwork SHA-256` into `PRINT_RELEASE_ARTWORK_SHA256` in [src/poster.py](src/poster.py), and set `PRINT_RELEASE_TAG`.
 4. Run `make release` and `make check`. The tag should appear under the title and in the footer, with a link to that edition's PDF.
-5. After merging, tag that commit on `main` and publish a GitHub release under the same tag with the exact PDF and SVG. Compare the downloaded files to the manifest. Check that the footer's source and research links resolve at the edition tag.
+5. After merging, tag that commit on `main` and publish a GitHub release under the same tag with the exact PDF and SVG. Compare the downloaded files to the manifest. Check that the address printed in the footer opens the edition PDF.
 
 If the artwork changes later, the build goes back to a proof code and names the edition it was based on.
 

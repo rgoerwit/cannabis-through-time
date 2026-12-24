@@ -5,7 +5,6 @@ the print-edition stamp. See docs/architecture.md for the source-to-output map.
 """
 from collections import defaultdict
 from hashlib import sha256
-from heapq import heappop, heappush
 from html import escape
 from math import atan2, cos, sin
 from os import environ
@@ -18,6 +17,7 @@ from reportlab.pdfgen import canvas
 
 from content import (PAGE_POINTS, REPOSITORY_URL, ROOT, SHEET_INCHES, SHEET_LABEL, SIZE, STEM, TITLE, UNLISTED, Content,
                      joining, mark, named_plants, parse_sequence, split)
+from map_routing import HEAD_SPREAD, MAP_HEAD_SIZE, MAP_LINE_WIDTH, Router, check_arrivals, head_length
 
 SUBTITLE = 'How the plant evolved, was domesticated and became part of human life'
 COVERAGE = 'Coverage through December 2026'
@@ -128,15 +128,14 @@ def fit(text, font, size, max_width, smallest, label):
 class Artwork:
     """Mirror every mark to a PDF page and an SVG file."""
 
-    def __init__(self, source_ref='main'):
+    def __init__(self):
         self.lines_used, self.boxes_used = set(), set()  # The key prints what was drawn.
-        self.source_ref = source_ref
         OUTPUT.mkdir(parents=True, exist_ok=True)
         self.pdf = canvas.Canvas(str(OUTPUT / f'{STEM}.pdf'), pagesize=PAGE_POINTS, pageCompression=1, invariant=1)
         self.pdf.scale(SCALE, SCALE)
         self.pdf.setTitle(TITLE)
         self.pdf.setSubject(f'{SHEET_LABEL} poster. {SUBTITLE}.')
-        self.svg = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
+        self.svg = [f'<svg xmlns="http://www.w3.org/2000/svg" '
                     f'width="{SHEET_INCHES[0]}in" height="{SHEET_INCHES[1]}in" viewBox="0 0 {W} {H}">',
                     f'<title>{escape(TITLE)}</title><desc>{escape(SUBTITLE)}.</desc>']
 
@@ -196,7 +195,7 @@ class Artwork:
         c.circle(x, H-y, radius, fill=1, stroke=1)
         self.svg.append(f'<circle cx="{x}" cy="{y}" r="{radius}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>')
 
-    def text(self, x, y, text, font='body', size=16, color=INK, align='left', href=None):
+    def text(self, x, y, text, font='body', size=16, color=INK, align='left', target=None):
         c = self.pdf
         c.setFillColor(colors.HexColor(color))
         c.setFont(font, size)
@@ -204,45 +203,33 @@ class Artwork:
         family, weight = FONTS[font][1:]
         anchor = {'left': 'start', 'center': 'middle', 'right': 'end'}[align]
         tag = (f'<text x="{x}" y="{y}" fill="{color}" font-family="{family}, sans-serif" font-size="{size}" '
-               f'font-weight="{weight}" text-anchor="{anchor}">{escape(text)}</text>')
-        if href:
-            href = self.source_href(href)
-            w = width(text, font, size)
-            x0 = x - (w if align == 'right' else w/2 if align == 'center' else 0)
-            self.link((x0-2, H-y-4, x0+w+2, H-y+size), href)
-            tag = f'<a xlink:href="{escape(href, quote=True)}">{tag}</a>'
+               f'font-weight="{weight}" text-anchor="{anchor}"'
+               + (f' data-target="{escape(target, quote=True)}"' if target else '')
+               + f'>{escape(text)}</text>')
         self.svg.append(tag)
-
-    def source_href(self, href):
-        return href.replace(f'{REPOSITORY_URL}/blob/main/', f'{REPOSITORY_URL}/blob/{self.source_ref}/', 1)
-
-    def link(self, box, href):
-        if href.startswith('#'):
-            self.pdf.linkRect('', href[1:], box, relative=1, thickness=0)
-        else:
-            self.pdf.linkURL(href, box, relative=1, thickness=0)
-
-    def bookmark(self, name, x, y):
-        """Destination for links inside the PDF. These are measured on the paper, not the drawing."""
-        self.pdf.bookmarkPage(name, fit='XYZ', left=max(0, x)*SCALE, top=(H-y)*SCALE, zoom=1)
 
     def paragraph(self, x, y, text, max_width, size, leading, color=MUTED, font='body'):
         for i, line in enumerate(wrap(text, font, size, max_width)):
             self.text(x, y+i*leading, line, font, size, color)
 
-    def relationship(self, points, kind, sw=2.2, size=8, halo=None):
+    def relationship(self, points, kind, sw=2.2, size=8, halo=None, *, head=True):
         """Draw one printed line. Solidity, width and arrowhead carry the meaning, not color alone."""
         color, weight, dash = LINE_STYLES[kind]
         self.lines_used.add(kind)
         if halo:
             self.path(points, halo, sw+5)
         self.path(points, color, round(sw*weight, 2), dash)
+        if head:
+            self.relationship_head(points, kind, sw, size)
+
+    def relationship_head(self, points, kind, sw, size):
         if kind == 'Parallel':
             return
+        color = LINE_STYLES[kind][0]
         (px, py), (x, y) = points[-2:]
         angle = atan2(y-py, x-px)
         back = (x-size*cos(angle), y-size*sin(angle))
-        offset = (-size*.48*sin(angle), size*.48*cos(angle))
+        offset = (-size*HEAD_SPREAD*sin(angle), size*HEAD_SPREAD*cos(angle))
         a, b = (back[0]+offset[0], back[1]+offset[1]), (back[0]-offset[0], back[1]-offset[1])
         if kind in ('Strong', 'Reported'):
             self.path([a, (x, y), b], color, .8, fill=color, close=True)
@@ -251,7 +238,8 @@ class Artwork:
         elif kind == 'Influence':
             self.path([a, (x, y), b], color, sw*.9)
         else:
-            tail = (x-2*size*cos(angle), y-2*size*sin(angle))
+            length = head_length(kind, size)
+            tail = (x-length*cos(angle), y-length*sin(angle))
             self.path([a, (x, y), b, tail], color, 1.4, fill=WHITE, close=True)
 
     def draft(self, x, y, radius=3.6):
@@ -262,16 +250,16 @@ class Artwork:
         self.boxes_used.add('sale')
         self.dot(round(x, 2), y, radius, '#3E8E41', '#3E8E41', .5)
 
-    def diamond(self, x, y, radius, number, href=None):
+    def diamond(self, x, y, radius, number, target=None):
         self.boxes_used.add('turning')
         self.path([(x-radius, y), (x, y-radius), (x+radius, y), (x, y+radius)], WHITE, 1.2, fill=RUST, close=True)
         size = radius*(1.05 if len(str(number)) == 1 else .86)
-        self.text(x, round(y+size*.35, 2), str(number), 'strong', round(size, 2), '#FFFFFF', 'center', href)
+        self.text(x, round(y+size*.35, 2), str(number), 'strong', round(size, 2), '#FFFFFF', 'center', target)
 
     def tab(self, x, y, w, h, panel):
         self.boxes_used.add('tab')
         self.rect(x, y, w, h, NAVY, None, 0, 2.5)
-        self.text(x+w/2, round(y+h*.81, 2), f'P{panel}', 'strong', round(h*.88, 2), '#FFFFFF', 'center', f'#p{panel}')
+        self.text(x+w/2, round(y+h*.81, 2), f'P{panel}', 'strong', round(h*.88, 2), '#FFFFFF', 'center', f'p{panel}')
 
     def finish(self):
         self.pdf.showPage()
@@ -303,19 +291,6 @@ if len(LANES) != 9:
 
 def print_title(entry):
     return CONTENT.layout.get(entry, {}).get('print_title') or ENTRIES[entry]['title']
-
-
-def source_url(row):
-    """First citable web address for a claim."""
-    for source in row['sources'].split(','):
-        locator = CONTENT.sources[source.strip()]['locator']
-        if locator.startswith('http'):
-            return locator
-    return f'{REPOSITORY_URL}/blob/main/data/sources.tsv'
-
-
-def link_target(entry):
-    return f'#entry-{entry}' if entry in CARDS else source_url(ENTRIES[entry])
 
 
 def pedigree_cards(members, lane, band, rows):
@@ -395,87 +370,6 @@ for connector in CONTENT.connectors:
         JUMPS[b].append((f'{letter} {joined[1]} {print_title(a)}', a, kind))
 
 
-class Router:
-    """Find right-angle paths through the gaps between cards."""
-
-    def __init__(self):
-        self.blocked = set()
-        for x, y, w, h, *_ in CARDS.values():
-            for gx in range((x-2)//STEP+1, -(-(x+w+2)//STEP)):
-                for gy in range((y-2)//STEP+1, -(-(y+h+2)//STEP)):
-                    self.blocked.add((gx, gy))
-        self.used_steps, self.used_points = set(), set()
-
-    @staticmethod
-    def ports(y, h, down=False):
-        """Lattice rows that meet the side of a card, the middle one first. Ties go toward the other card."""
-        rows = [gy for gy in range(y//STEP+1, (y+h)//STEP+1) if y+5 <= gy*STEP <= y+h-5]
-        return sorted(rows, key=lambda gy: (abs(gy*STEP-(y+h/2)), -gy if down else gy))
-
-    def route(self, source, target):
-        ax, ay, aw, ah, *_ = CARDS[source]
-        bx, by, _, bh, *_ = CARDS[target]
-        start_x, stop_x = (ax+aw)//STEP+1, bx//STEP-2
-        goals = {(stop_x, gy): i*6 for i, gy in enumerate(self.ports(by, bh)) if (stop_x, gy) not in self.used_points}
-        low_x, high_x = GRID_X//STEP+1, RIGHT//STEP-1
-        low_y, high_y = GRID_TOP//STEP, GRID_BOTTOM//STEP
-        moves = ((1, 0), (0, -1), (0, 1), (-1, 0))
-        middle = (by+bh/2)/STEP
-
-        def estimate(point):
-            return abs(stop_x-point[0]) + max(0, abs(middle-point[1])-bh/2/STEP)
-
-        heap, best, parent = [], {}, {}
-        for i, gy in enumerate(self.ports(ay, ah, by > ay)):
-            state = (start_x, gy, 0)
-            if state[:2] in self.used_points:
-                continue
-            best[state] = i*6
-            heappush(heap, (i*6+estimate(state), i*6, state))
-        while heap:
-            _, cost, state = heappop(heap)
-            if best.get(state) != cost:
-                continue
-            x, y, direction = state
-            if direction == 4:
-                break
-            if (x, y) in goals and direction != 3:
-                done = (x, y, 4)
-                total = cost + goals[x, y] + (0 if direction == 0 else 4)
-                if total < best.get(done, float('inf')):
-                    best[done], parent[done] = total, state
-                    heappush(heap, (total, total, done))
-            for turn, (dx, dy) in enumerate(moves):
-                point = (x+dx, y+dy)
-                if turn == 3-direction and {turn, direction} in ({0, 3}, {1, 2}):
-                    continue
-                if not (low_x <= point[0] <= high_x and low_y <= point[1] <= high_y) or point in self.blocked:
-                    continue
-                if tuple(sorted(((x, y), point))) in self.used_steps:
-                    continue
-                total = cost + 1 + (5 if turn != direction else 0) + (20 if point in self.used_points else 0)
-                following = (*point, turn)
-                if total < best.get(following, float('inf')):
-                    best[following], parent[following] = total, state
-                    heappush(heap, (total+estimate(point), total, following))
-        else:
-            raise SystemExit(f'No clear path for {source} → {target}. '
-                             'Move a card in map-layout.tsv or use a letter in map-connectors.tsv.')
-        lattice = []
-        while state in parent:
-            state = parent[state]
-            lattice.append(state[:2])
-        lattice.reverse()
-        self.used_steps.update(tuple(sorted(step)) for step in zip(lattice, lattice[1:]))
-        self.used_points.update(lattice)
-        points = [(ax+aw+1, lattice[0][1]*STEP), *((x*STEP, y*STEP) for x, y in lattice), (bx-3, lattice[-1][1]*STEP)]
-        corners = [points[0]]
-        for a, b, c in zip(points, points[1:], points[2:]):
-            if not (a[0] == b[0] == c[0] or a[1] == b[1] == c[1]):
-                corners.append(b)
-        return [*corners, points[-1]]
-
-
 def entry_box(d, x, y, w, h, lane, box='Cannabis', highlighted=False):
     d.boxes_used.update({'lane', {'Cannabis': 'plain', 'Cultivar': 'cultivar', 'Related': 'related'}[box]})
     fill = lane['fill'] if highlighted else WHITE
@@ -513,8 +407,7 @@ def before_chart(d):
     d.text(LEFT+4, 230, 'BEFORE THE CHART', 'strong', 13, TEAL)
     y = 247
     for row in CONTENT.before_chart:
-        source = source_url(row)
-        d.text(LEFT+4, y, row['label'], 'strong', 13, INK, href=source)
+        d.text(LEFT+4, y, row['label'], 'strong', 13, INK)
         d.text(LEFT+4, y+13, row['date_label'], 'body', 12, MUTED)
         if row['status'] == 'draft':
             d.draft(LEFT+230, y-4)
@@ -532,9 +425,9 @@ def turning_points(d):
         for i, entry in enumerate(members):
             x, label = BOUNDS[band]+i*share, CONTENT.layout[entry]['turning_point']
             d.group(f'turning-{entry}')
-            d.diamond(round(x+17, 2), 240, 13, TURNING[entry], href=f'#entry-{entry}')
+            d.diamond(round(x+17, 2), 240, 13, TURNING[entry], target=f'entry-{entry}')
             d.text(round(x+35, 2), 237, label, 'strong', fit(label, 'strong', 15, share-42, 11, f'turning point {entry}'),
-                   INK, href=f'#entry-{entry}')
+                   INK, target=f'entry-{entry}')
             d.text(round(x+35, 2), 253, ENTRIES[entry]['date_label'], 'body', 13, MUTED)
             if ENTRIES[entry]['status'] == 'draft':
                 d.draft(round(x+42+width(ENTRIES[entry]['date_label'], 'body', 13), 2), 249)
@@ -627,17 +520,27 @@ def grid(d):
 
 def network(d):
     d.group('Map routes')
-    router = Router()
     pairs = [(row['source_id'], row['target_id']) for row in CONTENT.connectors if row['style'] == 'Route']
     # Short routes claim their direct paths before long ones look for a way around.
     pairs.sort(key=lambda pair: (abs(CARDS[pair[0]][0]-CARDS[pair[1]][0]) + abs(CARDS[pair[0]][1]-CARDS[pair[1]][1]), pair))
-    for a, b in pairs:
+    routes = [(a, b, mark(LINKS[a, b])) for a, b in pairs]
+    router = Router(CARDS, (GRID_X, GRID_TOP, RIGHT, GRID_BOTTOM), STEP, ((b, kind) for _, b, kind in routes))
+    paths = [(a, b, kind, router.route(a, b, kind)) for a, b, kind in routes]
+    check_arrivals(paths, CARDS)
+    for a, b, kind, points in paths:
         d.group(f'edge-{a}-{b}')
-        points = router.route(a, b)
-        d.relationship(points, mark(LINKS[a, b]), 2.2, 9, HALO)
+        d.relationship(points, kind, MAP_LINE_WIDTH, MAP_HEAD_SIZE, HALO, head=False)
         if LINKS[a, b]['status'] == 'draft':
             d.draft(points[0][0]+7, points[0][1])
         d.end()
+    # The halos separate crossing shafts. Draw the endpoints above all of them.
+    d.group('Map route heads')
+    for a, b, kind, points in paths:
+        if kind != 'Parallel':
+            d.group(f'head-{a}-{b}')
+            d.relationship_head(points, kind, MAP_LINE_WIDTH, MAP_HEAD_SIZE)
+            d.end()
+    d.end()
     d.end()
     return len(pairs)
 
@@ -655,9 +558,12 @@ def pedigree(entry):
         return label or (known['short_name'] or known['name'] if known else print_title(plant))
     if parents:
         text = ' × '.join(name(*plant) for plant in parents)
+        if row['pedigree_basis'] == 'Disputed':
+            text += '?'
         return f'Selected from {text}' if len(parents) == 1 else text
     if ancestors:
-        return 'From ' + ', '.join(name(*plant) for plant in ancestors)
+        text = 'From ' + ', '.join(name(*plant) for plant in ancestors)
+        return text + '?' if row['pedigree_basis'] == 'Disputed' else text
     return 'Parents not known'
 
 
@@ -675,7 +581,7 @@ def pedigree_text(d, entry, x, y, w):
         d.draft(right-4, y+9, 3.4)
         right -= 12
     name = print_title(entry)
-    d.text(x+9, y+14, name, 'strong', fit(name, 'strong', 13.6, right-x-11, 10, label), href=source_url(row))
+    d.text(x+9, y+14, name, 'strong', fit(name, 'strong', 13.6, right-x-11, 10, label))
     date = f"{row['date_label']} · {row['evidence_code']}"
     size = fit(date, 'strong', 8.8, inner, 7.4, label)
     d.text(x+9, y+24.5, date, 'strong', size, stripe)
@@ -690,10 +596,12 @@ def pedigree_text(d, entry, x, y, w):
     jumps = JUMPS.get(entry)
     if jumps:
         text, other, kind = sorted(jumps)[0]
+        if layout.get('print_note'):
+            text = f"{text.split(' ', 1)[0]} {layout['print_note']}"
         color, weight, dash = LINE_STYLES[kind]
         d.lines_used.add(kind)
-        d.path([(x+9, y+32.6), (x+18, y+32.6)], color, 1.6*weight, dash and [1.5, 2])
-        d.text(x+21, y+35.8, text, 'strong', fit(text, 'strong', 8.8, inner-12, 6.6, label), NAVY, href=f'#entry-{other}')
+        d.path([(x+9, y+32.6), (x+18, y+32.6)], color, 1.6*weight, dash)
+        d.text(x+21, y+35.8, text, 'strong', fit(text, 'strong', 8.8, inner-12, 6.6, label), NAVY, target=f'entry-{other}')
         return
     text = layout.get('print_note') or pedigree(entry)
     if text:
@@ -708,7 +616,6 @@ def map_entries(d):
         row, lane = ENTRIES[entry], LANES[lane_index]
         label, inner = f'entry {entry}', w-18
         d.group(f'entry-{entry}')
-        d.bookmark(f'entry-{entry}', x-32, y-30)
         layout = CONTENT.layout.get(entry, {})
         entry_box(d, x, y, w, h, lane, row['box'], highlighted=layout.get('highlight') == 'yes')
         if lane['lane_id'] == PEDIGREE_LANE:
@@ -735,7 +642,7 @@ def map_entries(d):
             note = layout.get('print_note', '')
         second = bool(jumps or note)
         size = fit(name, 'strong', (14.6 if second else 15.4)*k, inner, 10.4*k, label)
-        d.text(x+9, y+(22.5 if second else 26)*k, name, 'strong', size, href=source_url(row))
+        d.text(x+9, y+(22.5 if second else 26)*k, name, 'strong', size)
         if jumps:
             texts = [text for text, _, _ in jumps]
             size = fit('   '.join(texts), 'strong', 9.6*k, inner-13*len(texts), 6.6*k, f'{label} letters')
@@ -744,7 +651,7 @@ def map_entries(d):
                 color, weight, dash = LINE_STYLES[kind]
                 d.lines_used.add(kind)
                 d.path([(offset, y+29.8*k), (offset+9, y+29.8*k)], color, 1.6*weight, dash and [1.5, 2] if kind != 'Reported' else [3, 2])
-                d.text(offset+12, y+32.8*k, text, 'strong', size, NAVY, href=f'#entry-{other}')
+                d.text(offset+12, y+32.8*k, text, 'strong', size, NAVY, target=f'entry-{other}')
                 offset += 13 + width(text+'   ', 'strong', size)
         elif note:
             d.text(x+9, y+32.8*k, note, 'body', fit(note, 'body', 9.4*k, inner, 7.4*k, label), MUTED)
@@ -796,7 +703,7 @@ def draw_strand(d, panel, x, y, stride, row):
                 d.rect(left, center-h/2, w, h, WHITE, INK, 1.4, 3)
             else:
                 d.rect(left, center-h/2, w, h, WHITE, '#AEB6A6', .8, 3)
-            d.text(left+5, center+size*.34, name, 'strong', size, href=link_target(entry))
+            d.text(left+5, center+size*.34, name, 'strong', size)
             if ENTRIES[entry]['status'] == 'draft':
                 d.draft(left+w, center-h/2, 3)
             placed.append((entry, left, center, w))
@@ -820,11 +727,6 @@ def draw_strand(d, panel, x, y, stride, row):
                 d.relationship(points, mark(link), 1.8, 6)
                 if link['status'] == 'draft':
                     d.draft(ax+aw+8, ay, 3)
-                href = d.source_href(source_url(link))
-                top, bottom = min(ay, end)-4, max(ay, end)+4
-                d.link((ax+aw, H-bottom, bx, H-top), href)
-                d.svg.append(f'<a xlink:href="{escape(href, quote=True)}"><rect x="{ax+aw}" y="{top}" '
-                             f'width="{bx-ax-aw}" height="{bottom-top}" fill="transparent"/></a>')
                 d.end()
     size = min(13, stride*.5)
     lines = wrap(row['caption'], 'body', size, PANEL_W-CAPTION_X-14)
@@ -851,14 +753,15 @@ def chemical_types(d):
     d.text(55, y+16, 'Chemical types', 'headline', 23)
     d.text(55, y+34, 'On cards: filled = main type,', 'body', 12.5, MUTED)
     d.text(55, y+48, 'outlined = also found', 'body', 12.5, MUTED)
+    d.text(55, y+62, 'Living plants make acid forms.', 'body', 12.5, MUTED)
     each = (RIGHT-270)/len(CONTENT.chemical_types)
     for i, (name, row) in enumerate(CONTENT.chemical_types.items()):
         x = round(270+i*each, 2)
         if name in CONTENT.main_types():
             d.rect(x, y, 32, 24, RUST, None, 0, 3)
-            d.text(x+16, y+18, name, 'strong', 16, '#FFFFFF', 'center', source_url(row))
+            d.text(x+16, y+18, name, 'strong', 16, '#FFFFFF', 'center')
         else:
-            d.text(x+16, y+18, '+', 'strong', 22, RUST, 'center', source_url(row))
+            d.text(x+16, y+18, '+', 'strong', 22, RUST, 'center')
         d.text(x+42, y+18, row['label'], 'strong', 17)
         note = row['evidence_note'].split('. ')[0].rstrip('.') if name in ('I', 'II', 'III') else ''
         if note:
@@ -879,7 +782,6 @@ def lineage_cards(d):
         i = int(number)-1
         x, y = LEFT+(i % 3)*1120, PANEL_TOP+(i//3)*(PANEL_H+5)
         d.group(f'p{number}')
-        d.bookmark(f'p{number}', x-12, y-14)
         d.rect(x, y, PANEL_W, PANEL_H, '#FDFBF4', LINE, 1.1, 9)
         d.rect(x+17, y+10, 35, 22, NAVY, None, 0, 4)
         d.text(x+34.5, y+26, f'P{number}', 'strong', 13, WHITE, 'center')
@@ -906,10 +808,8 @@ def lineage_cards(d):
 def footer(d):
     d.group('Sources and scope')
     d.line(LEFT, FOOT, RIGHT, FOOT, INK, 1.5)
-    d.text(55, FOOT+27, 'Time scales vary by band. Click map titles for sources. Jump via letters, tabs or the numbers above the map. In lineage cards, names and sourced lines are linked.', 'body', 16, MUTED)
-    d.text(55, FOOT+55, 'This poster records history and botany. It is not medical, legal or growing advice. Laws differ by place and change often.', 'body', 16, MUTED)
-    d.text(3399, FOOT+27, 'Source register', 'strong', 16, TEAL, 'right', f'{REPOSITORY_URL}/blob/main/data/sources.tsv')
-    d.text(3399, FOOT+55, 'How this poster was researched', 'strong', 16, TEAL, 'right', f'{REPOSITORY_URL}/blob/main/docs/research-intake.md')
+    d.text(55, FOOT+27, 'c. means approximate. By marks a documented date. Undated means unknown. Each time band has its own scale.', 'body', 16, MUTED)
+    d.text(55, FOOT+55, 'Disputed after a date flags breeder credit. A question mark flags a disputed detail. See the project for sources. This poster is not medical or legal advice.', 'body', 16, MUTED)
     d.end()
 
 
@@ -927,12 +827,12 @@ def version_stamp(d, fingerprint, printed):
     d.end()
     d.group('print-provenance')
     d.text(55, FOOT+86, edition, 'strong', 16, NAVY)
-    d.text(77+width(edition, 'strong', 16), FOOT+86, f'{label} · {url}', 'body', 16, TEAL, href=url)
+    d.text(77+width(edition, 'strong', 16), FOOT+86, f'{label} · {url}', 'body', 16, TEAL)
     d.end()
 
 
-def draw_artwork(source_ref='main'):
-    art = Artwork(source_ref)
+def draw():
+    art = Artwork()
     masthead(art)
     before_chart(art)
     turning_points(art)
@@ -943,11 +843,6 @@ def draw_artwork(source_ref='main'):
     lineage_cards(art)
     key(art)
     footer(art)
-    return art, routes
-
-
-def draw():
-    art, routes = draw_artwork()
     # The version label and tag-specific URLs are derived from the artwork identity.
     fingerprint = sha256('\n'.join([*art.svg, COVERAGE]).encode('utf-8')).hexdigest()
     print(f'Artwork SHA-256: {fingerprint}')
@@ -956,7 +851,6 @@ def draw():
         drafts = CONTENT.drafts()
         if drafts:
             raise SystemExit(f'A print edition cannot contain drafts: {", ".join(drafts)}')
-        art, routes = draw_artwork(PRINT_RELEASE_TAG)
     version_stamp(art, fingerprint, printed)
     art.finish()
     print(f'Drew {len(CARDS)} map entries and {routes} routes.')

@@ -2,6 +2,10 @@
 
 This project traces cannabis from wild plant to crop and covers its historical and present-day uses. The default poster is 48 × 32 inches, with a 32 × 24 option. Edit subject matter in `data/*.tsv` and use `src/` for validation, layout and rendering changes.
 
+## Preserve uncertainty
+
+Keep material uncertainty visible in the data and wherever a claim appears on the poster. Record competing dates, pedigrees, identities and attributions in [claim-variants.tsv](data/claim-variants.tsv), with a source and evidence note for each. Use the [uncertainty conventions](docs/reconstruction.md#how-to-show-uncertainty) for labels. Narrow or resolve a dispute only when deeper research or documented weighting of evidence for the specific claim justifies it. Retain the competing evidence and your reasons for the decision.
+
 ## Skills
 
 - [add-research](.agents/skills/add-research/SKILL.md) for source intake, fact-checking, market evidence and research priorities.

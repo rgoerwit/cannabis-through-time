@@ -8,7 +8,7 @@ Tables are UTF-8 text with tabs between fields and one header row. Quotation mar
 - Every row needs as many fields as the header, so empty fields keep their tabs.
 - `sources` fields hold source IDs, never web addresses. Register the source first.
 - Tier 5 sources can appear in the research tables. They cannot support an entry or relationship.
-- `year` is for sorting. Put "c." and ranges in `date_label`.
+- `year` is for sorting. Use `date_label` for approximate, bounded, disputed or unknown dates. Record sourced alternatives in `claim-variants.tsv`.
 - Printed titles fit in about 28 characters. Set `print_title` in `map-layout.tsv` when the full title is longer.
 - Run `make research` to check every table. It reports the file and line at fault.
 
@@ -20,9 +20,18 @@ Tables are UTF-8 text with tabs between fields and one header row. Quotation mar
 | `candidates.tsv` | `id`; `proposal`; `lane`; `approx_date`; `lead_sources`; `question` to answer; `explains`, `gap`, `evidence`, `prominence`, each 0–3; `decision` (Queue, Verify, Promoted, Register, Reject); `rationale` |
 | `market-snapshot.tsv` | `observed_on`; `source`; `signal` (Orders, Award, Store menu, Seed catalog, Official list); `name` as listed; `cultivar_id`, empty if unmatched; `match` (Same name or Descendant); `rank`, only if the source ranks; `form`; `detail`. Same-name Orders, Store menu and Seed catalog rows support the green dot. |
 | `evidence-review.tsv` | `claim`; `assessment`; `reasoning`; `sources`. Corrections, conflicts and settled arguments. |
+| `claim-variants.tsv` | `claim_id`; `subject_id` from the entry or cultivar register; `field` (Date, Pedigree, Identity, Attribution, Chemistry, Other); `question`; `value`; `earliest_year`; `latest_year`; `assessment` (Open, Preferred, Set aside); `evidence_note`; `sources`. |
 | `adjacent-topic-review.tsv` | `id`; `decision` (Lineage or Archive); `cannabis_ids` it helps explain; `rationale`; `sources` |
 
 Tiers and scoring are explained in the [research guide](research-intake.md).
+
+### Competing claims
+
+Use one row per distinct answer. Keep `claim_id`, `subject_id`, `field` and `question` the same for the group. Give each answer at least one directly read source from tiers 1–4. Keep an isolated estimate in the entry's evidence note. Put an unresolved question without sourced alternatives in `candidates.tsv`.
+
+- `Open` keeps an answer in consideration. Use it for each live alternative. `Preferred` selects one answer for the stated scope with documented reasons. `Set aside` preserves an answer whose evidence has been outweighed or shown to address a different claim. Each group needs at least one live answer. A group with a preferred answer has no open alternatives.
+- Date alternatives may have one or two inclusive year bounds. Use signed integers, with BCE negative. For `by 2008` set only `latest_year`. Use equal values for an exact year. Leave unsupported bounds blank and keep approximate wording in `value`.
+- Keep immediate parents together within one account. An alternative may name up to two immediate parents and describe earlier ancestors in its note. The register is independent of printed routes. Update the chart tables when its wording or links should change, and check that any preferred answer agrees with the printed treatment.
 
 ## Chart tables
 

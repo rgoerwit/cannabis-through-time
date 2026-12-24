@@ -28,7 +28,7 @@ northern_lights	neville_haze	Descent	Reported	Ancestor	2	Northern Lights #5, one
 chemdog	sour_diesel	Descent	Reported	Parent	1	Seed parent	reported	Every account read names Chemdog.	alchimia_diesel,leafly_sour
 chemdog	og_kush	Descent	Disputed	Parent	1	Possible parent	reported	One of several accounts.	alchimia_diesel,leafly_og
 og_kush	gsc	Descent	Reported	Parent	1	An OG Kush type	reported	Listing credits the breeder but no document.	leafly_gsc
-durban_poison	gsc	Descent	Reported	Parent	2	A Durban hybrid called F1 Durban	reported	Listing credits the breeder but no document.	leafly_gsc
+durban_poison	gsc	Descent	Disputed	Parent	2	A Durban hybrid called F1 Durban	reported	Jigga identified Durb as Durban Poison. Sherbinski disputes that identification.	leafly_gsc,leafly_cookies_history
 gsc	sherbert	Descent	Reported	Parent	1	One parent	reported	The other is Pink Panties.	leafly_sherbert
 sherbert	gelato	Descent	Reported	Parent	1	One parent	reported	Listed without a named informant.	leafly_gelato
 gsc	gelato	Descent	Reported	Parent	2	The Thin Mint form	reported	The page’s own pedigree box omits this parent.	leafly_gelato
@@ -41,7 +41,7 @@ colombian_gold	skunk1	Descent	Reported	Ancestor	2	Earlier ancestor	reported	The 
 acapulco_gold	skunk1	Descent	Reported	Ancestor	3	Earlier ancestor	reported	The breeder’s account appears on the site of a firm that sells the seed. Accounts differ on the order of crosses.	sensi_skunk,cannaconnection_skunk
 thai	northern_lights	Descent	Disputed	Parent	2	Parent	reported	Leafly gives the origin as rumor and the Dutch release as after 1985.	leafly_nl
 hindu_kush	og_kush	Descent	Disputed	Ancestor	2	Earlier ancestor	reported	Chemdog appears in most accounts. The rest of the pedigree is contested.	leafly_hindu_kush
-cannatonic	acdc	Descent	Reported	Parent	1	Parent	reported	Position in time is approximate.	leafly_acdc
+cannatonic	acdc	Descent	Disputed	Parent	1	Parent	reported	Selection account and overlapping commercial labels are both documented. Exact stock identity remains open.	leafly_acdc,oshaughnessy_cbd2013
 tropical_landraces	acapulco_gold	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Leafly lists it as Mexican with no breeder. Skunk #1 accounts name it as a parent.	leafly_acapulco_gold,sensi_skunk
 tropical_landraces	colombian_gold	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Named in accounts of Skunk #1. Its own history was not found.	sensi_skunk,cannaconnection_skunk
 tropical_landraces	thai	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Named in several pedigrees. No single source line is documented.	weedmaps_haze,leafly_blueberry
@@ -78,7 +78,7 @@ face_off_og	dosidos	Descent	Reported	Parent	2	Parent	reported	Dated by Leafly’
 animal_mints	wedding_cake	Descent	Disputed	Parent	1	Parent	reported	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
 triangle_kush	wedding_cake	Descent	Disputed	Parent	2	Parent	reported	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
 alien_cookies	mac	Descent	Reported	Parent	1	Parent	reported	The pedigree box leaves out the Colombian ancestor.	leafly_mac
-animal_mints	kush_mints	Descent	Reported	Parent	1	Parent	reported	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds.	leafly_kush_mints,cse_seedjunky2020
+animal_mints	kush_mints	Descent	Reported	Parent	1	Parent	reported	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds. LA Weekly groups Animal Mints among Kush Mints crosses without giving its parents. The phrase does not establish the reverse pedigree.	leafly_kush_mints,cse_seedjunky2020,laweekly_strains2019
 bubba_kush	kush_mints	Descent	Reported	Parent	2	Parent	reported	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds.	leafly_kush_mints,cse_seedjunky2020
 purple_punch	mimosa	Descent	Reported	Parent	1	Parent	reported	Symbiotic Genetics released a refined version.	leafly_mimosa
 gelato	biscotti	Descent	Disputed	Parent	1	Parent	reported	Connected names Gelato #25. Another account specifies Gelato #41 and a different second parent.	leafly_biscotti,connected_biscotti,greenstate_biscotti2024
@@ -103,3 +103,4 @@ kompolti	felina	Descent	Strong	Parent	1	Parent	verified	Pedigree given for Féli
 fibrimon	felina	Descent	Strong	Parent	2	Parent	verified	Pedigree given for Félina 34, crossed back to Fibrimon 24. Félina 32 is assumed to be the same family.	demeijer1995,hempit_site
 thc	dronabinol	Influence			1	The identified compound becomes a medicine	verified	The label names dronabinol as delta-9-THC, the compound whose structure appeared in 1964.	marinol2017,gaoni1964
 strain_names	label_test	Parallel			2	Store words and genetics part ways	verified	Two studies with different samples and markers. Both find store categories a poor guide to genetics.	schwabe2019,watts2021
+camp_raids	indoor	Influence			1	Outdoor enforcement as a pressure toward indoor growing	verified	The agency attributes part of the change to enforcement. Seizures alone cannot establish a statewide move indoors.	camp1987

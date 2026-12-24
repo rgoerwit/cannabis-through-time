@@ -14,6 +14,8 @@ Three stories run together, and the best entries connect them:
 
 The plant and the grower come first. The [botany guide](botany-guide.md) lays out the stages from wild plant to present-day crop, with the question each one should answer.
 
+Include social movements, news and shifts in attitudes when they explain access, demand, policy, uses or grower choices. A documented change in attitudes can stand on its own. An influence arrow needs a source connecting the particular events.
+
 Recent bands get more room per year. Deep time gets one band, because a few well-chosen points carry it. An older entry belongs when it explains something later or gives needed orientation.
 
 ## Decide what earns a place
@@ -96,7 +98,8 @@ The same tables fill both sheet sizes. Use 48 × 32 inches for wall print and 32
 
 ```text
 data/*.tsv  →  src/content.py        loads the tables and checks every rule that joins them
-            →  src/poster.py         places cards, finds routes, draws matching PDF and SVG in build/
+            →  src/poster.py         places cards and draws matching PDF and SVG in build/
+            →  src/map_routing.py    routes around cards and reserves room for destination marks
             →  src/lineage_audit.py  compares the finished SVG with the tables
             →  scripts/export_tables.py   preview and reference tables in build/
             →  make release          stages fresh default-size results and writes the release manifest
@@ -104,6 +107,10 @@ data/*.tsv  →  src/content.py        loads the tables and checks every rule th
 ```
 
 The code contains no entries, dates or claims. The title, subtitle, coverage date and sheet size are the exceptions, at the top of `src/poster.py` and `src/content.py`.
+
+Routes reserve a straight approach after the final bend, with room for the arrowhead or diamond. Shared destinations use separate ports. The build checks terminal length and clearance at each size. If a route cannot fit, change placement or use a matching letter, then inspect both ends.
+
+See the [editorial roadmap](editorial-roadmap.md) for the layout trials and research priorities.
 
 | Change | Edit |
 | --- | --- |

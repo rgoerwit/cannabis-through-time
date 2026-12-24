@@ -40,7 +40,11 @@ class ReleaseCheckTests(TestCase):
         self.assert_rejected('Release inputs changed: data/map-layout.tsv')
 
     def test_caption_edit_stales_artwork(self):
-        self.replace('data/lineage-rows.tsv', 'A crop with many uses splits.', 'A crop diverges.')
+        path = self.checkout / 'data/lineage-rows.tsv'
+        rows = path.read_text(encoding='utf-8').splitlines()
+        columns = rows[1].split('\t')
+        rows[1] = '\t'.join([*columns[:-1], columns[-1] + ' Edited caption.'])
+        path.write_text('\n'.join(rows) + '\n', encoding='utf-8')
         self.assert_rejected('Release inputs changed: data/lineage-rows.tsv')
 
     def test_coverage_edit_stales_artwork(self):
@@ -60,3 +64,12 @@ class ReleaseCheckTests(TestCase):
         self.replace('data/candidates.tsv', 'Which study tests the camp-follower idea', 'What evidence tests the camp-follower idea')
         result = self.check_release()
         self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_claim_note_edit_keeps_artwork_current(self):
+        self.replace('data/claim-variants.tsv', 'Kailua Kid', 'Kailua Kid of Sierra Seed Company')
+        result = self.check_release()
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_preferred_claim_cannot_leave_an_alternative_open(self):
+        self.replace('data/claim-variants.tsv', 'Open\tAlchimia attributes', 'Preferred\tAlchimia attributes')
+        self.assert_rejected('a Preferred answer cannot coexist with Open alternatives')

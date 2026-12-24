@@ -35,7 +35,7 @@ def file_digests(paths):
 
 def input_digests(content):
     # Research leads and source-read metadata can change independently of the artwork.
-    excluded = {'candidates.tsv', 'evidence-review.tsv', 'sources.tsv', 'adjacent-topic-review.tsv'}
+    excluded = {'candidates.tsv', 'claim-variants.tsv', 'evidence-review.tsv', 'sources.tsv', 'adjacent-topic-review.tsv'}
     tables = (path for path in DATA.glob('*.tsv') if path.name not in excluded)
     code = (ROOT / 'src').glob('*.py')
     digests = file_digests([*tables, *code, ROOT / 'scripts/export_tables.py', ROOT / 'requirements.txt'])

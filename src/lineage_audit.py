@@ -4,9 +4,6 @@ from xml.etree import ElementTree
 
 from content import UNLISTED, joining, mark, parse_sequence
 
-XLINK = '{http://www.w3.org/1999/xlink}href'
-
-
 def svg_groups(path):
     return {node.attrib['id']: node for node in ElementTree.parse(path).iter() if 'id' in node.attrib}
 
@@ -49,7 +46,7 @@ def check_artwork(content, groups):
             continue
         a, b = row['source_id'], row['target_id']
         for origin, other in ((a, b), (b, a)):
-            expect(any(node.get(XLINK) == f'#entry-{other}' for node in groups[f'entry-{origin}'].iter()),
+            expect(any(node.get('data-target') == f'entry-{other}' for node in groups[f'entry-{origin}'].iter()),
                    f'{origin} is missing its matching letter to {other}')
     panel_links = {f'panel-edge/{panel}/{a}/{b}' for panel, a, b in content.panel_links()}
     expect({key for key in groups if key.startswith('panel-edge/')} == panel_links,

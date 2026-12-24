@@ -78,7 +78,7 @@ Open the source behind the claim, not another page that repeats it. Confirm the 
 
 An entry becomes `verified` when it cites at least one tier 1–3 source read as `Full`, `Partial` or `Abstract`. A tier 4 source read directly can support `reported`, which prints with its own mark. The build enforces both. It cannot tell whether the source truly supports the claim, so that judgment is yours.
 
-Put disagreements in [evidence-review.tsv](../data/evidence-review.tsv). When good sources conflict, the poster says so or uses wording both support.
+Record each competing answer in [claim-variants.tsv](../data/claim-variants.tsv). Use [evidence-review.tsv](../data/evidence-review.tsv) for comparisons, corrections and what could settle a question. Weigh sources for the specific claim. Check the identity of the plant or sample, the event actually dated, directness, date of testimony, commercial interest and independence. Several sellers repeating one account provide one line of evidence. Record why you favor an answer and retain the contrary account.
 
 ## 5. Decide on a place
 

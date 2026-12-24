@@ -7,6 +7,7 @@ import csv
 from collections import defaultdict
 from os import environ
 from pathlib import Path
+import re
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -44,6 +45,8 @@ CITABLE_TIERS = {'1', '2', '3'}
 BACKGROUND_TIER = '5'
 DECISIONS = {'Queue', 'Verify', 'Promoted', 'Register', 'Reject'}
 REVIEW_DECISIONS = {'Lineage', 'Archive'}
+CLAIM_FIELDS = {'Date', 'Pedigree', 'Identity', 'Attribution', 'Chemistry', 'Other'}
+CLAIM_ASSESSMENTS = {'Open', 'Preferred', 'Set aside'}
 # Why a named plant earned its place. See docs/architecture.md, Decide what earns a place.
 REASONS = {'Leading', 'Ancestor', 'Trait', 'Use'}
 # How the parents are known, and the strength of line each basis can support.
@@ -55,7 +58,7 @@ SELLER_SIGNALS = {'Store menu', 'Seed catalog'}
 SALE_SIGNALS = SELLER_SIGNALS | {'Orders'}
 SCORE_WEIGHTS = {'explains': 3, 'gap': 2, 'evidence': 2, 'prominence': 1}
 # Documentation that ships with the project. Everything else in docs/ is background.
-GUIDES = {'architecture.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'macos-shell.md',
+GUIDES = {'architecture.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'editorial-roadmap.md', 'macos-shell.md',
           'reconstruction.md', 'research-intake.md'}
 
 
@@ -158,6 +161,7 @@ class Content:
         self.candidates = keyed(table('candidates'), 'id', 'candidates.tsv')
         self.adjacent = keyed(table('adjacent-topic-review'), 'id', 'adjacent-topic-review.tsv')
         self.evidence_review = table('evidence-review')
+        self.claim_variants = table('claim-variants')
         self.cultivars = keyed(table('cultivars'), 'id', 'cultivars.tsv')
         self.market = table('market-snapshot')
         self.links = {}
@@ -170,6 +174,7 @@ class Content:
         self._check_panels()
         self._check_adjacent()
         self._check_candidates()
+        self._check_claim_variants()
         self._check_market()
         self._check_cultivars()
         self._check_reasons()
@@ -202,6 +207,41 @@ class Content:
             require(row['title'] and row['locator'], f'source {key}: needs a title and locator')
             if not row['locator'].startswith('http'):
                 require((ROOT / row['locator']).is_file(), f"source {key}: no file at {row['locator']}")
+
+    def _check_claim_variants(self):
+        groups = defaultdict(list)
+        for n, row in enumerate(self.claim_variants, 2):
+            label = f'claim-variants.tsv:{n}'
+            subject = row['subject_id']
+            require(re.fullmatch(r'[a-z0-9_]+', row['claim_id']), f'{label}: needs a stable claim_id')
+            require(subject in self.entries or subject in self.cultivars, f'{label}: unknown subject {subject}')
+            require(row['field'] in CLAIM_FIELDS and row['assessment'] in CLAIM_ASSESSMENTS,
+                    f'{label}: unknown field or assessment')
+            require(all(row[key].strip() for key in ('question', 'value', 'evidence_note')),
+                    f'{label}: needs a question, value and evidence note')
+            sources = self._cited(row, label)
+            require(sources and all(source['tier'] != BACKGROUND_TIER and source['read_extent'] in READ_DIRECTLY
+                                    for source in sources), f'{label}: cite sources read directly from tiers 1–4')
+            low, high = row['earliest_year'], row['latest_year']
+            if low or high:
+                require(row['field'] == 'Date' and all(re.fullmatch(r'-?[0-9]+', year)
+                                                      for year in (low, high) if year),
+                        f'{label}: year bounds must be integers on a Date row')
+                require(not (low and high) or int(low) <= int(high), f'{label}: reversed year bounds')
+            groups[row['claim_id']].append(row)
+
+        for claim, rows in groups.items():
+            label = f'claim {claim}'
+            subjects = {(row['subject_id'], row['field'], row['question']) for row in rows}
+            values = {row['value'].strip().casefold() for row in rows}
+            require(len(subjects) == 1, f'{label}: all alternatives must answer the same question about one subject')
+            require(len(rows) >= 2 and len(values) == len(rows), f'{label}: needs at least two distinct alternatives')
+            assessments = [row['assessment'] for row in rows]
+            require(assessments.count('Preferred') <= 1,
+                    f'{label}: at most one alternative can be Preferred')
+            require(not {'Open', 'Preferred'} <= set(assessments),
+                    f'{label}: a Preferred answer cannot coexist with Open alternatives')
+            require(set(assessments) != {'Set aside'}, f'{label}: needs at least one live answer')
 
     def _check_types(self):
         for key, row in self.chemical_types.items():
