@@ -11,6 +11,8 @@ from content import (DATA, PAGE_POINTS, REPOSITORY_URL, ROOT, SHEET_INCHES, SHEE
                      unregistered_background)
 from lineage_audit import XLINK, check_artwork, placements, svg_groups
 
+import bibliography
+
 ART = ROOT / 'poster'
 STALE = 'Run make release on a feature branch.'
 
@@ -74,6 +76,8 @@ def main():
     content = Content()
     check_reference(content)
     version = check_print_files(content)
+    require(bibliography.PAGE.is_file() and bibliography.PAGE.read_text(encoding='utf-8') == bibliography.render(content),
+            'docs/bibliography.md is out of date. Run make research.')
     print(f'Checked {len(content.entries)} entries, {len(content.links)} relationships, {len(content.sources)} sources '
           f'and the {SHEET_LABEL} PDF and SVG. {version}.')
     waiting = unregistered_background(content.sources)

@@ -18,20 +18,52 @@ Recent bands get more room per year. Deep time gets one band, because a few well
 
 ## Decide what earns a place
 
-Every addition must meet at least one of these tests, with evidence cited first.
+The poster answers one question for a gardener, a botanist or a patient at a dispensary counter: where did this plant come from? So the choice of plants starts at the shelf and works back.
+
+### Named plants
+
+Every cultivar on the poster needs a `reason` in `entries.tsv`. The build tests the first two against the data. The other two are judgments, so the summary has to make the case.
+
+| Reason | Test |
+| --- | --- |
+| `Leading` | People meet it now. It has a national sales ranking or a major award, or it turns up in two different stores or seed catalogs. |
+| `Ancestor` | It explains something later. A plant in the survey descends from it, or two plants on the poster do. It need not be sold today. |
+| `Trait` | It is the clearest case of a trait that changed the crop, such as CBD in place of THC, or flowering by age. |
+| `Use` | It stands for a major use beyond the flower: fiber, rope, grain, oil or pharmacy medicine. |
+
+Follow these steps in order.
+
+1. **Survey the shelf.** Record what stores, seed companies, sales rankings, awards and official variety lists show in `market-snapshot.tsv`, with the date and place. Mix regions, medical and recreational menus, and US and European seed. One store shows local taste. Paid placement and a catalog's default order are weak signals, so say when that is what you saw.
+2. **Tie names to plants.** Match each name to a row in `cultivars.tsv`. Use `Same name` for the plant itself, including a feminized or autoflowering version. Use `Descendant` when a product is a further cross, such as MAC Stomper from MAC.
+3. **Trace back.** Record the two parents, then their parents, until you reach a landrace or an honest "unknown." Record what kind of evidence stands behind each step.
+4. **Fill the gaps.** `make research` lists parents that several pedigrees name but the poster lacks, and names sold in several places that are not charted. A missing ancestor shared by two families is worth more than another new cross.
+5. **Check the plant, not just the name.** Look for what changed: leaf and habit, flowering, sex, resin, chemistry, use. The [botany guide](botany-guide.md#what-to-record-for-a-cultivar) lists the traits. If a new cross repeats its parents in all of these, the roster is enough.
+6. **Choose a place.** Compare it with its neighbors, then use `Map`, `Card` or `Register`. Plants that miss the cut stay in `cultivars.tsv` for next time.
+
+### Regional strains and landraces
+
+Include one when a charted family runs through it, even if nobody sells it now. Thai, Colombian and Mexican plants explain Haze and Skunk #1. Hindu Kush explains a name found on dozens of labels. Keep the region in the title or note.
+
+### Everything else
+
+An event, finding or practice must meet at least one of these tests, with evidence cited first.
 
 1. **A turning point.** The plant, how it was grown or how people used it was different afterward, across a wide area or a large population. Name the place, period and evidence of scale.
 2. **An important connection.** It explains a link that the poster leaves unclear, such as how a botanical name became a store label or how a field practice became an industry.
 
-Fame alone is not enough, and neither is being first, a colorful story or a well-known cultivar name. A cultivar earns a place when later lines descend from it, or when it opened a new kind of plant. Passing a test earns consideration. Print space is limited, so compare the entry with its neighbors and choose:
+Fame alone is not enough, and neither is being first or a colorful story.
+
+### When space runs short
+
+Give THC and CBD pedigrees the room first, because that is what most readers come for. The breeding lane has the most rows for this reason. Still, keep the main farm crops in view: European and American fiber lines, oilseed and hemp foods, and the size of the harvest today. Cut a lookalike dessert cross before the last fiber cultivar.
 
 | Placement | Use it for |
 | --- | --- |
-| `Map` | A stage most readers need in order to follow the story |
+| `Map` | A stage or plant most readers need in order to follow the story |
 | `Card` | A useful step in one lineage that would crowd the map |
 | `Register` | Sound research worth keeping off the poster |
 
-Watch the balance. North America, the last fifty years, THC and law have the most written about them and will fill the chart if nobody intervenes. Look for Asia, Africa, fiber, food and ordinary growers. An honest gap is better than a weak entry.
+Outside the breeding lane, watch the balance. North America, the last fifty years and law have the most written about them. Look for Asia, Africa, food and ordinary growers. An honest gap is better than a weak entry.
 
 Before removing something, check which story would become unclear. Record the reason in `evidence-review.tsv` if someone might add it back.
 
@@ -54,7 +86,7 @@ Hops, human receptors and synthetic drugs are not cannabis. One can appear if a 
 
 Rank the inputs to each entry by how much they explain. Draw the strongest one on the map if a reader can trace it. Use a matching letter at both ends when the line would cross many lanes. Put other useful inputs on a lineage card and leave the rest in the register.
 
-When a request would add many boxes or lines, explain the cost before editing: smaller labels, longer routes and ambiguous crossings. Offer a swap, a lineage card or a register entry. Nine lanes, eight time bands and nine lineage cards fill the page. Changing any of them is a redesign, so agree on it first.
+When a request would add many boxes or lines, explain the cost before editing: smaller labels, longer routes and ambiguous crossings. Offer a swap, a lineage card or a register entry. Nine lanes, eight time bands and nine lineage cards fill the page. `rows` in `lanes.tsv` shares the height among lanes, and the breeding lane holds 21 cards in each recent band. Changing any of them is a redesign, so agree on it first.
 
 ### Two sheet sizes
 
@@ -78,12 +110,14 @@ The code contains no entries, dates or claims. The title, subtitle, coverage dat
 | Add or remove an entry | `entries.tsv`, then its links, connectors, layout and lineage rows. See the steps below. |
 | Correct a fact, date or source | `entries.tsv` or `relationships.tsv`, plus `sources.tsv` |
 | Shorten printed wording | `print_title` or `print_note` in `map-layout.tsv` |
-| Move a card | `slot` (row 0, 1 or 2) or `x` (0 to 1 across the band) in `map-layout.tsv` |
+| Move a card | `slot` (its row, from 0) or `x` (0 to 1 across the band) in `map-layout.tsv`. The breeding lane fills itself in order of `year`. |
+| Correct a pedigree, trait or chemistry | `cultivars.tsv`, then the matching rows in `relationships.tsv` |
+| Record what stores and seed companies sell | `market-snapshot.tsv` |
 | Add or change a link | `relationships.tsv` for the claim, `map-connectors.tsv` or `lineage-rows.tsv` to draw it |
 | Change a lineage card | `lineages.tsv` for its title and types, `lineage-rows.tsv` for its strands |
 | Change the turning points | `turning_point` in `map-layout.tsv` |
 | Change the chemical types or the "Before the chart" note | `chemical-types.tsv`, `before-chart.tsv` |
-| Rename or recolor a lane | `lanes.tsv` |
+| Rename, recolor or resize a lane | `lanes.tsv` |
 | Change time bands | `time-bands.tsv`. Years must join up and widths must total 3,096 units at either sheet size. |
 | Record research | `sources.tsv`, `candidates.tsv`, `evidence-review.tsv` |
 | Change the sheet size | `DEFAULT_SIZE` in `src/content.py`, then `make release` |
@@ -100,7 +134,7 @@ This example promotes a candidate. The row values are invented to show the forma
 
 2. **Entry.** Add a row to `entries.tsv` using the candidate's ID. Set that candidate's `decision` to `Promoted`.
 
-   `hemp_textiles | Hemp cloth | c. 3000 BCE | -3000 | Fiber | | Map | Cannabis | | | | One-sentence summary. | China | What the evidence covers | F | verified | Limits of the claim. | smith2020`
+   `hemp_textiles | Hemp cloth | c. 3000 BCE | -3000 | Fiber | | Map | Cannabis | | | | | One-sentence summary. | China | What the evidence covers | F | verified | Limits of the claim. | smith2020`
 
 3. **Link.** Add a row to `relationships.tsv`. `rank` 1 is the strongest input to that target.
 
@@ -108,9 +142,11 @@ This example promotes a candidate. The row values are invented to show the forma
 
 4. **Map.** To draw the link, add the pair to `map-connectors.tsv` with `Route` or an unused letter such as `Letter D`. Add a `map-layout.tsv` row only if the default position or wording needs help.
 
-5. **Lineage card.** For a plant in one of the nine lineages, add or extend a strand in `lineage-rows.tsv` and set the entry's `lineage`. Use `>` between steps and commas for inputs that share a step. A colon gives a shorter label.
+   For a cultivar, first add its row to `cultivars.tsv`, with parents and the basis for them. The build checks that the roster and the descent lines agree.
 
-   `8 | 1 | COOKIES | og_kush, durban_poison:Durban line > gsc | One or two sentences.`
+5. **Lineage card.** For a plant in one of the nine lineages, add or extend a strand in `lineage-rows.tsv` and set the entry's `lineage`. Use `>` between steps and commas for inputs that share a step. A colon gives a shorter label. Put `+` before a plant that joins at that step, such as the second parent of the next cross.
+
+   `7 | 1 | COOKIES | og_kush, durban_poison > gsc, +?:Pink Panties > sherbert | One or two short sentences.`
 
    Every neighboring pair needs a row in `relationships.tsv`.
 
@@ -125,6 +161,9 @@ This example promotes a candidate. The row values are invented to show the forma
 | Expected *n* fields, found *m* | Count the tabs on that line. |
 | Verified needs a tier 1–3 source read directly | Open the source, or set the row to `draft`. |
 | A cross has two parents | Mark the older sources `Ancestor`. |
+| Leading needs… or Ancestor needs… | Add the evidence to `market-snapshot.tsv`, pick a truer reason, or leave the plant in the roster. |
+| The roster and `relationships.tsv` differ | Make `parents` and `ancestors` match the descent rows. |
+| `docs/bibliography.md` is out of date | Run `make research`. |
 | The key and the poster disagree | A new mark needs wording in the key. See [the key](reconstruction.md#the-key). |
 | Background notes are leads and cannot be cited | Find the source behind the note. |
 | Cards do not fit in one row | Set a different `slot`, move one entry to a lineage card, or try `make SIZE=48x32`. |

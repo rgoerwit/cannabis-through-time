@@ -15,7 +15,7 @@ Use this guide to rebuild the poster's logic, or to brief an assistant that cann
 | 1996–2015 | Named cultivars, legal reform, rising potency |
 | 2016–26 | Genomes, legal markets, present-day growing |
 
-The bands from 1970 on fill about half the width. The 1937 line marks the start of denser modern coverage. Each band has its own scale, and the footer says so. Use the date of the event. For a finding about the past, use the past date if the entry is about what happened, and the publication date if the entry is about the study. If nobody knows when a cultivar appeared, print "date unknown" and use `year` only to place it.
+The bands from 1970 on fill about half the width. The 1937 line marks the start of denser modern coverage. Each band has its own scale, and the footer says so. Use the date of the event. For a finding about the past, use the past date if the entry is about what happened, and the publication date if the entry is about the study. If nobody knows when a cultivar appeared, print "undated" and use `year` only to place it after its parents. If an award or first sale sets a limit, print "by 2019."
 
 Write dates readers can use: "c. 12,000 years ago," "c. 500 BCE," "1893–94." Keep ranges and error margins in the notes.
 
@@ -79,11 +79,16 @@ Nine cards below the map follow the main plant lineages. A blue tab such as P5 o
 | Card | Lineage | Main type | Basis |
 | --- | --- | --- | --- |
 | P1 | Fiber and seed hemp | III, some I and II | Measured |
-| P2 | South Asian ganja and charas | I | Measured in landraces |
+| P2 | South Asian and tropical plants | I | Measured in landraces |
 | P3 | Afghan and hashish plants | I, some II | Measured ratios. The mapping to II is this project's reading. |
-| P4 | Tropical landraces | I | Measured in landraces |
-| P5–P8 | Skunk and Haze, Northern Lights, Chemdog and OG Kush, Cookies | I | Seller listings |
-| P9 | CBD, CBG and autoflowering | III, with IV | Seller listing and one genetic study |
+| P4 | Skunk, Haze and Dutch seed | I | Seller listings |
+| P5 | Blue, purple and fruit | I | Seller listings |
+| P6 | Chemdog, Diesel and OG Kush | I | Seller listings |
+| P7 | Cookies, Gelato and Runtz | I | Seller listings |
+| P8 | Mints, Cakes and citrus Cookies | I | Seller listings |
+| P9 | CBD lines and autoflowering | III, some II | Seller listings |
+
+Each strand runs from the oldest plant to one a reader may find in a store. A cultivar outside the nine families has no blue tab, and its own card gives its parents.
 
 The strip above the cards explains Types I to V, which describe the ratio of THC to CBD. They are chemical groups and do not show ancestry, so one lineage can hold several. THCV and CBDV are a separate inherited trait and are marked `+`. Published work has no agreed IIa or IIIb. If a group needs dividing, use plain words such as "III · hemp" and "III · resin."
 
@@ -105,8 +110,10 @@ The [botany guide](botany-guide.md) separates wild, feral, cultivated and domest
 | Mark | Meaning |
 | --- | --- |
 | Thin outline | Event, finding or landrace |
-| Dark outline | Named cultivar. The last line gives its type, if sourced, and its breeder. |
+| Dark outline | Named cultivar. In the breeding lane it shows date, breeder and parents. Elsewhere the last line gives its type and breeder, or its parents if no breeder is named. |
 | Blue dashed outline | Another organism, or a compound made by one |
+| Green dot | On sale under its own name in the latest shelf survey |
+| Rust numeral | Chemical type, on breeding cards |
 | Dotted outline | A plant named in an account, with no entry of its own |
 | Tinted fill | A suggested starting point. Use it for five or six entries. |
 | Left stripe | The color of its lane |
@@ -123,8 +130,8 @@ Credit a breeder or firm when the person claimed the work in public or a source 
 | --- | --- | --- |
 | East Asian domestication | Wild Asian populations | Descent route. The note says a single origin is debated. |
 | Average THC triples | Seedless flower | Influence route from the growing lane. |
-| Girl Scout Cookies | OG Kush and a Durban line | Two reported parents, joined by × on card P8. |
-| Skunk #1 | Afghan and tropical landraces | Reported ancestors. The account describes more than one cross. |
+| Girl Scout Cookies | OG Kush and a Durban line | Two reported parents, joined by × on card P7. |
+| Skunk #1 | Afghan, Colombian and Mexican landraces | Reported ancestors. The account describes more than one cross. |
 | One species, two subspecies | The names of Linnaeus and Lamarck | Naming marks. Neither is an ancestor of the other. |
 | US hemp set by delta-9 THC | The 1976 taxonomy | Influence route for the 0.3% figure. The 2025 amendment follows from it. |
 | Jirzankal braziers | None shown | Parallel to two other burial sites. No arrow. |
@@ -138,13 +145,14 @@ The drawing is 3,456 units wide at both sizes and is scaled to the paper. Becaus
 | | 32 × 24 inches | 48 × 32 inches |
 | --- | --- | --- |
 | Drawing height | 2592 units | 2304 units |
-| Lane height | 176 | 136 |
-| Card height, usual width | 46, 240 | 36, 200 |
-| Cards per row in one cell | One, or two in bands at least 344 wide | Two |
-| Largest map title in print | about 13 points | about 15 points |
+| Row height, breeding lane | 56, 48 | 40, 48 |
+| Card height, breeding lane | 46, 40 | 32, 40 |
+| Cards per row in one cell | One, or two in bands at least 344 wide. Three in the breeding lane. | Two, or three in the breeding lane |
+| Cultivar name in print | about 9 points | about 13 points |
+| Smallest pedigree text in print | about 5 points | about 7 points |
 | Lineage card height | 164 | 188 |
 
-Measurements run from the upper left. Content spans x = 54 to 3400. Time bands start at x = 304, and lanes start at y = 304. Each lane has three rows of cards. Card edges and routes sit on an 8-unit grid that leaves a clear channel between rows. Lineage cards are 1106 units wide, in three columns and three rows below the map. A card holds three strands with paired parents, or four or five without.
+Measurements run from the upper left. Content spans x = 54 to 3400. Time bands start at x = 304, and lanes start at y = 304. `rows` in `lanes.tsv` sets the rows in each lane. Card edges and routes sit on an 8-unit grid that leaves a clear channel between rows. Lineage cards are 1106 units wide, in three columns and three rows below the map. A card holds three strands with paired parents, plus one plain strand.
 
 ## Proof checks
 

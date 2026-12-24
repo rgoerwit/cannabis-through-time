@@ -34,6 +34,12 @@ def main():
     fields = list(next(iter(content.entries.values())))
     write_table(out, 'entry-roster', [*fields, 'printed_lane', 'verdict'],
                 ([*row['record'].values(), lane[row['record']['lane']], row['verdict']] for row in result['rows']))
+    on_sale, drawn = content.on_sale(), content.drawn_entries()
+    write_table(out, 'cultivar-roster',
+                [*next(iter(content.cultivars.values())), 'on_poster', 'reason', 'breeder', 'date_label', 'chem_type', 'on_sale'],
+                ([*row.values(), 'yes' if key in drawn else 'no',
+                  *(content.entries.get(key, {}).get(field, '') for field in ('reason', 'breeder', 'date_label', 'chem_type')),
+                  'yes' if key in on_sale else ''] for key, row in content.cultivars.items()))
     write_table(out, 'relationships',
                 ['source_id', 'source_title', 'target_id', 'target_title', 'type', 'strength', 'role', 'rank',
                  'contribution', 'status', 'placement', 'evidence_note', 'sources'],

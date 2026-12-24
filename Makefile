@@ -51,9 +51,11 @@ release: poster
 	mkdir -p data/reference
 	rm -f data/reference/*.tsv
 	cp build/tables/*.tsv data/reference/
+	"$(PYTHON)" scripts/bibliography.py
 
 # Needs only the standard library.
 research:
+	@"$(BOOTSTRAP_PYTHON)" scripts/bibliography.py
 	@"$(BOOTSTRAP_PYTHON)" scripts/research_queue.py
 
 codex:

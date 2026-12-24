@@ -2,7 +2,7 @@
 
 A poster that traces how cannabis evolved, how people domesticated and spread it, and how it is grown and used today. Start with something familiar, such as a store label or a law, and follow the lines back.
 
-**Status:** The structure, build and research process are in place. The chart holds a small starter set that shows how everything works. The research that will fill it is still to come.
+**Status:** A working proof. It traces the plants on store shelves in December 2026 back to their landraces, beside the history of hemp, medicine, science and law. Most cultivar pedigrees come from breeders and sellers, and the poster marks them that way.
 
 [Current proof (PDF)](poster/cannabis-through-time.pdf) · [Image preview](poster/preview.png)
 
@@ -56,7 +56,7 @@ For a chat that cannot see this folder, attach the PDF and [the reconstruction g
 | --- | --- |
 | `make` | Builds and verifies the poster in `build/` |
 | `make sizes` | Builds both sheet sizes for comparison |
-| `make research` | Validates the tables, then lists new files, ranked leads and drafts |
+| `make research` | Validates the tables, updates the bibliography, then lists new files, ranked leads, drafts and gaps in the family tree |
 | `make release` | Builds, then refreshes `poster/` and `data/reference/` |
 | `make check` | Verifies the checked-in tables and print files without the fonts |
 
@@ -71,6 +71,7 @@ For a chat that cannot see this folder, attach the PDF and [the reconstruction g
 | [docs/research-intake.md](docs/research-intake.md) | How material is found, checked and ranked |
 | [docs/reconstruction.md](docs/reconstruction.md) | Time bands, turning points, lanes, line styles, lineage cards, the key, geometry and proof checks |
 | [docs/data-dictionary.md](docs/data-dictionary.md) | Every table and field |
+| [docs/bibliography.md](docs/bibliography.md) | Every source with its address and what was read, generated from the tables |
 | [docs/macos-shell.md](docs/macos-shell.md) | Shell habits that avoid macOS and zsh errors |
 | Other files in [docs/](docs/) | Background notes, not vetted |
 | [src/](src/) | `content.py` checks the tables, `poster.py` draws, `lineage_audit.py` compares the two |

@@ -27,6 +27,11 @@ def main():
     unread = sorted(key for key in cited if content.sources[key]['read_extent'] not in READ_DIRECTLY)
     print(f"\nCited sources nobody has opened yet: {', '.join(unread) or 'none'}")
 
+    print('\nSold in two or more surveyed places, not on the chart:')
+    print('\n'.join(f'  {count}  {name}' for count, name in content.uncharted_names()) or '  none')
+    print('\nParents named by two or more pedigrees, with no entry:')
+    print('\n'.join(f"  {count}  {name:<20} {', '.join(keys)}" for count, name, keys in content.missing_ancestors()) or '  none')
+
     print('\nPoster entries by lane:')
     counts = Counter(row['lane'] for row in content.entries.values() if row['placement'] != 'Register')
     for key, lane in content.lanes.items():

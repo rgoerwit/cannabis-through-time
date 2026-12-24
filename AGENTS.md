@@ -19,6 +19,7 @@ Open only what the task needs.
 | Decide what belongs, or change the chart | `docs/architecture.md` |
 | Judge botanical, domestication or growing claims | `docs/botany-guide.md` |
 | Register, check or rank research | `docs/research-intake.md` |
+| Look for a source or its web address | `docs/bibliography.md` |
 | Edit a table in `data/` | `docs/data-dictionary.md` |
 | Choose a lane, date style or link type | `docs/reconstruction.md` |
 | Write shell commands on macOS | `docs/macos-shell.md` |
@@ -30,8 +31,10 @@ Open only what the task needs.
 - The user's background files in `docs/` are unvetted leads. Never cite, edit, rename or delete them.
 - Mark a claim `verified` only after opening a source that supports it. A search summary does not count.
 - Keep genetic descent, documented influence, borrowed names and mere resemblance apart. Give each line of descent its strength: Strong, Reported or Disputed. A cultivar has at most two parents.
+- Start from plants people can buy now and trace them back. Include the ancestors that explain them, sold or not. Each cultivar needs a `reason`.
+- When space is short, THC and CBD pedigrees come first. Keep the main fiber, seed and food lines in view.
 - Keep entry IDs stable.
-- Never hand-edit `data/reference/`, `poster/` or `build/`. Change the table and run `make release`.
+- Never hand-edit `data/reference/`, `poster/`, `build/` or `docs/bibliography.md`. Change the table and run `make release`.
 - Give present-day claims an as-of date. US cannabis law is contradictory. The 1937 act, the 2018 hemp definition and its 2025 amendment cover it, so don't try to untangle the rest.
 - Keep the plant at the center. Law belongs where it changed growing, breeding or use.
 - History, botany and horticulture only. No medical, legal or growing advice.

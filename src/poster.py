@@ -17,7 +17,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
 from content import (PAGE_POINTS, REPOSITORY_URL, ROOT, SHEET_INCHES, SHEET_LABEL, SIZE, STEM, TITLE, UNLISTED, Content,
-                     mark, parse_sequence, split)
+                     joining, mark, named_plants, parse_sequence, split)
 
 SUBTITLE = 'How the plant evolved, was domesticated and became part of human life'
 COVERAGE = 'Coverage through December 2026'
@@ -41,13 +41,16 @@ PARALLEL_COLOR, ROUTE_COLOR, HALO = '#80551F', '#426158', '#F6F5EA'
 
 # Time grid. Every card edge and route sits on an 8-point lattice.
 GRID_X, GRID_TOP, STEP, CARD_GAP = 304, 304, 8, 32
-LANE_H, CARD_H, SLOT_CENTERS, CARD_MIN, CARD_MAX, PANEL_H = {
-    '48x32': (136, 36, (24, 72, 116), 112, 200, 188),
-    '32x24': (176, 46, (29, 85, 143), 136, 240, 164),
+# Height of one row of cards, and of the card in it. lanes.tsv says how many rows a lane has.
+ROW_H, CARD_H, CARD_MIN, CARD_MAX, PANEL_H = {
+    '48x32': (40, 32, 112, 200, 188),
+    '32x24': (56, 46, 136, 240, 164),
 }[SIZE]
 TYPE = CARD_H/36  # Map type grows with the card.
-PANEL_W, PANEL_TOP = 1106, GRID_TOP + 9*LANE_H + 83
-FOOT = PANEL_TOP + 3*(PANEL_H+5)
+# The breeding lane holds small pedigree cards, up to three across: name, date and breeder, parents.
+PEDIGREE_LANE = 'Breeding'
+PEDIGREE_ROW, PEDIGREE_CARD, PEDIGREE_GAP, PEDIGREE_MAX = 48, 40, 24, 216
+PANEL_W = 1106
 
 # Descent is green, and its line gets lighter and more broken as support weakens.
 # Every other link is blue or ochre, so a borrowed name never looks like a pedigree.
@@ -78,6 +81,7 @@ BOX_KEY = (
     ('turning', 'Numbered turning point, listed above dates'),
     ('tab', 'Go to this lineage card below'),
     ('letter', 'Link continues at the same letter'),
+    ('sale', 'Green dot: on sale in our 2026 survey'),
     ('draft', 'Draft: source still to be read'),
     ('modern', 'Green columns: 1937 onward'),
 )
@@ -249,6 +253,10 @@ class Artwork:
         self.boxes_used.add('draft')
         self.dot(x, y, radius, WHITE, RUST, round(radius*.4, 2))
 
+    def sale(self, x, y, radius=3.6):
+        self.boxes_used.add('sale')
+        self.dot(round(x, 2), y, radius, '#3E8E41', '#3E8E41', .5)
+
     def diamond(self, x, y, radius, number):
         self.boxes_used.add('turning')
         self.path([(x-radius, y), (x, y-radius), (x+radius, y), (x, y+radius)], WHITE, 1.2, fill=RUST, close=True)
@@ -271,7 +279,14 @@ CONTENT = Content()
 ENTRIES, LINKS = CONTENT.entries, CONTENT.links
 LANES = list(CONTENT.lanes.values())
 LANE_INDEX = {lane['lane_id']: i for i, lane in enumerate(LANES)}
-GRID_BOTTOM = GRID_TOP + LANE_H*len(LANES)
+LANE_HEIGHTS = [int(lane['rows'])*(PEDIGREE_ROW if lane['lane_id'] == PEDIGREE_LANE else ROW_H) for lane in LANES]
+LANE_TOPS = [GRID_TOP + sum(LANE_HEIGHTS[:i]) for i in range(len(LANES))]
+GRID_BOTTOM = GRID_TOP + sum(LANE_HEIGHTS)
+PANEL_TOP = H - 111 - 3*(PANEL_H+5)
+FOOT = PANEL_TOP + 3*(PANEL_H+5)
+if GRID_BOTTOM + 76 > PANEL_TOP:
+    raise SystemExit(f'lanes.tsv: the lanes are {GRID_BOTTOM+76-PANEL_TOP} units too tall at {SIZE}. Use fewer rows.')
+ON_SALE = CONTENT.on_sale()
 BOUNDS = [GRID_X]
 for band in CONTENT.bands:
     BOUNDS.append(BOUNDS[-1] + int(band['width_pt']))
@@ -298,6 +313,25 @@ def link_target(entry):
     return f'#entry-{entry}' if entry in CARDS else source_url(ENTRIES[entry])
 
 
+def pedigree_cards(members, lane, band, rows):
+    """Fill the breeding lane down and then across, oldest first, so families read left to right."""
+    low, high = BOUNDS[band]+16, BOUNDS[band+1]-16
+    columns = -(-len(members)//rows)
+    w = int(min(PEDIGREE_MAX, (high-low-PEDIGREE_GAP*(columns-1))/columns)//STEP*STEP)
+    if w < CARD_MIN:
+        raise SystemExit(f"{LANES[lane]['printed_name']}, {CONTENT.bands[band]['label']}: {len(members)} cards need "
+                         f'{columns} columns and will not fit. Move some to a lineage card or the register.')
+    spread = (high-low-w)/max(1, columns-1) if columns > 1 else 0
+    cards = {}
+    for i, entry in enumerate(members):
+        column, row = divmod(i, rows)
+        x = -(-round(low+column*spread)//STEP)*STEP
+        in_column = min(rows, len(members)-column*rows)
+        y = LANE_TOPS[lane]+(row+(rows-in_column)//2)*PEDIGREE_ROW+4
+        cards[entry] = (min(x, (high-w)//STEP*STEP), y, w, PEDIGREE_CARD, lane, band)
+    return cards
+
+
 def plan_cards():
     """Place map entries by lane, time band and row. map-layout.tsv can override either axis."""
     cells = defaultdict(list)
@@ -307,14 +341,20 @@ def plan_cards():
     cards = {}
     for (lane, band), members in cells.items():
         members.sort(key=lambda entry: (int(ENTRIES[entry]['year']), entry))
+        count = int(LANES[lane]['rows'])
+        if LANES[lane]['lane_id'] == PEDIGREE_LANE:
+            cards.update(pedigree_cards(members, lane, band, count))
+            continue
         first, last = (int(CONTENT.bands[band][field]) for field in ('first_year', 'last_year'))
         low, high = BOUNDS[band]+16, BOUNDS[band+1]-24
-        default_slots = {1: [1], 2: [0, 2]}.get(len(members), [0, 1, 2])
+        default_slots = {1: [count//2], 2: [0, count-1]}.get(len(members), list(range(count)))
         rows = defaultdict(list)
         for i, entry in enumerate(members):
             slot = CONTENT.layout.get(entry, {}).get('slot', '')
             rows[int(slot) if slot else default_slots[i % len(default_slots)]].append(entry)
         for slot, row in rows.items():
+            if slot >= count:
+                raise SystemExit(f"map-layout.tsv: {LANES[lane]['printed_name']} has {count} rows, numbered from 0")
             free = high-low-CARD_GAP*(len(row)-1)
             w = int(min(CARD_MAX, free/len(row))//STEP*STEP)
             if w < CARD_MIN:
@@ -332,7 +372,7 @@ def plan_cards():
                 x = round((low+position[entry]*(high-low-w))/STEP)*STEP
                 x = min(max(x, previous+CARD_GAP), high-w-remaining*(w+CARD_GAP))
                 x = -(-x//STEP)*STEP
-                y = GRID_TOP+lane*LANE_H+SLOT_CENTERS[slot]-CARD_H//2
+                y = LANE_TOPS[lane]+slot*ROW_H+(4 if ROW_H == 40 else 6)
                 cards[entry] = (int(x), y, w, CARD_H, lane, band)
                 previous = x+w
     return cards
@@ -362,10 +402,10 @@ class Router:
         self.used_steps, self.used_points = set(), set()
 
     @staticmethod
-    def ports(y, h):
-        """Lattice rows that meet the side of a card, the middle one first."""
+    def ports(y, h, down=False):
+        """Lattice rows that meet the side of a card, the middle one first. Ties go toward the other card."""
         rows = [gy for gy in range(y//STEP+1, (y+h)//STEP+1) if y+5 <= gy*STEP <= y+h-5]
-        return sorted(rows, key=lambda gy: abs(gy*STEP-(y+h/2)))
+        return sorted(rows, key=lambda gy: (abs(gy*STEP-(y+h/2)), -gy if down else gy))
 
     def route(self, source, target):
         ax, ay, aw, ah, *_ = CARDS[source]
@@ -381,7 +421,7 @@ class Router:
             return abs(stop_x-point[0]) + max(0, abs(middle-point[1])-bh/2/STEP)
 
         heap, best, parent = [], {}, {}
-        for i, gy in enumerate(self.ports(ay, ah)):
+        for i, gy in enumerate(self.ports(ay, ah, by > ay)):
             state = (start_x, gy, 0)
             if state[:2] in self.used_points:
                 continue
@@ -527,6 +567,8 @@ def key(d):
             d.text(x+22, y, 'A', 'strong', 15, NAVY, 'center')
         elif kind == 'draft':
             d.draft(x+22, y-5, 5)
+        elif kind == 'sale':
+            d.sale(x+22, y-5, 5)
         elif kind == 'modern':
             d.rect(x, y-13, 44, 17, '#DCEBE3', None)
             d.rect(x, y-13, 3.2, 17, '#6E9B8F')
@@ -560,15 +602,17 @@ def grid(d):
     d.group('Time bands and lanes')
     modern = [i for i, band in enumerate(CONTENT.bands) if band['era'] == 'Modern']
     for k, lane in enumerate(LANES):
-        y = GRID_TOP+k*LANE_H
-        d.rect(LEFT, y, RIGHT-LEFT, LANE_H, '#F5F1E5' if k % 2 == 0 else '#F8F4EA')
+        y, tall = LANE_TOPS[k], LANE_HEIGHTS[k]
+        d.rect(LEFT, y, RIGHT-LEFT, tall, '#F5F1E5' if k % 2 == 0 else '#F8F4EA')
         if modern:
-            d.rect(BOUNDS[modern[0]], y, RIGHT-BOUNDS[modern[0]], LANE_H, '#EEF3EA' if k % 2 == 0 else '#F3F5EC')
-        d.rect(LEFT, y, GRID_X-LEFT-6, LANE_H, lane['fill'])
-        d.rect(LEFT, y, 5, LANE_H, lane['stripe'])
+            d.rect(BOUNDS[modern[0]], y, RIGHT-BOUNDS[modern[0]], tall, '#EEF3EA' if k % 2 == 0 else '#F3F5EC')
+        d.rect(LEFT, y, GRID_X-LEFT-6, tall, lane['fill'])
+        d.rect(LEFT, y, 5, tall, lane['stripe'])
         d.line(LEFT, y, RIGHT, y, '#D5D9CC', 1.1)
-        d.text(77, y+LANE_H/2-18, lane['printed_name'], 'cond', fit(lane['printed_name'], 'cond', 30, 212, 18, 'Lane'), lane['stripe'])
-        d.paragraph(78, y+LANE_H/2+10, lane['description'], 208, 16, 20)
+        large = 30 if tall >= 100 else 25
+        d.text(77, y+tall/2-(18 if tall >= 100 else 13), lane['printed_name'], 'cond',
+               fit(lane['printed_name'], 'cond', large, 212, 18, 'Lane'), lane['stripe'])
+        d.paragraph(78, y+tall/2+(10 if tall >= 100 else 8), lane['description'], 208, 16 if tall >= 100 else 14.5, 20 if tall >= 100 else 17)
     for j, x in enumerate(BOUNDS):
         start = bool(modern) and j == modern[0]
         d.line(x, GRID_TOP, x, GRID_BOTTOM, '#6E9B8F' if start else '#D7DCD0', 3.2 if start else .9)
@@ -593,6 +637,66 @@ def network(d):
     return len(pairs)
 
 
+def pedigree(entry):
+    """Printed parents of a plant, or its older ancestors when the immediate cross is not known."""
+    row = CONTENT.cultivars.get(entry)
+    if not row:
+        return ''
+    parents, ancestors = named_plants(row['parents']), named_plants(row['ancestors'])
+    def name(plant, label):
+        known = CONTENT.cultivars.get(plant)
+        if '×' in label:
+            return f'({label})'  # A parent that is itself a cross.
+        return label or (known['short_name'] or known['name'] if known else print_title(plant))
+    if parents:
+        text = ' × '.join(name(*plant) for plant in parents)
+        return f'Selected from {text}' if len(parents) == 1 else text
+    if ancestors:
+        return 'From ' + ', '.join(name(*plant) for plant in ancestors)
+    return 'Parents not known'
+
+
+def pedigree_text(d, entry, x, y, w):
+    """Name, date and breeder, then parents, with the chemical type at the lower right."""
+    row, layout, inner = ENTRIES[entry], CONTENT.layout.get(entry, {}), w-16
+    label, right = f'entry {entry}', x+w-4
+    stripe = CONTENT.lanes[row['lane']]['stripe']
+    if row['lineage']:
+        d.tab(right-20, y+16.2, 20, 9.4, row['lineage'])
+    if entry in ON_SALE:
+        d.sale(right-4, y+9, 3.6)
+        right -= 12
+    if row['status'] == 'draft':
+        d.draft(right-4, y+9, 3.4)
+        right -= 12
+    name = print_title(entry)
+    d.text(x+9, y+14, name, 'strong', fit(name, 'strong', 13.6, right-x-11, 10, label))
+    date = f"{row['date_label']} · {row['evidence_code']}"
+    size = fit(date, 'strong', 8.8, inner, 7.4, label)
+    d.text(x+9, y+24.5, date, 'strong', size, stripe)
+    if row['breeder'] and row['breeder'] != 'Not named':
+        left = x+9+width(date+'  ', 'strong', size)
+        space = x+w-(28 if row['lineage'] else 6)-left
+        d.text(round(left, 2), y+24.5, row['breeder'], 'body', fit(row['breeder'], 'body', 8.8, space, 6.6, f'{label} breeder'), MUTED)
+    if row['chem_type']:
+        d.rect(x+w-19, y+27.5, 15, 10, RUST, None, 0, 2)
+        d.text(x+w-11.5, y+35.6, row['chem_type'], 'strong', 8.4, '#FFFFFF', 'center')
+        inner -= 16
+    jumps = JUMPS.get(entry)
+    if jumps:
+        text, other, kind = sorted(jumps)[0]
+        color, weight, dash = LINE_STYLES[kind]
+        d.lines_used.add(kind)
+        d.path([(x+9, y+32.6), (x+18, y+32.6)], color, 1.6*weight, dash and [1.5, 2])
+        d.text(x+21, y+35.8, text, 'strong', fit(text, 'strong', 8.8, inner-12, 6.6, label), NAVY, href=f'#entry-{other}')
+        return
+    text = layout.get('print_note') or pedigree(entry)
+    if text:
+        d.text(x+9, y+35.8, text, 'body', fit(text, 'body', 8.8, inner, 7.4, f'{label} parents'), INK)
+    if entry in TURNING:
+        d.diamond(x-1, y+1, 9.5, TURNING[entry])
+
+
 def map_entries(d):
     d.group('Entries')
     for entry, (x, y, w, h, lane_index, _) in sorted(CARDS.items(), key=lambda item: (item[1][4], item[1][0], item[1][1])):
@@ -602,6 +706,10 @@ def map_entries(d):
         d.bookmark(f'entry-{entry}', x-32, y-30)
         layout = CONTENT.layout.get(entry, {})
         entry_box(d, x, y, w, h, lane, row['box'], highlighted=layout.get('highlight') == 'yes')
+        if lane['lane_id'] == PEDIGREE_LANE:
+            pedigree_text(d, entry, x, y, w)
+            d.end()
+            continue
         k = TYPE
         date = f"{row['date_label']} · {row['evidence_code']}"
         d.text(x+9, y+9.5*k, date, 'strong', fit(date, 'strong', 9.6*k, w-9-44*k, 7.4*k, label), lane['stripe'])
@@ -609,10 +717,13 @@ def map_entries(d):
             d.draft(x+w-37*k, y+6.5*k, 3.6*k)
         if row['lineage']:
             d.tab(x+w-29*k, y+1.5*k, 26*k, 9.5*k, row['lineage'])
+        if entry in ON_SALE:
+            d.sale(x+w-(46 if row['status'] == 'draft' else 37)*k, y+6.5*k, 3.4*k)
         name = print_title(entry)
         jumps = JUMPS.get(entry)
         if row['box'] == 'Cultivar':
-            note = ' · '.join(part for part in (row['chem_type'] and f"Type {row['chem_type']}", row['breeder']) if part)
+            credit = pedigree(entry) if row['breeder'] == 'Not named' else row['breeder']
+            note = ' · '.join(part for part in (row['chem_type'] and f"Type {row['chem_type']}", credit) if part)
         elif row['also_lane']:
             note = f"Also: {CONTENT.lanes[row['also_lane']]['printed_name']}"
         else:
@@ -638,16 +749,25 @@ def map_entries(d):
     d.end()
 
 
+SEQUENCE_W, CAPTION_X = 640, 822
+
+
+def strand_weight(row):
+    """Rows with side-by-side parents need more height than a plain chain."""
+    return {1: 1, 2: 1.6}.get(max(len(column) for column in parse_sequence(row['sequence'])), 2.2)
+
+
 def draw_strand(d, panel, x, y, stride, row):
     d.line(x+17, y, x+PANEL_W-25, y, '#DDDCCF', .8)
     label = f"P{panel} row {row['row']}"
     middle = y+stride/2
     d.text(x+17, middle+3.5, row['strand'], 'strong', fit(row['strand'], 'strong', 10.6, 142, 8, label), MUTED)
+    joins = joining(row['sequence'])
     columns = [[(entry, name or ENTRIES[entry]['title']) for entry, name in column] for column in parse_sequence(row['sequence'])]
     widths = [max(width(name, 'strong', 14) for _, name in column)+12 for column in columns]
     steps = max(1, len(columns)-1)
-    scale = min(1, (480-34*steps)/sum(widths))
-    gap = min(76, (480-sum(widths)*scale)/steps)  # Long enough to tell the line styles apart.
+    scale = min(1, (SEQUENCE_W-30*steps)/sum(widths))
+    gap = min(76, (SEQUENCE_W-sum(widths)*scale)/steps)  # Long enough to tell the line styles apart.
     if scale < .6:
         raise SystemExit(f'{label}: the sequence is too long. Shorten labels or split the row.')
     left, drawn = x+164, []
@@ -677,7 +797,8 @@ def draw_strand(d, panel, x, y, stride, row):
             placed.append((entry, left, center, w))
         drawn.append(placed)
         left += w+gap
-    for (first, second), column in zip(zip(drawn, drawn[1:]), columns):
+    for n, ((first, second), column) in enumerate(zip(zip(drawn, drawn[1:]), columns)):
+        second = [target for i, target in enumerate(second) if i not in joins[n+1]]
         if any(CONTENT.is_cross(column, target[0]) for target in second):
             d.lines_used.add('Cross')
             right = max(ax+aw for _, ax, _, aw in first)
@@ -701,11 +822,14 @@ def draw_strand(d, panel, x, y, stride, row):
                              f'width="{bx-ax-aw}" height="{bottom-top}" fill="transparent"/></a>')
                 d.end()
     size = min(13, stride*.5)
-    lines = wrap(row['caption'], 'body', size, 428)
+    lines = wrap(row['caption'], 'body', size, PANEL_W-CAPTION_X-14)
+    if len(lines)*size*1.05 > stride:
+        size = max(10, stride/len(lines)/1.05)
+        lines = wrap(row['caption'], 'body', size, PANEL_W-CAPTION_X-14)
     if len(lines)*size*1.05 > stride:
         raise SystemExit(f'{label}: the caption needs fewer words')
     for i, line in enumerate(lines):
-        d.text(x+660, middle+size*.3+size*1.08*(i-(len(lines)-1)/2), line, 'body', size)
+        d.text(x+CAPTION_X, middle+size*.3+size*1.08*(i-(len(lines)-1)/2), line, 'body', size)
 
 
 def type_badges(d, x, y, main, also):
@@ -766,9 +890,10 @@ def lineage_cards(d):
         rows = sorted((row for row in CONTENT.panel_rows if row['panel'] == number), key=lambda row: int(row['row']))
         if not rows:
             d.text(x+17, y+80, 'No sourced lineage yet. See data/candidates.tsv for open leads.', 'body', 14, MUTED)
-        for n, row in enumerate(rows):
-            stride = (PANEL_H-46)/max(len(rows), 2)
-            draw_strand(d, number, x, y+42+n*stride, stride, row)
+        unit, top = (PANEL_H-46)/max(sum(map(strand_weight, rows)), 2), y+42
+        for row in rows:
+            draw_strand(d, number, x, top, unit*strand_weight(row), row)
+            top += unit*strand_weight(row)
         d.end()
     d.end()
 
