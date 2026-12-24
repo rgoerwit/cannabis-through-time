@@ -1,4 +1,5 @@
 """Check source tables and the committed print files without rendering fonts."""
+import json
 import re
 from pathlib import Path
 import sys
@@ -7,19 +8,34 @@ from pypdf import PdfReader
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 
-from content import (DATA, PAGE_POINTS, REPOSITORY_URL, ROOT, SHEET_INCHES, SHEET_LABEL, STEM, Content, table,
+from content import (DATA, DEFAULT_SIZE, PAGE_POINTS, REPOSITORY_URL, SHEET_INCHES, SHEET_LABEL, STEM, Content, table,
                      unregistered_background)
-from lineage_audit import XLINK, check_artwork, placements, svg_groups
+from lineage_audit import check_artwork, placements, svg_groups
 
 import bibliography
+from release_poster import ART, MANIFEST, input_digests, output_digests
 
-ART = ROOT / 'poster'
 STALE = 'Run make release on a feature branch.'
 
 
 def require(condition, message):
     if not condition:
         raise SystemExit(message)
+
+
+def check_manifest(content):
+    try:
+        saved = json.loads(MANIFEST.read_text(encoding='utf-8'))
+        current = {'inputs': input_digests(content), 'outputs': output_digests()}
+    except (OSError, ValueError) as error:
+        raise SystemExit(f'Release manifest or files: {error}. {STALE}') from error
+    require(isinstance(saved, dict) and saved.get('size') == DEFAULT_SIZE,
+            f'Release manifest has the wrong sheet size. {STALE}')
+    for kind, digests in current.items():
+        expected = saved.get(kind)
+        require(isinstance(expected, dict), f'Release manifest is missing {kind}. {STALE}')
+        changed = sorted(path for path in expected.keys() | digests.keys() if expected.get(path) != digests.get(path))
+        require(not changed, f'Release {kind} changed: {", ".join(changed)}. {STALE}')
 
 
 def check_reference(content):
@@ -46,17 +62,18 @@ def check_reference(content):
 def check_print_files(content):
     groups = svg_groups(ART / f'{STEM}.svg')
     check_artwork(content, groups)
-    svg = (ART / f'{STEM}.svg').read_text(encoding='utf-8')[:400]
+    svg = (ART / f'{STEM}.svg').read_text(encoding='utf-8')
     wide, high = SHEET_INCHES
-    require(f'width="{wide}in" height="{high}in"' in svg, f'The checked-in SVG is not {SHEET_LABEL}. {STALE}')
+    require(f'width="{wide}in" height="{high}in"' in svg[:400], f'The checked-in SVG is not {SHEET_LABEL}. {STALE}')
     pdf = PdfReader(ART / f'{STEM}.pdf')
     require(len(pdf.pages) == 1 and tuple(pdf.pages[0].mediabox) == (0, 0, *PAGE_POINTS),
             f'The checked-in PDF must be one {SHEET_LABEL} page. {STALE}')
     page = pdf.pages[0]
-    annotations = page.get('/Annots', [])
+    require(not page.get('/Annots') and 'href=' not in svg, 'Use a printed address for poster provenance')
     require({'version-label', 'print-provenance'} <= groups.keys(), 'The SVG is missing a version label')
     version, footer = groups['version-label'][0].text, groups['print-provenance']
-    require(footer[0].text == version and page.extract_text().count(version) == 2,
+    printed_text = page.extract_text()
+    require(footer[0].text == version and printed_text.count(version) == 2,
             'The title and footer must show the same version in the PDF and SVG')
     tag = r'print-\d{4}-\d{2}-\d{2}(?:-r\d+)?'
     printed = re.fullmatch(rf'Print edition ({tag})', version)
@@ -64,9 +81,8 @@ def check_print_files(content):
     require(printed or proof, 'The poster needs a print tag or a working-proof code')
     base = (printed or proof)[1]
     expected = f'{REPOSITORY_URL}/releases/download/{base}/{STEM}.pdf' if base else REPOSITORY_URL
-    require(footer[1].get(XLINK) == expected, 'The SVG footer links to the wrong place')
-    require(any(item.get_object().get('/A', {}).get('/URI') == expected for item in annotations),
-            'The PDF footer must carry the same link as the SVG')
+    require(footer[1].text and footer[1].text.endswith(expected) and expected in printed_text,
+            'Both footers must print the correct project or edition address')
     if printed:
         require(not content.drafts(), f'A print edition cannot contain drafts: {", ".join(content.drafts())}')
     return version
@@ -74,6 +90,7 @@ def check_print_files(content):
 
 def main():
     content = Content()
+    check_manifest(content)
     check_reference(content)
     version = check_print_files(content)
     require(bibliography.PAGE.is_file() and bibliography.PAGE.read_text(encoding='utf-8') == bibliography.render(content),

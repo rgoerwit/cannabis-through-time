@@ -1,5 +1,5 @@
 panel	row	strand	sequence	caption
-1	1	FROM CROP TO TYPE	domestication:Domestication > divergence:Types part > hemp_types:Hemp today	A crop with many uses splits. One branch is kept for stalk and seed.
+1	1	FROM CROP TO TYPE	domestication:Domestication > divergence:Types part > hemp_types:Hemp today	Stalk, seed and drug lines diverge. A single origin is debated.
 1	2	EUROPEAN FIBER	italian_hemp > kompolti, fibrimon > felina	Fibrimon also has Russian and Turkish ancestors. Kompolti went into rope and fabric.
 1	3	OILSEED	divergence:Types part > finola	Bred in Finland from two Russian strains.
 2	1	THE DRUG BRANCH	divergence:Types part > south_asian:Ganja and charas > tropical_landraces > durban_poison	Tall, late plants adapt to the tropics.
@@ -7,24 +7,24 @@ panel	row	strand	sequence	caption
 2	3	INTO SKUNK	tropical_landraces > colombian_gold, acapulco_gold > skunk1	Few stores sell these now, but most hybrids go back to plants like them.
 2	4	INTO HAZE	tropical_landraces > thai > haze	With Colombian and Mexican plants, by the usual story.
 3	1	INTO SKUNK	afghan_landraces > skunk1 > uk_cheese	Compact, pungent plants noticed by Western breeders in the 1970s.
-3	2	INDOOR LINES	afghan_landraces, thai > northern_lights	Short stature and early flowering suit small spaces.
-3	3	KUSH	afghan_landraces > hindu_kush > og_kush	The name is certain. The descent is not.
-4	1	HAZE IN HOLLAND	skunk1, northern_lights, haze > super_silver_haze, +?:Lemon Skunk > super_lemon_haze	Three older plants meet in the Dutch seed trade.
+3	2	INDOOR LINES	afghan_landraces, thai > northern_lights	Northern Lights: compact and resinous, suited to small spaces.
+3	3	KUSH	afghan_landraces > hindu_kush > og_kush	Hindu Kush is suggested ancestry. See P6 for competing accounts.
+4	1	HAZE IN HOLLAND	skunk1, northern_lights, haze > super_silver_haze, +?:Lemon Skunk > super_lemon_haze	Skunk: sweet and uniform. Haze: citrus to spice, flowers late.
 4	2	JACK HERER	haze, ?:NL #5 × Shiva Skunk > jack_herer	Credited to Sensi Seeds.
 4	3	WHITE WIDOW	?:Brazilian, ?:South Indian > white_widow	Two landraces. Leafly credits Green House Seeds.
-5	1	BLUE DREAM	thai > blueberry, +haze > blue_dream	The most-ordered cultivar of 2026 is two steps from landraces.
+5	1	BLUE DREAM	thai > blueberry, +haze > blue_dream	Reported Blueberry and Haze. The exact cuts are disputed.
 5	2	PURPLE	mendocino_purps > granddaddy_purple, +?:Larry OG > purple_punch, +?:Clementine > mimosa	Purple plants from Mendocino County reach today’s seed catalogs.
-5	3	PINEAPPLE	trainwreck, ?:Hawaiian > pineapple_express	Second in national orders in 2026.
+5	3	PINEAPPLE	trainwreck, ?:Hawaiian > pineapple_express	Second in Leafly’s 2026 order sample.
 6	1	SOUR DIESEL	chemdog, ?:Skunk or DNL > sour_diesel	Accounts agree on Chemdog and disagree on the pollen parent.
-6	2	OG KUSH	chemdog, ?:Kush hybrid > og_kush > face_off_og, +gsc > dosidos	One of several stories. Another makes OG Kush a selfed Chemdog.
+6	2	OG KUSH	chemdog, ?:Kush hybrid > og_kush > face_off_og, +gsc > dosidos	Parents disputed: a cross, or selfed Chemdog. Lab samples lead with myrcene and limonene.
 6	3	GMO	chemdog, gsc > gmo	Chemdog meets its own descendants through Cookies.
-7	1	COOKIES	og_kush, durban_poison:Durban line > gsc, +?:Pink Panties > sherbert	An OG Kush type crossed with a Durban hybrid.
+7	1	COOKIES	og_kush, durban_poison:Durban line > gsc, +?:Pink Panties > sherbert	The Durban parent is disputed. Lab samples lead with caryophyllene.
 7	2	GELATO AND RUNTZ	sherbert, gsc:Thin Mint GSC > gelato, +zkittlez > runtz	A cross back to Cookies, then candy scent from Zkittlez.
 7	3	BACK AGAIN	sherbert, gelato > jealousy, +?:Biscotti × Sherb > permanent_marker	Relatives crossed with relatives narrow the family.
 8	1	CAKES	animal_cookies, ?:SinMint > animal_mints, +triangle_kush > wedding_cake	Animal Cookies is itself a child of Girl Scout Cookies.
 8	2	CAP JUNKY	animal_mints, bubba_kush > kush_mints, +alien_cookies > cap_junky	On both Minnesota menus, December 2026.
 8	3	SUPER BOOF	gsc, tangie > tropicana_cookies, +?:Black Cherry Punch > super_boof	Citrus comes from Tangie, a Skunk #1 cross.
-9	1	CBD SELECTION	?:MK Ultra, ?:G13 Haze > cannatonic > acdc	ACDC is listed at 13% CBD and 1% THC.
+9	1	CBD SELECTION	?:MK Ultra, ?:G13 Haze > cannatonic > acdc	Selection reported. ACDC, Oracle and Cannatonic labels overlapped.
 9	2	BRED FOR CBD	sour_diesel, ?:NYC Diesel > sour_tsunami	Lawrence Ringo worked on it for over four years.
 9	3	HEMP EXTRACT	?:Drug type, ?:Hemp > charlottes_web	Said to cross marijuana with hemp. Others dispute it.
 9	4	AUTOFLOWERING	?:Mexican Rudy > lowryder	Flowers by age. Also bred from two drug types.

@@ -8,7 +8,7 @@ Tables are UTF-8 text with tabs between fields and one header row. Quotation mar
 - Every row needs as many fields as the header, so empty fields keep their tabs.
 - `sources` fields hold source IDs, never web addresses. Register the source first.
 - Tier 5 sources can appear in the research tables. They cannot support an entry or relationship.
-- `year` is for sorting. Put "c." and ranges in `date_label`.
+- `year` is for sorting. Use `date_label` for approximate, bounded, disputed or unknown dates. Record sourced alternatives in `claim-variants.tsv`.
 - Printed titles fit in about 28 characters. Set `print_title` in `map-layout.tsv` when the full title is longer.
 - Run `make research` to check every table. It reports the file and line at fault.
 
@@ -18,11 +18,20 @@ Tables are UTF-8 text with tabs between fields and one header row. Quotation mar
 | --- | --- |
 | `sources.tsv` | `id`; `tier` 1–5; `kind`; `title`; `locator`, a web address or a path in this repo; `read_extent` (Full, Partial, Abstract, Secondary, Unread); `read_date`; `notes` |
 | `candidates.tsv` | `id`; `proposal`; `lane`; `approx_date`; `lead_sources`; `question` to answer; `explains`, `gap`, `evidence`, `prominence`, each 0–3; `decision` (Queue, Verify, Promoted, Register, Reject); `rationale` |
-| `market-snapshot.tsv` | `observed_on`; `source`; `signal` (Orders, Award, Store menu, Seed catalog, Official list); `name` as sold; `cultivar_id`, empty if not in the roster; `match` (Same name or Descendant); `rank`, only if the source ranks; `form`; `detail`. A cultivar on sale under its own name gets a green dot. |
+| `market-snapshot.tsv` | `observed_on`; `source`; `signal` (Orders, Award, Store menu, Seed catalog, Official list); `name` as listed; `cultivar_id`, empty if unmatched; `match` (Same name or Descendant); `rank`, only if the source ranks; `form`; `detail`. Same-name Orders, Store menu and Seed catalog rows support the green dot. |
 | `evidence-review.tsv` | `claim`; `assessment`; `reasoning`; `sources`. Corrections, conflicts and settled arguments. |
+| `claim-variants.tsv` | `claim_id`; `subject_id` from the entry or cultivar register; `field` (Date, Pedigree, Identity, Attribution, Chemistry, Other); `question`; `value`; `earliest_year`; `latest_year`; `assessment` (Open, Preferred, Set aside); `evidence_note`; `sources`. |
 | `adjacent-topic-review.tsv` | `id`; `decision` (Lineage or Archive); `cannabis_ids` it helps explain; `rationale`; `sources` |
 
 Tiers and scoring are explained in the [research guide](research-intake.md).
+
+### Competing claims
+
+Use one row per distinct answer. Keep `claim_id`, `subject_id`, `field` and `question` the same for the group. Give each answer at least one directly read source from tiers 1–4. Keep an isolated estimate in the entry's evidence note. Put an unresolved question without sourced alternatives in `candidates.tsv`.
+
+- `Open` keeps an answer in consideration. Use it for each live alternative. `Preferred` selects one answer for the stated scope with documented reasons. `Set aside` preserves an answer whose evidence has been outweighed or shown to address a different claim. Each group needs at least one live answer. A group with a preferred answer has no open alternatives.
+- Date alternatives may have one or two inclusive year bounds. Use signed integers, with BCE negative. For `by 2008` set only `latest_year`. Use equal values for an exact year. Leave unsupported bounds blank and keep approximate wording in `value`.
+- Keep immediate parents together within one account. An alternative may name up to two immediate parents and describe earlier ancestors in its note. The register is independent of printed routes. Update the chart tables when its wording or links should change, and check that any preferred answer agrees with the printed treatment.
 
 ## Chart tables
 
@@ -36,7 +45,7 @@ Tiers and scoring are explained in the [research guide](research-intake.md).
 | `lane`, `also_lane` | Main lane and an optional second one, by `lane_id` |
 | `placement` | Map, Card (lineage card only) or Register |
 | `box` | Cannabis for an event, finding or landrace; Cultivar; or Related for another organism or compound |
-| `chem_type` | I to V, or empty if no source gives it |
+| `chem_type` | I to V, `+V` for a THCV-rich line, or empty if no source gives it |
 | `breeder` | Person or firm credited. Required for a cultivar, even if it is "Unknown" or "Disputed." |
 | `lineage` | The lineage card, 1–9, named on its blue tab. The entry must appear on that card. |
 | `reason` | Leading, Ancestor, Trait or Use. Required for a cultivar. See [what earns a place](architecture.md#named-plants). |
@@ -73,6 +82,7 @@ Tiers and scoring are explained in the [research guide](research-intake.md).
 | `before-chart.tsv` | `label`; `date_label`; `status`; `evidence_note`; `sources` |
 | `lanes.tsv` | `lane_id`; `printed_name`; `description`; `rows` of cards; `stripe` and `fill` colors |
 | `time-bands.tsv` | `label`; `first_year`; `last_year`; `width_pt`, in drawing units; `era` (Earlier or Modern, which sets the shading) |
+| `periods.tsv` | `label`; `row`, 0 to 2; `first_year`; `last_year`; `start_edge` and `end_edge` (Dated or Loose, which prints a broken end); `lane`, which sets the color |
 
 ## Generated tables
 
@@ -86,4 +96,5 @@ Tiers and scoring are explained in the [research guide](research-intake.md).
 | `ranked-inputs.tsv` | Inputs to each entry, strongest first |
 | `map-entries.tsv`, `map-routes.tsv`, `lineage-rows.tsv`, `turning-points.tsv` | Exact printed text, positions and connections |
 | `chronology.tsv` | Time bands with positions and entry counts |
-| `research-queue.tsv` | Open candidates by score |
+
+Use `make research` to see the live candidate queue.

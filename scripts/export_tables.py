@@ -10,7 +10,7 @@ from pypdfium2 import PdfDocument
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 
 import poster
-from content import PAGE_POINTS, SHEET_LABEL, parse_sequence, score
+from content import PAGE_POINTS, SHEET_LABEL, parse_sequence
 from lineage_audit import audit, svg_groups
 
 
@@ -30,6 +30,8 @@ def main():
     lane = {key: row['printed_name'] for key, row in content.lanes.items()}
     out = poster.OUTPUT / 'tables'
     out.mkdir(exist_ok=True)
+    for old in out.glob('*.tsv'):
+        old.unlink()
 
     fields = list(next(iter(content.entries.values())))
     write_table(out, 'entry-roster', [*fields, 'printed_lane', 'verdict'],
@@ -73,11 +75,6 @@ def main():
     write_table(out, 'chronology', ['time_band', 'first_year', 'last_year', 'left_pt', 'right_pt', 'entries'],
                 ([band['label'], band['first_year'], band['last_year'], poster.BOUNDS[i], poster.BOUNDS[i+1], counts[i]]
                  for i, band in enumerate(content.bands)))
-    ranked = sorted(content.candidates.values(), key=lambda row: (-score(row), row['id']))
-    write_table(out, 'research-queue', ['score', 'id', 'proposal', 'lane', 'decision', 'question'],
-                ([score(row), row['id'], row['proposal'], lane[row['lane']], row['decision'], row['question']]
-                 for row in ranked if row['decision'] in {'Queue', 'Verify'}))
-
     pdf = PdfReader(pdf_path)
     if len(pdf.pages) != 1 or tuple(pdf.pages[0].mediabox) != (0, 0, *PAGE_POINTS):
         raise SystemExit(f'The PDF must be one {SHEET_LABEL} page.')

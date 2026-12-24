@@ -79,13 +79,13 @@ observed_on	source	signal	name	cultivar_id	match	rank	form	detail
 2026-12	northatlantic	Seed catalog	Acapulco Gold	acapulco_gold	Same name	3	Seed	
 2026-12	northatlantic	Seed catalog	Mandarin Cookies V2			4	Seed	
 2026-12	northatlantic	Seed catalog	PhenoHunters			5	Seed	
-2026-12	northatlantic	Seed catalog	Blue Dream Auto	blue_dream	Same name	6	Seed	
+2026-12	northatlantic	Seed catalog	Blue Dream Auto			6	Seed	Autoflowering listing. Parentage was not verified.
 2026-12	northatlantic	Seed catalog	Blackberry Auto			7	Seed	
 2026-12	northatlantic	Seed catalog	Runtz Muffin	runtz	Descendant	8	Seed	
-2026-12	northatlantic	Seed catalog	Dos Si Dos 33	dosidos	Same name	9	Seed	
+2026-12	northatlantic	Seed catalog	Dos Si Dos 33	dosidos	Descendant	9	Seed	Barney’s Farm documents a cross with Gelato #33 (barneys_dosidos33).
 2026-12	northatlantic	Seed catalog	Blueberry Muffin	blueberry_muffin	Same name	10	Seed	
-2026-12	northatlantic	Seed catalog	Dos Si Dos Auto	dosidos	Same name	11	Seed	
-2026-12	northatlantic	Seed catalog	Wedding Cake Auto	wedding_cake	Same name	12	Seed	
+2026-12	northatlantic	Seed catalog	Dos Si Dos Auto			11	Seed	Autoflowering listing. Parentage was not verified.
+2026-12	northatlantic	Seed catalog	Wedding Cake Auto			12	Seed	Autoflowering listing. Parentage was not verified.
 2026-12	humboldt_seed	Seed catalog	Blueberry Cupcake				Seed	
 2026-12	humboldt_seed	Seed catalog	Blueberry Muffin	blueberry_muffin	Same name		Seed	
 2026-12	humboldt_seed	Seed catalog	Blueberry Pancakes				Seed	
@@ -118,7 +118,7 @@ observed_on	source	signal	name	cultivar_id	match	rank	form	detail
 2026-12	rqs_catalog	Seed catalog	Skunk #1	skunk1	Same name		Seed	
 2026-12	barneys_catalog	Seed catalog	Mimosa x Orange Punch	mimosa	Descendant		Seed	
 2026-12	barneys_catalog	Seed catalog	Gorilla Z				Seed	
-2026-12	barneys_catalog	Seed catalog	Dos Si Dos 33	dosidos	Same name		Seed	
+2026-12	barneys_catalog	Seed catalog	Dos Si Dos 33	dosidos	Descendant		Seed	Barney’s Farm documents a cross with Gelato #33 (barneys_dosidos33).
 2026-12	barneys_catalog	Seed catalog	LSD				Seed	
 2026-12	barneys_catalog	Seed catalog	Runtz x Layer Cake	runtz	Descendant		Seed	
 2026-12	barneys_catalog	Seed catalog	Banana Runtz F1	runtz	Descendant		Seed	
@@ -156,3 +156,6 @@ observed_on	source	signal	name	cultivar_id	match	rank	form	detail
 2026-12	leafly_blueberry	Award	Blueberry	blueberry	Same name		Flower	Cannabis Cup 2000
 2026-12	leafly_original_glue	Award	Original Glue	original_glue	Same name		Flower	Cannabis Cups 2014
 2026-12	leafly_animal_face	Award	Animal Face	animal_face	Same name		Flower	Emerald Cup 2022
+2021	cup_mac_2021	Award	Miracle Alien Cookies	mac	Same name	1	Flower	Northern California People’s Choice, Hybrid Flower
+2018	cup_mimosa_2018	Award	Mimosa	mimosa	Same name	2	Flower	Midwest Cannabis Cup, Best Sativa
+2015	cup_zkittlez_2015	Award	Zkittlez	zkittlez	Same name	1	Flower	Michigan Medical Cannabis Cup, Best Indica Flower

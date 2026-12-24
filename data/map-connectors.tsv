@@ -1,38 +1,25 @@
 source_id	target_id	style
-hops_split	oldest_pollen	Route
-oldest_pollen	europe_dispersal	Route
-oldest_pollen	domestication	Route
+hops_split	domestication	Route
 domestication	divergence	Route
-domestication	chinese_landraces	Letter A
 tunnug	jirzankal	Route
 linnaeus	lamarck	Route
 lamarck	small_cronquist	Route
-lamarck	label_test	Letter C
 inheritance	genome_map	Route
 thc	cb1	Route
 cb1	anandamide	Route
 sinsemilla	potency	Route
 divergence	south_asian	Route
-divergence	hemp_types	Letter B
 afghan_landraces	skunk1	Route
 chemdog	og_kush	Route
 og_kush	gsc	Route
-durban_poison	gsc	Route
 mexico_ban	tax_act	Route
-south_asian	ihdc	Letter E
 us_law	us_hemp_amended	Route
-tropical_landraces	acapulco_gold	Route
-tropical_landraces	colombian_gold	Route
-tropical_landraces	thai	Route
-afghan_landraces	hindu_kush	Route
 colombian_gold	skunk1	Route
-haze	blue_dream	Route
-haze	super_silver_haze	Route
 gelato	runtz	Route
-animal_mints	wedding_cake	Route
-animal_cookies	animal_mints	Route
 cannatonic	acdc	Route
 italian_hemp	kompolti	Route
 italian_hemp	fibrimon	Route
 thc	dronabinol	Route
-small_cronquist	us_law	Letter F
+camp_raids	indoor	Route
+autoflower	ruderalis_seed	Route
+qimin_males	male_removal	Route

@@ -1,70 +1,67 @@
 id	slot	x	highlight	print_title	print_note	turning_point
 hops_split	0	0	yes			Splits from hops
-oldest_pollen	1	0.4				
-europe_dispersal	2	1				
-domestication	0	0.2	yes			Domestication
-divergence	1	1				Hemp and drug split
+oldest_pollen	1	0.6		Cannabis-like pollen	China first, Europe by 6 million years ago	
+domestication	1	0	yes		Single origin is debated	Domestication
+divergence	0	1			One crop bred for fiber or for drug	Hemp, drug split
 early_seeds	1	0.1			Japan, then China	
-tunnug	0	0			Hair and seeds · Tuva	
-yanghai	1	0.3				
+tunnug	0	0		Tunnug-1 burial	Cannabis traces in hair, seeds in the mound	
+yanghai	1	0.3		Yanghai tomb	A large cannabis store with THC	
 jirzankal	2	1			Ritual smoking · Pamirs	
-linnaeus	0	0				Named by Linnaeus
-lamarck	2	1				
-small_cronquist	1	0.3	yes		Sets a 0.3% THC line	
-inheritance	1	0.2				
-genome_map	0	0			Purple Kush × Finola	
-label_test	2	1	yes			
-oshaughnessy_trials	1	0.2			Draws on Indian practice	
-cb1	0	0.2				
-anandamide	2	1			The body’s own ligand	
-cbd_trial	1	0.1			Dravet syndrome	
+linnaeus	1	0.8				Named by Linnaeus
+lamarck	2	1		C. indica proposed	A second species for drug plants	
+small_cronquist	1	0.3	yes	One species, two subspecies	Its 0.3% THC line later enters US law	
+inheritance	1	0.2		THC or CBD is inherited	Crosses show a simple 1:2:1 pattern	
+genome_map	0	0		THC and CBD genes mapped	Separate genes, inherited together	
+label_test	2	1	yes	“Sativa” vs “Indica” labels	Little overall genetic difference	
+oshaughnessy_trials	1	0.2		O’Shaughnessy’s trials	Indian remedy enters Western medicine	
+cb1	0	0.2		THC’s target in the brain	A receptor is cloned	
+anandamide	2	1		The body’s own version	Anandamide binds where THC does	
+cbd_trial	1	0.1		CBD trial cuts seizures	In Dravet syndrome, a rare epilepsy	
 potency					4% to 12% in US seizures	Average THC triples
-sinsemilla	1	0.2			Seedless female flower	
-ihdc	0	0.1			British India	British India study
-mexico_ban	1	0.6				Mexico bans it
-geneva	2	1			After Egypt raises hashish	
-us_law	0	0			THCA is not named in the limit	US hemp law
-germany	2	1				
-uruguay	1	0.8			Whole market, first country	
-tax_act	1	0.2				US Tax Act
-thc						THC identified
+sinsemilla	1	0.2		Seedless flower takes over	A growing share of US seizures	
+ihdc	0	0.1		Indian Hemp Commission	Found little harm in moderate use	India inquiry
+mexico_ban	1	0.6		Mexico’s national ban	For largely domestic reasons	Mexico ban
+geneva	2	1		Cannabis enters drug treaty	Egypt raises hashish at Geneva	
+us_law	0	0		US law redefines hemp	Up to 0.3% delta-9 THC. THCA not named	US hemp law
+germany	2	1		Germany eases its law	Adults may possess and grow limited amounts	
+uruguay	1	0.8		Uruguay legalizes adult use	World first: grow, join a club or buy	
+tax_act	1	0.2		US Marihuana Tax Act	$1 an ounce if registered, $100 if not	US Tax Act
+thc				THC structure published	The main intoxicant is identified	THC identified
 skunk1			yes			Modern hybrids
-pangenome	1	0.8			High diversity, few synthase forms	Pangenome
+pangenome	1	0.8		193 genomes compared	Diverse plants, little variety in THC genes	Pangenome
 south_asian				Ganja and charas plants	Type I · India and Nepal	
 tropical_landraces					Type I · Thailand to Mexico	
-afghan_landraces					Type I, some II	
+afghan_landraces					Short, early. Reach the West in the 1970s	
 haze						
 chemdog						
-sour_diesel						
+sour_diesel					Pollen parent disputed	
 durban_poison						
 northern_lights						
-og_kush						
-gsc						
+og_kush					Parentage disputed	
+gsc					OG Kush × Durban line?	
 sherbert						
 gelato						
-charlottes_web	2	1				
-lowryder	0	0.3				
-hemp_types	1	0.3			62 European varieties	
-us_hemp_amended	1	0.8			Total THC now counts, THCA too	US hemp amended
-dronabinol	1	0.6			For chemotherapy nausea	
-nasem	0	0.6			US review finds modest help	
-mn_patients	2	1			Pain leads · Minnesota	
-bedrocan	0	0			Dutch flower to Germany	
-acdc	1	1				
-cannatonic	1	0				
-harlequin	2	0				
-sour_tsunami	0	1				
+charlottes_web	2	1			Featured in a 2013 CNN story	
+lowryder	0	0.3			Early autoflower: blooms by age	
+hemp_types	1	0.3		Hemp can carry the THC gene	Up to 35% of plants in some varieties	
+us_hemp_amended	1	0.95		US hemp limit tightened	Total THC now counts, including THCA	US hemp amended
+dronabinol	1	0.6		Synthetic THC approved	US drug for chemotherapy nausea	
+nasem	0	0.6		Medical evidence weighed	Modest benefit: pain, nausea, spasticity	
+mn_patients	2	1		Patients mostly inhale	76% of Minnesota buys; pain is top reason	
+acdc	1	1			Mostly CBD · From Cannatonic?	
+cannatonic	1	0			Early CBD-rich plant · Type II	
+harlequin	2	0			CBD beside THC · Type II	
+sour_tsunami	0	1			Four years of breeding for CBD · Type III	
 hemp_hearts	1	0.1			Hulled seed · Canada, US	
 eu_hemp_area	0	0.5			33,020 ha, up 60% since 2015	
-us_hemp_crop	1	1			Fiber, flower, grain, seed	
-canada_seed	2	1			Finola, Katani, X-59	
-strain_names	1	0			Most had a mismatch	
-auto_gene	0	1				
+us_hemp_crop	1	1		Fiber leads US hemp acres	Fiber 21,693 acres, flower 16,880	
+strain_names	1	0		Same name, different plant	DNA misfits in most of 30 store strains	
+auto_gene	0	1		An autoflowering gene found	Bloom no longer waits for long nights	
 italian_hemp	0				Carmagnola and other landraces	
-kentucky_hemp	2					
-kompolti	0	0.2				
-fibrimon	1	0				
-felina	2	1				
+kentucky_hemp	2				Bred from Chinese hemp, now extinct	
+kompolti	0	0.2			Hungarian hemp for rope and fabric	
+fibrimon	1	0			Both sexes on one plant, so it ripens evenly	
+felina	2	1			French hemp, still sold for seed	
 acapulco_gold					Mexico	
 colombian_gold					Colombia	
 thai					Thailand	
@@ -72,3 +69,61 @@ hindu_kush					Afghanistan, Pakistan
 original_glue					Chem’s Sister and two others	
 mac					Alien Cookies × Starfighter mix	
 granddaddy_purple					Mendo Purps, Skunk, Afghan	
+fiber_field				Dew retting hemp	Weather loosens fiber from the stalk	
+male_removal				Seedless ganja in Bengal	Growers prevented pollination	
+biscotti					Parentage disputed	
+california_prop215				California medical use	AIDS campaigners win a statewide vote	
+camp_raids	1	0.05		California crop raids	Crews target outdoor plants	
+indoor	0	0.95		More indoor grows seized	California: 112 in 1986, 167 in 1987	
+autoflower				C. ruderalis named	Small weedy hemp from southern Russia	
+five_grains				China’s Five Grains	One Han-era list includes hempseed	
+triploid_cultivars				Three chromosome sets	Triploid hemp sets far fewer seeds	
+hashish_islamic	1	0.7		Hashish taxed in Egypt	A later chronicle dates the tax	
+shennong	1	0.9			An early remedy list. Plant part debated	
+blue_dream					Blueberry × Haze?	
+wild_relatives	1			Wild cousins may survive	Likely in Asia, none yet found	
+chinese_landraces				Oldest gene pool survives	Feral and farm plants in China	
+finola					Day-neutral oilseed from Russian strains	
+cloning				Cloning narrows the pool	Identical plants share weaknesses	
+lushi_sowing	0	0.9			A Chinese text on better fiber	
+qimin_males	0	0			After pollen sheds, or no seed forms	
+anandakanda_ganja	1	0.7			Text calls the fruiting one strong	
+cairo_uproots	2	0.9			An emir punishes users, too	
+henry_hemp_act	0	0.1		England: flax or hemp	For linen, not the navy	
+safavid_ban	1	0.2			A shah orders them shut	
+tomb_childbirth	2	1			Read from residue near Jerusalem	
+dioscorides_hemp	0	0.9			Dioscorides: rope plant and earache remedy	
+dutch_seed_trade	2	0.3			Skunk, Haze, Northern Lights	
+sinsemilla_1970s	1	0			They pull male plants for potency	
+green_merchant	1	1			Seed and equipment sellers targeted	
+paraquat_scare	0	0.1			US-backed spraying in Mexico	
+gallup_support					12% in 1969, 64% in 2025	
+hyperemesis	0	0			Heavy use of a nausea aid can cause it	
+federal_research_farm	2	0.8			Unlike much of what stores sell	
+vaping_products_2019	1	0			Tied to an additive, vitamin E acetate	
+canada	2	0.1			October 2018. Edibles a year later	
+naval_hemp	2	0.9		Hemp rigs the navies	Britain’s came from Russia, 1767–82	
+new_spain	1	0.2		Spain orders hemp	A settler said he grew it earlier	
+hemp_fiber_substitutes	1	0.3		Cheap fibers replace hemp	Cotton, jute and abaca push it out	
+soviet_hemp_collection	0	0.6			A major seed bank’s funds are cut	
+africa	1	0.4			From Asia, over 1,000 years ago	
+africa_atlantic					Likely with enslaved Central Africans	
+morocco_hybrids					More resin, growers report	
+ruderalis_seed	0	0.8		“Ruderalis” enters seed lists	Name put on Hungarian roadside hemp	
+syriac_galen_hemp	0	0			A doctor adds the local word, qenpa	
+hemp_sackcloth	0	0.1			He sells his clothes to give to the poor	
+slone_retting	1	0.4		Hemp in a Polish lake	Soaking frees fiber. Some still survives	
+hemp_paper_recipe	2	0.8			An Arabic recipe, stalk to sheet	
+awa_hemp	0	0.2			Cloth sent from Awa, Japan	
+weed_wine_debate	2	1			Turkic debate tale. Honey ends the fight	
+charlemagne_hemp	0	0.2			Estates are told to report it yearly	
+nabataean_hemp	1	0.4			Sowing advice matches a Greek manual	
+sun_simiao_hemp	0	0			Boiled seed. Pounded root and leaf juice	
+anandakanda_excess	1	0.6		Too much hemp: 9 stages	From red eyes to fainting	
+amasiatsi_hashish	2	1			Effects vary, says an Armenian doctor	
+hortus_malabaricus	0	0.4		Dutch book on cannabis	Male and female plants from India	
+linnaeus_hemp_test	1	0.9		Linnaeus culls male hemp	The female plants then set no seed	
+nanak_bhang	0	0			Awe of God is his cannabis	
+hempseed_divination	2	0.8			Folk rite in an English poem	
+orta_bhang	0	0.2			Cannabis users forget their cares	
+hooke_bangue	1	0.6			Hooke: takers laugh, sing, forget	

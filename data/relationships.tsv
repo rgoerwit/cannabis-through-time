@@ -1,10 +1,7 @@
 source_id	target_id	type	strength	role	rank	contribution	status	evidence_note	sources
-hops_split	oldest_pollen	Descent	Strong	Ancestor	1	The Cannabis lineage after the split	verified	The pollen is consistent with Cannabis. It is 8 million years younger than the estimated split.	mcpartland2019
-oldest_pollen	europe_dispersal	Descent	Strong	Ancestor	1	Westward spread of wild populations	verified	Same synthesis. The route is inferred from pollen dates.	mcpartland2019
-oldest_pollen	domestication	Descent	Strong	Ancestor	1	Wild Asian populations supply the founding gene pool	verified	The two studies agree on Asia. No single wild source population has been identified.	mcpartland2019,ren2021
+hops_split	domestication	Descent	Strong	Ancestor	1	Domestication within the Cannabis lineage	verified	The link spans unobserved wild generations. Neither the Chinese nor European pollen sites identify the founding population.	ren2021,mcpartland2019
 domestication	divergence	Descent	Strong	Ancestor	1	Early domesticates give rise to hemp and drug types	verified	Direct finding of the genome study.	ren2021
 domestication	chinese_landraces	Descent	Strong	Ancestor	1	Living descendants of the basal pool	verified	Identified as closest descendants of the ancestral pool.	ren2021
-early_seeds	domestication	Proposed			2	Early seeds may reflect the start of cultivation	draft	Dates overlap. Presence alone does not show domestication.	mcpartland2019
 tunnug	jirzankal	Parallel			1	Psychoactive cannabis in burial rites	verified	Comparable chemistry and setting, about 300 years apart. No transmission shown.	gothenburg2026,ren2019
 yanghai	jirzankal	Parallel			2	Psychoactive cannabis placed with the dead	verified	Both in present-day Xinjiang. No direct link shown.	russo2008,ren2019
 linnaeus	lamarck	Naming			1	Lamarck splits a second species from Linnaeus’s one	verified	McPartland and Small describe the break.	mcpartland_small2020
@@ -31,7 +28,7 @@ northern_lights	neville_haze	Descent	Reported	Ancestor	2	Northern Lights #5, one
 chemdog	sour_diesel	Descent	Reported	Parent	1	Seed parent	reported	Every account read names Chemdog.	alchimia_diesel,leafly_sour
 chemdog	og_kush	Descent	Disputed	Parent	1	Possible parent	reported	One of several accounts.	alchimia_diesel,leafly_og
 og_kush	gsc	Descent	Reported	Parent	1	An OG Kush type	reported	Listing credits the breeder but no document.	leafly_gsc
-durban_poison	gsc	Descent	Reported	Parent	2	A Durban hybrid called F1 Durban	reported	Listing credits the breeder but no document.	leafly_gsc
+durban_poison	gsc	Descent	Disputed	Parent	2	A Durban hybrid called F1 Durban	reported	Jigga identified Durb as Durban Poison. Sherbinski disputes that identification.	leafly_gsc,leafly_cookies_history
 gsc	sherbert	Descent	Reported	Parent	1	One parent	reported	The other is Pink Panties.	leafly_sherbert
 sherbert	gelato	Descent	Reported	Parent	1	One parent	reported	Listed without a named informant.	leafly_gelato
 gsc	gelato	Descent	Reported	Parent	2	The Thin Mint form	reported	The page’s own pedigree box omits this parent.	leafly_gelato
@@ -44,7 +41,7 @@ colombian_gold	skunk1	Descent	Reported	Ancestor	2	Earlier ancestor	reported	The 
 acapulco_gold	skunk1	Descent	Reported	Ancestor	3	Earlier ancestor	reported	The breeder’s account appears on the site of a firm that sells the seed. Accounts differ on the order of crosses.	sensi_skunk,cannaconnection_skunk
 thai	northern_lights	Descent	Disputed	Parent	2	Parent	reported	Leafly gives the origin as rumor and the Dutch release as after 1985.	leafly_nl
 hindu_kush	og_kush	Descent	Disputed	Ancestor	2	Earlier ancestor	reported	Chemdog appears in most accounts. The rest of the pedigree is contested.	leafly_hindu_kush
-cannatonic	acdc	Descent	Reported	Parent	1	Parent	reported	Position in time is approximate.	leafly_acdc
+cannatonic	acdc	Descent	Disputed	Parent	1	Parent	reported	Selection account and overlapping commercial labels are both documented. Exact stock identity remains open.	leafly_acdc,oshaughnessy_cbd2013
 tropical_landraces	acapulco_gold	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Leafly lists it as Mexican with no breeder. Skunk #1 accounts name it as a parent.	leafly_acapulco_gold,sensi_skunk
 tropical_landraces	colombian_gold	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Named in accounts of Skunk #1. Its own history was not found.	sensi_skunk,cannaconnection_skunk
 tropical_landraces	thai	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Named in several pedigrees. No single source line is documented.	weedmaps_haze,leafly_blueberry
@@ -81,10 +78,10 @@ face_off_og	dosidos	Descent	Reported	Parent	2	Parent	reported	Dated by Leafly’
 animal_mints	wedding_cake	Descent	Disputed	Parent	1	Parent	reported	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
 triangle_kush	wedding_cake	Descent	Disputed	Parent	2	Parent	reported	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
 alien_cookies	mac	Descent	Reported	Parent	1	Parent	reported	The pedigree box leaves out the Colombian ancestor.	leafly_mac
-animal_mints	kush_mints	Descent	Reported	Parent	1	Parent	reported	Leafly credits Mr. Nice Seeds. Check, since the parents come from Seed Junky’s line.	leafly_kush_mints
-bubba_kush	kush_mints	Descent	Reported	Parent	2	Parent	reported	Leafly credits Mr. Nice Seeds. Check, since the parents come from Seed Junky’s line.	leafly_kush_mints
+animal_mints	kush_mints	Descent	Reported	Parent	1	Parent	reported	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds. LA Weekly groups Animal Mints among Kush Mints crosses without giving its parents. The phrase does not establish the reverse pedigree.	leafly_kush_mints,cse_seedjunky2020,laweekly_strains2019
+bubba_kush	kush_mints	Descent	Reported	Parent	2	Parent	reported	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds.	leafly_kush_mints,cse_seedjunky2020
 purple_punch	mimosa	Descent	Reported	Parent	1	Parent	reported	Symbiotic Genetics released a refined version.	leafly_mimosa
-gelato	biscotti	Descent	Disputed	Parent	1	Parent	reported	Another account gives Motorbreath × Gelato 41.	leafly_biscotti
+gelato	biscotti	Descent	Disputed	Parent	1	Parent	reported	Connected names Gelato #25. Another account specifies Gelato #41 and a different second parent.	leafly_biscotti,connected_biscotti,greenstate_biscotti2024
 zkittlez	runtz	Descent	Reported	Parent	1	Parent	reported	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
 gelato	runtz	Descent	Reported	Parent	2	Parent	reported	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
 tropicana_cookies	super_boof	Descent	Reported	Parent	1	Parent	reported	Leafly credits the breeder and gives the year.	leafly_super_boof
@@ -106,3 +103,10 @@ kompolti	felina	Descent	Strong	Parent	1	Parent	verified	Pedigree given for Féli
 fibrimon	felina	Descent	Strong	Parent	2	Parent	verified	Pedigree given for Félina 34, crossed back to Fibrimon 24. Félina 32 is assumed to be the same family.	demeijer1995,hempit_site
 thc	dronabinol	Influence			1	The identified compound becomes a medicine	verified	The label names dronabinol as delta-9-THC, the compound whose structure appeared in 1964.	marinol2017,gaoni1964
 strain_names	label_test	Parallel			2	Store words and genetics part ways	verified	Two studies with different samples and markers. Both find store categories a poor guide to genetics.	schwabe2019,watts2021
+camp_raids	indoor	Influence			1	Outdoor enforcement as a pressure toward indoor growing	verified	The agency attributes part of the change to enforcement. Seizures alone cannot establish a statewide move indoors.	camp1987
+skunk1	dutch_seed_trade	Influence			1	Skunk becomes a founding Dutch seed line	reported	Clarke names it among the founding lines brought from North America.	king_cannabible2001
+haze	dutch_seed_trade	Influence			2	Haze becomes a founding Dutch seed line	reported	Clarke names it among the founding lines brought from North America.	king_cannabible2001
+northern_lights	dutch_seed_trade	Influence			3	Northern Lights becomes a founding Dutch seed line	reported	Clarke names it among the founding lines brought from North America.	king_cannabible2001
+autoflower	ruderalis_seed	Naming			1	The botanical name, applied to roadside hemp	reported	A shared name. No shared ancestry was shown.	kew_ruderalis,king_cannabible2001
+autoflower	lowryder	Naming			2	The name, in “Mexican Ruderalis”	reported	The breeder’s text says Lowryder is believed to descend from a plant called Mexican Ruderalis.	kew_ruderalis,seedfinder_lowryder
+qimin_males	male_removal	Parallel			1	Growers pull male hemp plants	reported	A conjecture that the practice spread from China to India. A search found no scholar proposing or rejecting it, and two likely works were not opened. The aims are opposite: China pulled males after pollen shed so that seed formed, and Bengal pulled them before flowering to prevent it. European growers also pulled the two sexes separately.	qimin_yaoshu,ihdc_male

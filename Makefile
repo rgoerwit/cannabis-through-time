@@ -7,7 +7,7 @@ CLAUDE ?= claude
 SIZE ?=
 export POSTER_SIZE := $(SIZE)
 
-.PHONY: help poster sizes check release research codex claude
+.PHONY: help poster sizes check test release research codex claude
 
 # Use a project-local environment unless the caller provides an interpreter.
 ifndef PYTHON
@@ -27,6 +27,7 @@ help:
 	@printf '%s\n' 'make           Build and verify the poster in build/' \
 	               'make sizes     Build both sheet sizes in build/32x24/ and build/48x32/' \
 	               'make check     Verify committed tables and print files without fonts' \
+	               'make test      Run regression tests without poster fonts' \
 	               'make release   Refresh the checked-in poster and reference TSVs' \
 	               'make research  List unregistered background files and rank the candidate queue' \
 	               'make codex     Open this checkout in the macOS Codex app' \
@@ -43,15 +44,13 @@ sizes: $(POSTER_DEPS)
 	done
 
 check: $(POSTER_DEPS)
-	"$(PYTHON)" scripts/check_poster.py
+	POSTER_SIZE= "$(PYTHON)" scripts/check_poster.py
 
-release: poster
-	cp build/cannabis-through-time.pdf build/cannabis-through-time.svg poster/
-	cp build/preview.png poster/
-	mkdir -p data/reference
-	rm -f data/reference/*.tsv
-	cp build/tables/*.tsv data/reference/
-	"$(PYTHON)" scripts/bibliography.py
+test: $(POSTER_DEPS)
+	POSTER_SIZE= "$(PYTHON)" -m unittest discover -s tests
+
+release: $(POSTER_DEPS)
+	"$(PYTHON)" scripts/release_poster.py
 
 # Needs only the standard library.
 research:

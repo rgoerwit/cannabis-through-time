@@ -19,6 +19,19 @@ def main():
     for row in sorted(open_rows, key=lambda row: (-score(row), row['id'])):
         print(f"  {score(row):>2}  {row['decision']:<6}  {row['id']:<20} {row['question']}")
 
+    print('\nClaims with open alternatives:')
+    disputes = {row['claim_id']: row['question'] for row in content.claim_variants if row['assessment'] == 'Open'}
+    print('\n'.join(f'  {key:<24} {question}' for key, question in sorted(disputes.items())) or '  none')
+    recorded = {row['subject_id'] for row in content.claim_variants}
+    missing = sorted(key for key, row in content.cultivars.items()
+                     if key in content.entries and row['pedigree_basis'] == 'Disputed' and key not in recorded)
+    print('\nDisputed pedigrees with no sourced alternatives recorded:')
+    print('  ' + (', '.join(missing) or 'none'))
+    for row in content.claim_variants:
+        entry = content.entries.get(row['subject_id'])
+        if row['assessment'] == 'Preferred' and row['field'] == 'Date' and entry and row['value'] != entry['date_label']:
+            print(f"  Review {row['claim_id']}: preferred {row['value']} differs from chart label {entry['date_label']}.")
+
     print('\nDraft entries that need a source read directly:')
     for key, row in content.entries.items():
         if row['status'] == 'draft':

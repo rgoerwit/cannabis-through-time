@@ -7,6 +7,7 @@ import csv
 from collections import defaultdict
 from os import environ
 from pathlib import Path
+import re
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
@@ -44,6 +45,10 @@ CITABLE_TIERS = {'1', '2', '3'}
 BACKGROUND_TIER = '5'
 DECISIONS = {'Queue', 'Verify', 'Promoted', 'Register', 'Reject'}
 REVIEW_DECISIONS = {'Lineage', 'Archive'}
+PERIOD_ROWS = 3
+PERIOD_EDGES = {'Dated', 'Loose'}
+CLAIM_FIELDS = {'Date', 'Pedigree', 'Identity', 'Attribution', 'Chemistry', 'Other'}
+CLAIM_ASSESSMENTS = {'Open', 'Preferred', 'Set aside'}
 # Why a named plant earned its place. See docs/architecture.md, Decide what earns a place.
 REASONS = {'Leading', 'Ancestor', 'Trait', 'Use'}
 # How the parents are known, and the strength of line each basis can support.
@@ -51,9 +56,11 @@ PEDIGREE_BASES = {'Genotype', 'Record', 'Breeder', 'Seller', 'Disputed', 'Unknow
 BASIS_STRENGTHS = {'Genotype': {'Strong'}, 'Record': {'Strong'}, 'Breeder': {'Reported', 'Disputed'},
                    'Seller': {'Reported', 'Disputed'}, 'Disputed': {'Reported', 'Disputed'}, 'Unknown': set()}
 SIGNALS = {'Orders', 'Award', 'Store menu', 'Seed catalog', 'Official list'}
+SELLER_SIGNALS = {'Store menu', 'Seed catalog'}
+SALE_SIGNALS = SELLER_SIGNALS | {'Orders'}
 SCORE_WEIGHTS = {'explains': 3, 'gap': 2, 'evidence': 2, 'prominence': 1}
 # Documentation that ships with the project. Everything else in docs/ is background.
-GUIDES = {'architecture.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'macos-shell.md',
+GUIDES = {'architecture.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'editorial-roadmap.md', 'historical-texts.md', 'macos-shell.md',
           'reconstruction.md', 'research-intake.md'}
 
 
@@ -145,6 +152,7 @@ class Content:
         self.sources = keyed(table('sources'), 'id', 'sources.tsv')
         self.lanes = keyed(table('lanes'), 'lane_id', 'lanes.tsv')
         self.bands = table('time-bands')
+        self.periods = table('periods')
         self.entries = keyed(table('entries'), 'id', 'entries.tsv')
         self.layout = keyed(table('map-layout'), 'id', 'map-layout.tsv')
         self.relationships = table('relationships')
@@ -156,18 +164,21 @@ class Content:
         self.candidates = keyed(table('candidates'), 'id', 'candidates.tsv')
         self.adjacent = keyed(table('adjacent-topic-review'), 'id', 'adjacent-topic-review.tsv')
         self.evidence_review = table('evidence-review')
+        self.claim_variants = table('claim-variants')
         self.cultivars = keyed(table('cultivars'), 'id', 'cultivars.tsv')
         self.market = table('market-snapshot')
         self.links = {}
         self._check_sources()
         self._check_types()
         self._check_bands()
+        self._check_periods()
         self._check_entries()
         self._check_relationships()
         self._check_connectors()
         self._check_panels()
         self._check_adjacent()
         self._check_candidates()
+        self._check_claim_variants()
         self._check_market()
         self._check_cultivars()
         self._check_reasons()
@@ -201,6 +212,41 @@ class Content:
             if not row['locator'].startswith('http'):
                 require((ROOT / row['locator']).is_file(), f"source {key}: no file at {row['locator']}")
 
+    def _check_claim_variants(self):
+        groups = defaultdict(list)
+        for n, row in enumerate(self.claim_variants, 2):
+            label = f'claim-variants.tsv:{n}'
+            subject = row['subject_id']
+            require(re.fullmatch(r'[a-z0-9_]+', row['claim_id']), f'{label}: needs a stable claim_id')
+            require(subject in self.entries or subject in self.cultivars, f'{label}: unknown subject {subject}')
+            require(row['field'] in CLAIM_FIELDS and row['assessment'] in CLAIM_ASSESSMENTS,
+                    f'{label}: unknown field or assessment')
+            require(all(row[key].strip() for key in ('question', 'value', 'evidence_note')),
+                    f'{label}: needs a question, value and evidence note')
+            sources = self._cited(row, label)
+            require(sources and all(source['tier'] != BACKGROUND_TIER and source['read_extent'] in READ_DIRECTLY
+                                    for source in sources), f'{label}: cite sources read directly from tiers 1–4')
+            low, high = row['earliest_year'], row['latest_year']
+            if low or high:
+                require(row['field'] == 'Date' and all(re.fullmatch(r'-?[0-9]+', year)
+                                                      for year in (low, high) if year),
+                        f'{label}: year bounds must be integers on a Date row')
+                require(not (low and high) or int(low) <= int(high), f'{label}: reversed year bounds')
+            groups[row['claim_id']].append(row)
+
+        for claim, rows in groups.items():
+            label = f'claim {claim}'
+            subjects = {(row['subject_id'], row['field'], row['question']) for row in rows}
+            values = {row['value'].strip().casefold() for row in rows}
+            require(len(subjects) == 1, f'{label}: all alternatives must answer the same question about one subject')
+            require(len(rows) >= 2 and len(values) == len(rows), f'{label}: needs at least two distinct alternatives')
+            assessments = [row['assessment'] for row in rows]
+            require(assessments.count('Preferred') <= 1,
+                    f'{label}: at most one alternative can be Preferred')
+            require(not {'Open', 'Preferred'} <= set(assessments),
+                    f'{label}: a Preferred answer cannot coexist with Open alternatives')
+            require(set(assessments) != {'Set aside'}, f'{label}: needs at least one live answer')
+
     def _check_types(self):
         for key, row in self.chemical_types.items():
             self._check_status(row, f'chemical type {key}')
@@ -227,6 +273,25 @@ class Content:
                     f"time band {band['label']}: must start the year after the previous band")
             previous = last
 
+    def _check_periods(self):
+        """Bars may overlap in time, but two bars in one row may not."""
+        spans = defaultdict(list)
+        for row in self.periods:
+            label = f"period {row['label']}"
+            require(row['label'], 'periods.tsv: missing label')
+            require(row['row'] in {str(n) for n in range(PERIOD_ROWS)}, f'{label}: row must be 0 to {PERIOD_ROWS-1}')
+            require(row['lane'] in self.lanes, f"{label}: unknown lane {row['lane']}")
+            require({row['start_edge'], row['end_edge']} <= PERIOD_EDGES, f'{label}: edges must be one of {sorted(PERIOD_EDGES)}')
+            try:
+                first, last = int(row['first_year']), int(row['last_year'])
+            except ValueError:
+                raise SystemExit(f'Data problem: {label}: years must be whole numbers, negative for BCE')
+            require(first < last, f'{label}: years are reversed')
+            self.band_index(first)
+            self.band_index(last)
+            require(all(last < low or first > high for low, high in spans[row['row']]), f"{label}: overlaps another bar in row {row['row']}")
+            spans[row['row']].append((first, last))
+
     def band_index(self, year):
         for index, band in enumerate(self.bands):
             if int(band['first_year']) <= year <= int(band['last_year']):
@@ -244,7 +309,7 @@ class Content:
             require(row['title'] and row['date_label'], f'{label}: needs a title and date_label')
             require((row['evidence_code'] == 'R') == (row['status'] == 'reported') or row['status'] == 'draft',
                     f'{label}: evidence code R and status reported go together')
-            require(not row['chem_type'] or row['chem_type'] in self.main_types(), f'{label}: unknown chem_type')
+            require(not row['chem_type'] or row['chem_type'] in self.chemical_types, f'{label}: unknown chem_type')
             require(row['box'] != 'Cultivar' or row['breeder'], f'{label}: name the breeder, or say Unknown or Disputed')
             require(not row['lineage'] or row['lineage'] in self.panels, f'{label}: unknown lineage card')
             require(not row['reason'] or row['reason'] in REASONS, f'{label}: reason must be one of {sorted(REASONS)}')
@@ -435,7 +500,8 @@ class Content:
 
     def on_sale(self):
         """Roster plants found under their own name in a store, seed catalog or sales ranking."""
-        return {row['cultivar_id'] for row in self.market if row['match'] == 'Same name' and row['signal'] != 'Award'}
+        return {row['cultivar_id'] for row in self.market
+                if row['match'] == 'Same name' and row['signal'] in SALE_SIGNALS}
 
     def descendants(self, key):
         """Everything downstream in the roster, however many steps away."""
@@ -452,19 +518,27 @@ class Content:
 
     def _check_reasons(self):
         """Leading and Ancestor can be tested. Trait and Use are judgments, explained in the summary."""
-        signals = defaultdict(set)
-        ranked = {row['cultivar_id'] for row in self.market if row['signal'] in {'Orders', 'Award'}}
+        sellers = defaultdict(set)
+        ranked = set()
         for row in self.market:
-            signals[row['cultivar_id']].add(row['source'])
+            if row['match'] != 'Same name':
+                continue
+            if row['signal'] in {'Orders', 'Award'}:
+                ranked.add(row['cultivar_id'])
+            elif row['signal'] in SELLER_SIGNALS:
+                sellers[row['cultivar_id']].add(row['source'])
+        surveyed = {row['cultivar_id'] for row in self.market}
+        drawn = self.drawn_entries()
         for key, row in self.entries.items():
             if row['placement'] == 'Register':
                 continue
             if row['reason'] == 'Leading':
-                require(key in ranked or len(signals[key]) >= 2,
-                        f'entry {key}: Leading needs a sales ranking, a major award, or two stores or catalogs in market-snapshot.tsv')
+                require(key in ranked or len(sellers[key]) >= 2,
+                        f'entry {key}: Leading needs a sales ranking, a major award, or two stores or catalogs '
+                        'with a Same name match in market-snapshot.tsv')
             elif row['reason'] == 'Ancestor':
                 below = self.descendants(key)
-                require(below & signals.keys() or len(below & self.drawn_entries()) >= 2,
+                require(below & surveyed or len(below & drawn) >= 2,
                         f'entry {key}: Ancestor needs a descendant in market-snapshot.tsv, or two on the poster')
 
     def uncharted_names(self):

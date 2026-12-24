@@ -1,10 +1,10 @@
 panel	title	main_types	also_types	type_note	status	evidence_note	sources
 1	Fiber and seed hemp	III	I, II	CBD leads. A minority of plants in some hemp varieties carry the THC form.	verified	Measured in 62 European varieties. Older Asian hemp may differ.	borroto2020,henry2020
 2	South Asian and tropical plants	I		THC leads by 7 to 1 or more. THCV is often present, above all in Africa.	verified	Landraces collected in the 1970s–1990s.	mcpartland_small2020,hillig2004
-3	Afghan and hashish plants	I	II	THC leads by less than 7 to 1, so some plants fall in Type II.	verified	The source gives ratios. Mapping them to Type II is this project’s reading.	mcpartland_small2020
+3	Afghan and hashish plants	I		In older Central Asian samples, THC averaged 3.6 times CBD.	verified	Study-size-weighted mean ratio in samples collected in the 1970s–1990s. The less-than-7 ratio alone does not establish Type II.	mcpartland_small2020
 4	Skunk, Haze and Dutch seed	I		THC leads in seller listings.	reported	Seller averages, not a survey.	leafly_skunk1,leafly_super_silver_haze
 5	Blue, purple and fruit	I		THC leads in seller listings.	reported	Seller averages, not a survey.	leafly_blue_dream,leafly_granddaddy_purple
-6	Chemdog, Diesel and OG Kush	I		THC leads in seller listings.	reported	Seller averages, not a survey.	leafly_sour,leafly_og
-7	Cookies, Gelato and Runtz	I		THC leads in seller listings.	reported	Seller averages, not a survey.	leafly_gsc,leafly_gelato,leafly_runtz
+6	Chemdog, Diesel and OG Kush	I		THC leads in seller listings. Scents from one California store’s samples.	reported	Seller averages, not a survey.	leafly_sour,leafly_og,fischedick2017
+7	Cookies, Gelato and Runtz	I		THC leads in seller listings. Scents from one California store’s samples.	reported	Seller averages, not a survey.	leafly_gsc,leafly_gelato,leafly_runtz,fischedick2017
 8	Mints, Cakes and citrus Cookies	I		THC leads in seller listings.	reported	Seller averages, not a survey.	leafly_wedding_cake,leafly_super_boof
 9	CBD lines and autoflowering	III	II	Some CBD lines keep enough THC to be II. Autoflowering is a separate trait.	reported	Read from seller averages for ACDC, Cannatonic and Sour Tsunami.	leafly_acdc,leafly_cannatonic,leafly_sour_tsunami
