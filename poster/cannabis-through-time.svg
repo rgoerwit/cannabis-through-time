@@ -224,13 +224,13 @@
 <path d="M 1513.00 1456.00 L 1581.00 1456.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1513.00 1456.00 L 1581.00 1456.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
 </g>
-<g id="edge-us_law-us_hemp_amended">
-<path d="M 3089.00 1424.00 L 3104.00 1424.00 L 3104.00 1456.00 L 3117.00 1456.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 3089.00 1424.00 L 3104.00 1424.00 L 3104.00 1456.00 L 3117.00 1456.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
-</g>
 <g id="edge-cb1-anandamide">
 <path d="M 2121.00 888.00 L 2224.00 888.00 L 2224.00 944.00 L 2112.00 944.00 L 2112.00 960.00 L 2125.00 960.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 2121.00 888.00 L 2224.00 888.00 L 2224.00 944.00 L 2112.00 944.00 L 2112.00 960.00 L 2125.00 960.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
+</g>
+<g id="edge-colombian_gold-skunk1">
+<path d="M 1793.00 1144.00 L 1861.00 1144.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1793.00 1144.00 L 1861.00 1144.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-italian_hemp-fibrimon">
 <path d="M 1521.00 648.00 L 1560.00 648.00 L 1560.00 680.00 L 1573.00 680.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -240,33 +240,33 @@
 <path d="M 2329.00 1056.00 L 2352.00 1056.00 L 2352.00 1008.00 L 2365.00 1008.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 2329.00 1056.00 L 2352.00 1056.00 L 2352.00 1008.00 L 2365.00 1008.00" fill="none" stroke="#426158" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
 </g>
-<g id="edge-camp_raids-indoor">
-<path d="M 2081.00 1456.00 L 2096.00 1456.00 L 2096.00 1376.00 L 2109.00 1376.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2081.00 1456.00 L 2096.00 1456.00 L 2096.00 1376.00 L 2109.00 1376.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
-</g>
-<g id="edge-colombian_gold-skunk1">
-<path d="M 1793.00 1152.00 L 1848.00 1152.00 L 1848.00 1112.00 L 1861.00 1112.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1793.00 1152.00 L 1848.00 1152.00 L 1848.00 1112.00 L 1861.00 1112.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
-</g>
 <g id="edge-thc-cb1">
-<path d="M 1817.00 920.00 L 1904.00 920.00 L 1904.00 880.00 L 1917.00 880.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1817.00 920.00 L 1904.00 920.00 L 1904.00 880.00 L 1917.00 880.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
+<path d="M 1817.00 880.00 L 1917.00 880.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1817.00 880.00 L 1917.00 880.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
+</g>
+<g id="edge-us_law-us_hemp_amended">
+<path d="M 3089.00 1424.00 L 3144.00 1424.00 L 3144.00 1456.00 L 3157.00 1456.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 3089.00 1424.00 L 3144.00 1424.00 L 3144.00 1456.00 L 3157.00 1456.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
+</g>
+<g id="edge-camp_raids-indoor">
+<path d="M 2081.00 1456.00 L 2096.00 1456.00 L 2096.00 1336.00 L 2109.00 1336.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2081.00 1456.00 L 2096.00 1456.00 L 2096.00 1336.00 L 2109.00 1336.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
+</g>
+<g id="edge-gelato-runtz">
+<path d="M 2849.00 1200.00 L 2880.00 1200.00 L 2880.00 1224.00 L 3048.00 1224.00 L 3048.00 1200.00 L 3061.00 1200.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2849.00 1200.00 L 2880.00 1200.00 L 2880.00 1224.00 L 3048.00 1224.00 L 3048.00 1200.00 L 3061.00 1200.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-og_kush-gsc">
 <path d="M 2513.00 1008.00 L 2520.00 1008.00 L 2520.00 1200.00 L 2533.00 1200.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 2513.00 1008.00 L 2520.00 1008.00 L 2520.00 1200.00 L 2533.00 1200.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
-<g id="edge-thc-dronabinol">
-<path d="M 1817.00 928.00 L 2013.00 928.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1817.00 928.00 L 2013.00 928.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
-</g>
-<g id="edge-gelato-runtz">
-<path d="M 2849.00 1152.00 L 2880.00 1152.00 L 2880.00 1176.00 L 3048.00 1176.00 L 3048.00 1200.00 L 3061.00 1200.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2849.00 1152.00 L 2880.00 1152.00 L 2880.00 1176.00 L 3048.00 1176.00 L 3048.00 1200.00 L 3061.00 1200.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
-</g>
 <g id="edge-sinsemilla-potency">
-<path d="M 2617.00 1376.00 L 2688.00 1376.00 L 2688.00 1200.00 L 2701.00 1200.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2617.00 1376.00 L 2688.00 1376.00 L 2688.00 1200.00 L 2701.00 1200.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
+<path d="M 2617.00 1376.00 L 2688.00 1376.00 L 2688.00 1248.00 L 2701.00 1248.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2617.00 1376.00 L 2688.00 1376.00 L 2688.00 1248.00 L 2701.00 1248.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
+</g>
+<g id="edge-thc-dronabinol">
+<path d="M 1817.00 888.00 L 1896.00 888.00 L 1896.00 920.00 L 2013.00 920.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1817.00 888.00 L 1896.00 888.00 L 1896.00 920.00 L 2013.00 920.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
 </g>
 <g id="edge-hops_split-domestication">
 <path d="M 521.00 328.00 L 624.00 328.00 L 624.00 480.00 L 637.00 480.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -277,8 +277,8 @@
 <path d="M 2617.00 560.00 L 2872.00 560.00 L 2872.00 520.00 L 2885.00 520.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
 </g>
 <g id="edge-afghan_landraces-skunk1">
-<path d="M 1497.00 1200.00 L 1568.00 1200.00 L 1568.00 1128.00 L 1840.00 1128.00 L 1840.00 1096.00 L 1861.00 1096.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1497.00 1200.00 L 1568.00 1200.00 L 1568.00 1128.00 L 1840.00 1128.00 L 1840.00 1096.00 L 1861.00 1096.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 1497.00 1200.00 L 1568.00 1200.00 L 1568.00 1176.00 L 1848.00 1176.00 L 1848.00 1160.00 L 1861.00 1160.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1497.00 1200.00 L 1568.00 1200.00 L 1568.00 1176.00 L 1848.00 1176.00 L 1848.00 1160.00 L 1861.00 1160.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-lamarck-small_cronquist">
 <path d="M 1233.00 600.00 L 1912.00 600.00 L 1912.00 560.00 L 1941.00 560.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -304,11 +304,11 @@
 <g id="head-mexico_ban-tax_act">
 <path d="M 1572.00 1460.32 L 1581.00 1456.00 L 1572.00 1451.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g id="head-us_law-us_hemp_amended">
-<path d="M 3108.00 1460.32 L 3117.00 1456.00 L 3108.00 1451.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
 <g id="head-cb1-anandamide">
 <path d="M 2116.00 964.32 L 2125.00 960.00 L 2116.00 955.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="head-colombian_gold-skunk1">
+<path d="M 1852.00 1148.32 L 1861.00 1144.00 L 1852.00 1139.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-italian_hemp-fibrimon">
 <path d="M 1564.00 684.32 L 1573.00 680.00 L 1564.00 675.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -316,26 +316,26 @@
 <g id="head-chemdog-og_kush">
 <path d="M 2356.00 1012.32 L 2365.00 1008.00 L 2356.00 1003.68 Z" fill="#FFFCF6" stroke="#426158" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g id="head-camp_raids-indoor">
-<path d="M 2100.00 1380.32 L 2109.00 1376.00 L 2100.00 1371.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<g id="head-colombian_gold-skunk1">
-<path d="M 1852.00 1116.32 L 1861.00 1112.00 L 1852.00 1107.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
 <g id="head-thc-cb1">
 <path d="M 1908.00 884.32 L 1917.00 880.00 L 1908.00 875.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g id="head-og_kush-gsc">
-<path d="M 2524.00 1204.32 L 2533.00 1200.00 L 2524.00 1195.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="head-us_law-us_hemp_amended">
+<path d="M 3148.00 1460.32 L 3157.00 1456.00 L 3148.00 1451.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g id="head-thc-dronabinol">
-<path d="M 2004.00 932.32 L 2013.00 928.00 L 2004.00 923.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="head-camp_raids-indoor">
+<path d="M 2100.00 1340.32 L 2109.00 1336.00 L 2100.00 1331.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-gelato-runtz">
 <path d="M 3052.00 1204.32 L 3061.00 1200.00 L 3052.00 1195.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
+<g id="head-og_kush-gsc">
+<path d="M 2524.00 1204.32 L 2533.00 1200.00 L 2524.00 1195.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
 <g id="head-sinsemilla-potency">
-<path d="M 2692.00 1204.32 L 2701.00 1200.00 L 2692.00 1195.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2692.00 1252.32 L 2701.00 1248.00 L 2692.00 1243.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="head-thc-dronabinol">
+<path d="M 2004.00 924.32 L 2013.00 920.00 L 2004.00 915.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-hops_split-domestication">
 <path d="M 628.00 484.32 L 637.00 480.00 L 628.00 475.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -344,7 +344,7 @@
 <path d="M 2876.00 524.32 L 2885.00 520.00 L 2876.00 515.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-afghan_landraces-skunk1">
-<path d="M 1852.00 1100.32 L 1861.00 1096.00 L 1852.00 1091.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1852.00 1164.32 L 1861.00 1160.00 L 1852.00 1155.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-lamarck-small_cronquist">
 <path d="M 1932.00 564.32 L 1941.00 560.00 L 1932.00 555.68 L 1923.00 560.00 Z" fill="#FFFCF6" stroke="#245475" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -475,7 +475,7 @@
 <rect x="3178" y="594" width="3" height="20" rx="1" fill="#325D83" stroke="none" stroke-width="0"/>
 <text x="3185" y="596.4444444444445" fill="#325D83" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2021 · G</text>
 <text x="3185" y="608.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">“Sativa” vs “Indica” labels</text>
-<text x="3185" y="617.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">No overall genetic difference found</text>
+<text x="3185" y="617.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Little overall genetic difference</text>
 </g>
 <g id="entry-early_seeds">
 <rect x="648" y="668" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -490,6 +490,27 @@
 <text x="753" y="716.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">Han-era account · D</text>
 <text x="753" y="728.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">China’s Five Grains</text>
 <text x="753" y="737.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">One Han-era list includes hempseed</text>
+</g>
+<g id="entry-new_spain">
+<rect x="1008" y="668" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1010" y="674" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
+<text x="1017" y="676.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1545 · D</text>
+<text x="1017" y="688.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Spain orders American hemp</text>
+<text x="1017" y="697.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">A settler said he grew it earlier</text>
+</g>
+<g id="entry-naval_hemp">
+<rect x="1032" y="708" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1034" y="714" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
+<text x="1041" y="716.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1700s · D</text>
+<text x="1041" y="728.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Hemp rigs the sailing navies</text>
+<text x="1041" y="737.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Britain’s came from Russia, 1767–82</text>
+</g>
+<g id="entry-hemp_fiber_substitutes">
+<rect x="1296" y="668" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1298" y="674" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
+<text x="1305" y="676.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">after 1860, US · D</text>
+<text x="1305" y="688.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cheaper fibers replace hemp</text>
+<text x="1305" y="697.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Cotton, jute and abaca push it out</text>
 </g>
 <g id="entry-italian_hemp">
 <rect x="1320" y="628" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -533,14 +554,21 @@
 <text x="1633" y="728.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Félina</text>
 <text x="1633" y="737.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">French hemp, still sold for seed</text>
 </g>
+<g id="entry-soviet_hemp_collection">
+<rect x="2016" y="628" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="2018" y="634" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
+<text x="2025" y="636.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1970–95 · D</text>
+<text x="2025" y="648.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Soviet hemp fields shrink</text>
+<text x="2025" y="657.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">A major seed bank’s funds are cut</text>
+</g>
 <g id="entry-finola">
-<rect x="2128" y="668" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
-<rect x="2130" y="674" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
-<text x="2137" y="676.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1995 · D</text>
-<rect x="2302.222222222222" y="669.3333333333334" width="23.11111111111111" height="8.444444444444445" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
-<text x="2313.777777777778" y="676.17" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.43" font-weight="bold" text-anchor="middle" data-target="p1">P1</text>
-<text x="2137" y="688.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">FINOLA</text>
-<text x="2137" y="697.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Day-neutral oilseed from Russian strains</text>
+<rect x="2128" y="708" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
+<rect x="2130" y="714" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
+<text x="2137" y="716.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1995 · D</text>
+<rect x="2302.222222222222" y="709.3333333333334" width="23.11111111111111" height="8.444444444444445" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
+<text x="2313.777777777778" y="716.17" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.43" font-weight="bold" text-anchor="middle" data-target="p1">P1</text>
+<text x="2137" y="728.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">FINOLA</text>
+<text x="2137" y="737.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Day-neutral oilseed from Russian strains</text>
 </g>
 <g id="entry-hemp_hearts">
 <rect x="2392" y="668" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -572,13 +600,6 @@
 <text x="3185" y="688.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Fiber leads US hemp acres</text>
 <text x="3185" y="697.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Then flower, grain and planting seed</text>
 </g>
-<g id="entry-canada_seed">
-<rect x="3176" y="708" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
-<rect x="3178" y="714" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
-<text x="3185" y="716.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2026 · D</text>
-<text x="3185" y="728.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Canada approves 96 hemps</text>
-<text x="3185" y="737.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Growers choose from an official list</text>
-</g>
 <g id="entry-tunnug">
 <rect x="640" y="748" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="642" y="754" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
@@ -600,12 +621,40 @@
 <text x="753" y="848.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Jirzankal braziers</text>
 <text x="753" y="857.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Ritual smoking · Pamirs</text>
 </g>
+<g id="entry-africa">
+<rect x="992" y="748" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="994" y="754" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
+<text x="1001" y="756.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">by c. 1000 CE · D</text>
+<text x="1001" y="768.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cannabis reaches Africa</text>
+<text x="1001" y="777.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">From Asia, over 1,000 years ago</text>
+</g>
 <g id="entry-hashish_islamic">
-<rect x="1016" y="788" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
-<rect x="1018" y="794" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
-<text x="1025" y="796.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 1250 · D</text>
-<text x="1025" y="808.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Hashish taxed in Egypt</text>
-<text x="1025" y="817.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">A later chronicle dates the tax</text>
+<rect x="1024" y="828" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1026" y="834" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
+<text x="1033" y="836.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 1250 · D</text>
+<text x="1033" y="848.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Hashish taxed in Egypt</text>
+<text x="1033" y="857.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">A later chronicle dates the tax</text>
+</g>
+<g id="entry-africa_atlantic">
+<rect x="1288" y="788" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1290" y="794" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
+<text x="1297" y="796.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">by the 1800s · D</text>
+<text x="1297" y="808.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Drug cannabis goes west</text>
+<text x="1297" y="817.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Likely with enslaved Central Africans</text>
+</g>
+<g id="entry-gallup_support">
+<rect x="1624" y="788" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1626" y="794" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
+<text x="1633" y="796.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1969–2025 · D</text>
+<text x="1633" y="808.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">US support for legalizing</text>
+<text x="1633" y="817.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">12% in 1969, 64% in 2025</text>
+</g>
+<g id="entry-dioscorides_hemp">
+<rect x="736" y="868" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="738" y="874" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
+<text x="745" y="876.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1st c. CE · D</text>
+<text x="745" y="888.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">A Greek book of remedies</text>
+<text x="745" y="897.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Dioscorides: rope plant and earache remedy</text>
 </g>
 <g id="entry-shennong">
 <rect x="736" y="908" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -613,6 +662,13 @@
 <text x="745" y="916.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1st–2nd c. CE · D</text>
 <text x="745" y="928.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.6" font-weight="bold" text-anchor="start">Cannabis in Chinese medicine</text>
 <text x="745" y="937.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">An early remedy list. Plant part debated</text>
+</g>
+<g id="entry-tomb_childbirth">
+<rect x="744" y="948" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="746" y="954" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
+<text x="753" y="956.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">4th c. CE · C</text>
+<text x="753" y="968.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cannabis at a hard birth?</text>
+<text x="753" y="977.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Read from residue near Jerusalem</text>
 </g>
 <g id="entry-oshaughnessy_trials">
 <rect x="1288" y="908" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -622,13 +678,20 @@
 <text x="1297" y="937.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Indian remedy enters Western medicine</text>
 </g>
 <g id="entry-thc">
-<rect x="1616" y="908" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
-<rect x="1618" y="914" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
-<text x="1625" y="916.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1964 · C</text>
-<text x="1625" y="928.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">THC structure published</text>
-<text x="1625" y="937.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">The main intoxicant is identified</text>
-<path d="M 1607.44 909.00 L 1615.00 901.44 L 1622.56 909.00 L 1615.00 916.56 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1615" y="911.78" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.93" font-weight="bold" text-anchor="middle">8</text>
+<rect x="1616" y="868" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1618" y="874" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
+<text x="1625" y="876.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1964 · C</text>
+<text x="1625" y="888.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">THC structure published</text>
+<text x="1625" y="897.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">The main intoxicant is identified</text>
+<path d="M 1607.44 869.00 L 1615.00 861.44 L 1622.56 869.00 L 1615.00 876.56 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1615" y="871.78" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.93" font-weight="bold" text-anchor="middle">8</text>
+</g>
+<g id="entry-federal_research_farm">
+<rect x="1616" y="948" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1618" y="954" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
+<text x="1625" y="956.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 1970–2021 · D</text>
+<text x="1625" y="968.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.64" font-weight="bold" text-anchor="start">One US farm supplied science</text>
+<text x="1625" y="977.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Unlike much of what stores sell</text>
 </g>
 <g id="entry-cb1">
 <rect x="1920" y="868" width="200" height="32" rx="4" fill="#E5E9EF" stroke="#245475" stroke-width="1.5" stroke-dasharray="4 3"/>
@@ -651,12 +714,12 @@
 <text x="2137" y="968.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">The body’s own version</text>
 <text x="2137" y="977.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Anandamide binds where THC does</text>
 </g>
-<g id="entry-bedrocan">
+<g id="entry-hyperemesis">
 <rect x="2368" y="868" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="2370" y="874" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
-<text x="2377" y="876.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2008 · R</text>
-<text x="2377" y="888.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Flower sold in pharmacies</text>
-<text x="2377" y="897.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Standardized Dutch flower in Germany</text>
+<text x="2377" y="876.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2004 · D</text>
+<text x="2377" y="888.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cannabis vomiting syndrome</text>
+<text x="2377" y="897.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Heavy use of a nausea aid can cause it</text>
 </g>
 <g id="entry-cannatonic">
 <rect x="2368" y="908" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
@@ -699,7 +762,7 @@
 <rect x="2814.222222222222" y="949.3333333333334" width="23.11111111111111" height="8.444444444444445" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
 <text x="2825.777777777778" y="956.17" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.43" font-weight="bold" text-anchor="middle" data-target="p9">P9</text>
 <text x="2649" y="968.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Charlotte’s Web</text>
-<text x="2649" y="977.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Made CBD extract widely known</text>
+<text x="2649" y="977.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Featured in a 2013 CNN story</text>
 </g>
 <g id="entry-cbd_trial">
 <rect x="2912" y="908" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -751,7 +814,7 @@
 <text x="1482.0" y="1203.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p3">P3</text>
 <text x="1289" y="1194" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Afghan hashish plants</text>
 <text x="1289" y="1204.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">described 1929 · D</text>
-<text x="1289" y="1215.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Broad leaves, compact flowers</text>
+<text x="1289" y="1215.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Short, early. Reach the West in the 1970s</text>
 </g>
 <g id="entry-hindu_kush">
 <rect x="1576" y="1036" width="216" height="40" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -815,58 +878,58 @@
 <text x="2068.5" y="1071.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
 <text x="1873" y="1071.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Hawaiian × Unknown</text>
 </g>
-<g id="entry-skunk1">
-<rect x="1864" y="1084" width="216" height="40" rx="6" fill="#EDEBF5" stroke="#192B2B" stroke-width="1.9"/>
+<g id="entry-northern_lights">
+<rect x="1864" y="1084" width="216" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="1866" y="1090" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
 <rect x="2056" y="1100.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
-<text x="2066.0" y="1107.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p4">P4</text>
+<text x="2066.0" y="1107.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p3">P3</text>
 <circle cx="2072" cy="1093" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
-<text x="1873" y="1098" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Skunk #1</text>
-<text x="1873" y="1108.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">late 1970s · R</text>
-<text x="1934.14" y="1108.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Sacred Seeds</text>
+<text x="1873" y="1098" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Northern Lights</text>
+<text x="1873" y="1108.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 1978 · R</text>
+<text x="1924.36" y="1108.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Unknown</text>
 <rect x="2061" y="1111.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
 <text x="2068.5" y="1119.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="1873" y="1119.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">From Afghan, Colombian, Mexican</text>
-<path d="M 1853.50 1085.00 L 1863.00 1075.50 L 1872.50 1085.00 L 1863.00 1094.50 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1863" y="1088.49" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="9.97" font-weight="bold" text-anchor="middle">9</text>
+<text x="1873" y="1119.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Afghan × Thai?</text>
 </g>
-<g id="entry-blueberry">
-<rect x="1864" y="1132" width="216" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
+<g id="entry-skunk1">
+<rect x="1864" y="1132" width="216" height="40" rx="6" fill="#EDEBF5" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="1866" y="1138" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
 <rect x="2056" y="1148.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
-<text x="2066.0" y="1155.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p5">P5</text>
-<text x="1873" y="1146" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Blueberry</text>
+<text x="2066.0" y="1155.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p4">P4</text>
+<circle cx="2072" cy="1141" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
+<text x="1873" y="1146" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Skunk #1</text>
 <text x="1873" y="1156.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">late 1970s · R</text>
-<text x="1934.14" y="1156.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">DJ Short</text>
+<text x="1934.14" y="1156.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Sacred Seeds</text>
 <rect x="2061" y="1159.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
 <text x="2068.5" y="1167.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="1873" y="1167.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">From Thai?</text>
+<text x="1873" y="1167.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">From Afghan, Colombian, Mexican</text>
+<path d="M 1853.50 1133.00 L 1863.00 1123.50 L 1872.50 1133.00 L 1863.00 1142.50 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1863" y="1136.49" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="9.97" font-weight="bold" text-anchor="middle">9</text>
 </g>
-<g id="entry-durban_poison">
+<g id="entry-blueberry">
 <rect x="1864" y="1180" width="216" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="1866" y="1186" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
 <rect x="2056" y="1196.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
-<text x="2066.0" y="1203.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p2">P2</text>
-<circle cx="2072" cy="1189" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
-<text x="1873" y="1194" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Durban Poison</text>
-<text x="1873" y="1204.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 1985 · R</text>
-<text x="1924.36" y="1204.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Unknown</text>
+<text x="2066.0" y="1203.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p5">P5</text>
+<text x="1873" y="1194" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Blueberry</text>
+<text x="1873" y="1204.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">late 1970s · R</text>
+<text x="1934.14" y="1204.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">DJ Short</text>
 <rect x="2061" y="1207.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
 <text x="2068.5" y="1215.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="1873" y="1215.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">From tropical</text>
+<text x="1873" y="1215.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">From Thai?</text>
 </g>
-<g id="entry-northern_lights">
+<g id="entry-durban_poison">
 <rect x="1864" y="1228" width="216" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="1866" y="1234" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
 <rect x="2056" y="1244.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
-<text x="2066.0" y="1251.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p3">P3</text>
+<text x="2066.0" y="1251.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p2">P2</text>
 <circle cx="2072" cy="1237" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
-<text x="1873" y="1242" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Northern Lights</text>
-<text x="1873" y="1252.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">1980s · R</text>
-<text x="1916.54" y="1252.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Unknown</text>
+<text x="1873" y="1242" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Durban Poison</text>
+<text x="1873" y="1252.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 1985 · R</text>
+<text x="1924.36" y="1252.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Unknown</text>
 <rect x="2061" y="1255.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
 <text x="2068.5" y="1263.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="1873" y="1263.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Afghan × Thai?</text>
+<text x="1873" y="1263.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">From tropical</text>
 </g>
 <g id="entry-mendocino_purps">
 <rect x="1864" y="1276" width="216" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
@@ -1104,71 +1167,78 @@
 <text x="2668.5" y="1311.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
 <text x="2545" y="1311.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">GSC × Fire OG</text>
 </g>
-<g id="entry-original_glue">
-<rect x="2704" y="988" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
+<g id="entry-morocco_hybrids">
+<rect x="2704" y="988" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="2706" y="994" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
-<circle cx="2840" cy="997" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
-<text x="2713" y="1002" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Original Glue</text>
-<text x="2713" y="1012.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2014 · R</text>
-<text x="2764.36" y="1012.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">GG Strains</text>
-<rect x="2829" y="1015.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
-<text x="2836.5" y="1023.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="2713" y="1023.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.58" font-weight="normal" text-anchor="start">Chem’s Sister and two others</text>
+<text x="2713" y="1002" fill="#192B2B" font-family="Arial, sans-serif" font-size="10.9" font-weight="bold" text-anchor="start">Hybrids crowd out Rif kif</text>
+<text x="2713" y="1012.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2013 · R</text>
+<text x="2713" y="1023.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">More resin, growers report</text>
 </g>
-<g id="entry-strawberry_cough">
+<g id="entry-original_glue">
 <rect x="2704" y="1036" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="2706" y="1042" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
 <circle cx="2840" cy="1045" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
-<text x="2713" y="1050" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" text-anchor="start">Strawberry Cough</text>
-<text x="2713" y="1060.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2013 · R</text>
+<text x="2713" y="1050" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Original Glue</text>
+<text x="2713" y="1060.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2014 · R</text>
+<text x="2764.36" y="1060.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">GG Strains</text>
 <rect x="2829" y="1063.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
 <text x="2836.5" y="1071.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="2713" y="1071.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Haze × Strawberry Fields?</text>
+<text x="2713" y="1071.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.58" font-weight="normal" text-anchor="start">Chem’s Sister and two others</text>
 </g>
-<g id="entry-tangie">
+<g id="entry-strawberry_cough">
 <rect x="2704" y="1084" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="2706" y="1090" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
-<rect x="2824" y="1100.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
-<text x="2834.0" y="1107.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p8">P8</text>
 <circle cx="2840" cy="1093" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
-<text x="2713" y="1098" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Tangie</text>
+<text x="2713" y="1098" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" text-anchor="start">Strawberry Cough</text>
 <text x="2713" y="1108.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2013 · R</text>
 <rect x="2829" y="1111.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
 <text x="2836.5" y="1119.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="2713" y="1119.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.52" font-weight="normal" text-anchor="start">Skunk #1 × California Orange</text>
+<text x="2713" y="1119.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Haze × Strawberry Fields?</text>
 </g>
-<g id="entry-gelato">
+<g id="entry-tangie">
 <rect x="2704" y="1132" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="2706" y="1138" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
 <rect x="2824" y="1148.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
-<text x="2834.0" y="1155.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p7">P7</text>
+<text x="2834.0" y="1155.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p8">P8</text>
 <circle cx="2840" cy="1141" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
-<text x="2713" y="1146" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Gelato</text>
-<text x="2713" y="1156.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">c. 2014 · R</text>
+<text x="2713" y="1146" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Tangie</text>
+<text x="2713" y="1156.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2013 · R</text>
 <rect x="2829" y="1159.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
 <text x="2836.5" y="1167.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="2713" y="1167.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Sherbert × GSC</text>
+<text x="2713" y="1167.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.52" font-weight="normal" text-anchor="start">Skunk #1 × California Orange</text>
+</g>
+<g id="entry-gelato">
+<rect x="2704" y="1180" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
+<rect x="2706" y="1186" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
+<rect x="2824" y="1196.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
+<text x="2834.0" y="1203.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p7">P7</text>
+<circle cx="2840" cy="1189" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
+<text x="2713" y="1194" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Gelato</text>
+<text x="2713" y="1204.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">c. 2014 · R</text>
+<rect x="2829" y="1207.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
+<text x="2836.5" y="1215.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
+<text x="2713" y="1215.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Sherbert × GSC</text>
 </g>
 <g id="entry-potency">
-<rect x="2704" y="1180" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
-<rect x="2706" y="1186" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
-<text x="2713" y="1194" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" text-anchor="start">Average THC triples</text>
-<text x="2713" y="1204.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">1995–2014 · C</text>
-<text x="2713" y="1215.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">4% to 12% in US seizures</text>
-<path d="M 2693.50 1181.00 L 2703.00 1171.50 L 2712.50 1181.00 L 2703.00 1190.50 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="2703" y="1183.86" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.17" font-weight="bold" text-anchor="middle">10</text>
+<rect x="2704" y="1228" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="2706" y="1234" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
+<text x="2713" y="1242" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.5" font-weight="bold" text-anchor="start">Average THC triples</text>
+<text x="2713" y="1252.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">1995–2014 · C</text>
+<text x="2713" y="1263.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">4% to 12% in US seizures</text>
+<path d="M 2693.50 1229.00 L 2703.00 1219.50 L 2712.50 1229.00 L 2703.00 1238.50 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2703" y="1231.86" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.17" font-weight="bold" text-anchor="middle">10</text>
 </g>
 <g id="entry-zkittlez">
-<rect x="2704" y="1228" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
-<rect x="2706" y="1234" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
-<rect x="2824" y="1244.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
-<text x="2834.0" y="1251.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p7">P7</text>
-<text x="2713" y="1242" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Zkittlez</text>
-<text x="2713" y="1252.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2015 · R</text>
-<text x="2764.36" y="1252.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Terp Hogz</text>
-<rect x="2829" y="1255.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
-<text x="2836.5" y="1263.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="2713" y="1263.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Grape Ape × Grapefruit?</text>
+<rect x="2704" y="1276" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
+<rect x="2706" y="1282" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
+<rect x="2824" y="1292.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
+<text x="2834.0" y="1299.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p7">P7</text>
+<text x="2713" y="1290" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Zkittlez</text>
+<text x="2713" y="1300.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2015 · R</text>
+<text x="2764.36" y="1300.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Terp Hogz</text>
+<rect x="2829" y="1303.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
+<text x="2836.5" y="1311.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
+<text x="2713" y="1311.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Grape Ape × Grapefruit?</text>
 </g>
 <g id="entry-animal_mints">
 <rect x="2888" y="988" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
@@ -1209,7 +1279,8 @@
 <rect x="3008" y="1148.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
 <text x="3018.0" y="1155.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p6">P6</text>
 <text x="2897" y="1146" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Do-Si-Dos</text>
-<text x="2897" y="1156.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2021 · R</text>
+<text x="2897" y="1156.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2017 · R</text>
+<text x="2948.36" y="1156.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.63" font-weight="normal" text-anchor="start">Archive Seeds</text>
 <rect x="3013" y="1159.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
 <text x="3020.5" y="1167.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
 <text x="2897" y="1167.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">GSC × Face Off OG</text>
@@ -1397,6 +1468,27 @@
 <text x="3372.5" y="1263.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">+</text>
 <text x="3249" y="1263.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Parents not known</text>
 </g>
+<g id="entry-lushi_sowing">
+<rect x="736" y="1324" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="738" y="1330" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
+<text x="745" y="1332.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 239 BCE · D</text>
+<text x="745" y="1344.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Hemp sown in season</text>
+<text x="745" y="1353.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">A Chinese text on better fiber</text>
+</g>
+<g id="entry-qimin_males">
+<rect x="984" y="1324" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="986" y="1330" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
+<text x="993" y="1332.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">6th c. CE · D</text>
+<text x="993" y="1344.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">China: pull the male hemp</text>
+<text x="993" y="1353.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">After pollen sheds, or no seed forms</text>
+</g>
+<g id="entry-anandakanda_ganja">
+<rect x="1016" y="1364" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1018" y="1370" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
+<text x="1025" y="1372.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 12th–14th c. · D</text>
+<text x="1025" y="1384.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">India marks seedless ganja</text>
+<text x="1025" y="1393.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">A Sanskrit text sets it apart</text>
+</g>
 <g id="entry-male_removal">
 <rect x="1312" y="1324" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="1314" y="1330" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
@@ -1411,12 +1503,19 @@
 <text x="1329" y="1384.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Dew retting hemp</text>
 <text x="1329" y="1393.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Weather loosens fiber from the stalk</text>
 </g>
+<g id="entry-sinsemilla_1970s">
+<rect x="1864" y="1364" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1866" y="1370" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
+<text x="1873" y="1372.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1970s · R</text>
+<text x="1873" y="1384.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">US growers go seedless</text>
+<text x="1873" y="1393.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">They pull male plants for potency</text>
+</g>
 <g id="entry-indoor">
-<rect x="2112" y="1364" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
-<rect x="2114" y="1370" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
-<text x="2121" y="1372.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1986–87 · D</text>
-<text x="2121" y="1384.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">More indoor grows seized</text>
-<text x="2121" y="1393.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">California: 112 in 1986, 167 in 1987</text>
+<rect x="2112" y="1324" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="2114" y="1330" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
+<text x="2121" y="1332.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1986–87 · D</text>
+<text x="2121" y="1344.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">More indoor grows seized</text>
+<text x="2121" y="1353.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">California: 112 in 1986, 167 in 1987</text>
 </g>
 <g id="entry-sinsemilla">
 <rect x="2416" y="1364" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1454,6 +1553,27 @@
 <text x="3185" y="1332.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2024 · G</text>
 <text x="3185" y="1344.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">An autoflowering gene found</text>
 <text x="3185" y="1353.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Bloom no longer waits for long nights</text>
+</g>
+<g id="entry-cairo_uproots">
+<rect x="992" y="1404" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="994" y="1410" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
+<text x="1001" y="1412.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 1378 · D</text>
+<text x="1001" y="1424.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cairo uproots its hemp</text>
+<text x="1001" y="1433.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">An emir punishes users, too</text>
+</g>
+<g id="entry-henry_hemp_act">
+<rect x="1016" y="1444" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1018" y="1450" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
+<text x="1025" y="1452.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1533 · D</text>
+<text x="1025" y="1464.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">England orders flax or hemp</text>
+<text x="1025" y="1473.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">For linen, not the navy</text>
+</g>
+<g id="entry-safavid_ban">
+<rect x="1032" y="1484" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1034" y="1490" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
+<text x="1041" y="1492.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1532–35 · D</text>
+<text x="1041" y="1504.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Persia bans bang houses</text>
+<text x="1041" y="1513.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">A shah orders them shut</text>
 </g>
 <g id="entry-ihdc">
 <rect x="1280" y="1404" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1496,6 +1616,27 @@
 <text x="1889" y="1464.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">California crop raids</text>
 <text x="1889" y="1473.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Crews target outdoor plants</text>
 </g>
+<g id="entry-paraquat_scare">
+<rect x="1888" y="1404" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1890" y="1410" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
+<text x="1897" y="1412.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1978 · D</text>
+<text x="1897" y="1424.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Poisoned pot scare</text>
+<text x="1897" y="1433.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">US-backed spraying in Mexico</text>
+</g>
+<g id="entry-dutch_seed_trade">
+<rect x="1944" y="1484" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1946" y="1490" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
+<text x="1953" y="1492.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">early 1980s · R</text>
+<text x="1953" y="1504.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Dutch sell seed of US lines</text>
+<text x="1953" y="1513.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Skunk, Haze, Northern Lights</text>
+</g>
+<g id="entry-green_merchant">
+<rect x="2128" y="1444" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="2130" y="1450" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
+<text x="2137" y="1452.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1989 · D</text>
+<text x="2137" y="1464.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Raids on grow suppliers</text>
+<text x="2137" y="1473.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Seed and equipment sellers targeted</text>
+</g>
 <g id="entry-california_prop215">
 <rect x="2368" y="1404" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="2370" y="1410" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
@@ -1519,14 +1660,28 @@
 <path d="M 2879.44 1405.00 L 2887.00 1397.44 L 2894.56 1405.00 L 2887.00 1412.56 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="2887" y="1407.27" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">11</text>
 </g>
+<g id="entry-vaping_products_2019">
+<rect x="2888" y="1444" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="2890" y="1450" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
+<text x="2897" y="1452.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2019 · D</text>
+<text x="2897" y="1464.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Vape oil lung injuries</text>
+<text x="2897" y="1473.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Tied to an additive, vitamin E acetate</text>
+</g>
+<g id="entry-canada">
+<rect x="2912" y="1484" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="2914" y="1490" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
+<text x="2921" y="1492.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2018 · D</text>
+<text x="2921" y="1504.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Canada legalizes adult use</text>
+<text x="2921" y="1513.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">October 2018. Edibles a year later</text>
+</g>
 <g id="entry-us_hemp_amended">
-<rect x="3120" y="1444" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
-<rect x="3122" y="1450" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
-<text x="3129" y="1452.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2025–26 · D</text>
-<text x="3129" y="1464.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">US hemp limit tightened</text>
-<text x="3129" y="1473.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Total THC now counts, including THCA</text>
-<path d="M 3111.44 1445.00 L 3119.00 1437.44 L 3126.56 1445.00 L 3119.00 1452.56 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="3119" y="1447.27" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">13</text>
+<rect x="3160" y="1444" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="3162" y="1450" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
+<text x="3169" y="1452.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2025–26 · D</text>
+<text x="3169" y="1464.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">US hemp limit tightened</text>
+<text x="3169" y="1473.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Total THC now counts, including THCA</text>
+<path d="M 3151.44 1445.00 L 3159.00 1437.44 L 3166.56 1445.00 L 3159.00 1452.56 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="3159" y="1447.27" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">13</text>
 </g>
 <g id="entry-germany">
 <rect x="3176" y="1484" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1793,8 +1948,8 @@
 <path d="M 2622.12 1742.78 L 2693.12 1730.50" fill="none" stroke="#426158" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
 <path d="M 2687.70 1734.36 L 2693.12 1730.50 L 2686.72 1728.68 Z" fill="#FFFCF6" stroke="#426158" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="3116" y="1723.88" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Short stature and early flowering suit small</text>
-<text x="3116" y="1737.92" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">spaces.</text>
+<text x="3116" y="1723.88" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Northern Lights: compact and resinous, suited</text>
+<text x="3116" y="1737.92" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">to small spaces.</text>
 <path d="M 2311.00 1758.56 L 3375.00 1758.56" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="2311" y="1781.7777777777776" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">KUSH</text>
 <rect x="2458" y="1768.2777777777776" width="162.1240234375" height="20" rx="3" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.8"/>
@@ -1863,8 +2018,8 @@
 </g>
 <path d="M 543.27 1892.39 L 614.27 1881.43" fill="none" stroke="#426158" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
 <path d="M 608.78 1885.19 L 614.27 1881.43 L 607.90 1879.50 Z" fill="#FFFCF6" stroke="#426158" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="876" y="1874.805925925926" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Three older plants meet in the Dutch seed</text>
-<text x="876" y="1888.845925925926" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">trade.</text>
+<text x="876" y="1874.805925925926" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Skunk: sweet and uniform. Haze: citrus to</text>
+<text x="876" y="1888.845925925926" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">spice, flowers late.</text>
 <path d="M 71.00 1906.85 L 1135.00 1906.85" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="71" y="1931.388888888889" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">JACK HERER</text>
 <rect x="218" y="1908.851851851852" width="149.333984375" height="17.037037037037038" rx="3" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.4"/>
@@ -2004,7 +2159,7 @@
 <text x="2898" y="1833" fill="#B9BEB1" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">IV</text>
 <rect x="2913" y="1818" width="24" height="20" rx="3" fill="none" stroke="#D5D9CB" stroke-width="1"/>
 <text x="2925" y="1833" fill="#B9BEB1" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">V</text>
-<text x="2954" y="1833" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">THC leads in seller listings.</text>
+<text x="2954" y="1833" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">THC leads in seller listings. Scents from one California store’s samples.</text>
 <path d="M 2311.00 1849.00 L 3375.00 1849.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="2311" y="1876.1666666666667" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">SOUR DIESEL</text>
 <rect x="2458" y="1851.0" width="104.5654296875" height="19.666666666666664" rx="3" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.4"/>
@@ -2056,8 +2211,8 @@
 <path d="M 2915.59 1931.83 L 2986.59 1923.50" fill="none" stroke="#426158" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 <path d="M 2980.96 1927.06 L 2986.59 1923.50 L 2980.29 1921.34 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="3116" y="1916.88" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">A cross, or selfed Chemdog. A Sour Diesel</text>
-<text x="3116" y="1930.92" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">sibling is also reported.</text>
+<text x="3116" y="1916.88" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Parents disputed: a cross, or selfed Chemdog.</text>
+<text x="3116" y="1930.92" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Lab samples lead with myrcene and limonene.</text>
 <path d="M 2311.00 1943.67 L 3375.00 1943.67" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="2311" y="1970.8333333333333" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">GMO</text>
 <rect x="2458" y="1945.6666666666665" width="137.248046875" height="19.666666666666664" rx="3" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.4"/>
@@ -2093,7 +2248,7 @@
 <text x="658" y="2026" fill="#B9BEB1" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">IV</text>
 <rect x="673" y="2011" width="24" height="20" rx="3" fill="none" stroke="#D5D9CB" stroke-width="1"/>
 <text x="685" y="2026" fill="#B9BEB1" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">V</text>
-<text x="714" y="2026" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">THC leads in seller listings.</text>
+<text x="714" y="2026" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">THC leads in seller listings. Scents from one California store’s samples.</text>
 <path d="M 71.00 2042.00 L 1135.00 2042.00" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="71" y="2069.1666666666665" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">COOKIES</text>
 <rect x="218" y="2044.0000000000002" width="89.0068359375" height="19.666666666666664" rx="3" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.4"/>
@@ -2122,8 +2277,8 @@
 </g>
 <path d="M 522.25 2077.50 L 593.25 2069.17" fill="none" stroke="#426158" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
 <path d="M 587.63 2072.73 L 593.25 2069.17 L 586.96 2067.01 Z" fill="#FFFCF6" stroke="#426158" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="876" y="2062.5466666666666" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">A Durban line is reported. Its identity is</text>
-<text x="876" y="2076.5866666666666" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">disputed.</text>
+<text x="876" y="2062.5466666666666" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">The Durban parent is disputed. Lab samples</text>
+<text x="876" y="2076.5866666666666" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">lead with caryophyllene.</text>
 <path d="M 71.00 2089.33 L 1135.00 2089.33" fill="none" stroke="#DDDCCF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="71" y="2116.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">GELATO AND RUNTZ</text>
 <rect x="218" y="2091.3333333333335" width="108.427734375" height="19.666666666666664" rx="3" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.4"/>
@@ -2501,11 +2656,11 @@
 <text x="55" y="2248" fill="#4B605D" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Doubts: a “?” follows parents or dates that accounts dispute. “Disputed” beside a date means the breeder is disputed. The project lists every source. Not medical or legal advice.</text>
 </g>
 <g id="version-label">
-<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof f65bdcadc994</text>
-<text x="348.318359375" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
+<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof 9f924e6619d3</text>
+<text x="346.458984375" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
 </g>
 <g id="print-provenance">
-<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof f65bdcadc994</text>
-<text x="296.59375" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Project · https://github.com/rgoerwit/cannabis-through-time</text>
+<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof 9f924e6619d3</text>
+<text x="294.84375" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Project · https://github.com/rgoerwit/cannabis-through-time</text>
 </g>
 </svg>

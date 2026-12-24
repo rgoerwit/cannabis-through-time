@@ -30,3 +30,15 @@ wedding_cake_parentage	wedding_cake	Pedigree	What are the parents of Wedding Cak
 wedding_cake_parentage	wedding_cake	Pedigree	What are the parents of Wedding Cake?	Animal Mints × Triangle Mints			Open	The pedigree box on the same Leafly page names Triangle Mints.	leafly_wedding_cake
 haze_credit	haze	Attribution	Who is credited with Haze?	The Haze brothers			Open	The usual Santa Cruz story. The source calls the origin stories unconfirmed.	weedmaps_haze
 haze_credit	haze	Attribution	Who is credited with Haze?	David Watson			Open	Some accounts in the same history credit Watson instead.	weedmaps_haze
+northern_lights_parentage	northern_lights	Pedigree	What ancestry is reported for Northern Lights?	Afghan and Thai			Open	Clarke’s introduction and Leafly give this ancestry.	king_cannabible2001,leafly_nl
+northern_lights_parentage	northern_lights	Pedigree	What ancestry is reported for Northern Lights?	Pure Afghan			Open	A gallery entry in the same book says this.	king_cannabible2001
+northern_lights_date	northern_lights	Date	When was Northern Lights established?	By 1978		1978	Open	Clarke’s retrospective account. This is the date printed on the chart.	king_cannabible2001
+northern_lights_date	northern_lights	Date	When was Northern Lights established?	1980s	1980	1989	Open	Leafly places the Dutch release after 1985 and treats the origin as rumor.	leafly_nl
+haze_ancestry	haze	Pedigree	What ancestry is reported for Haze?	Thai, Colombian and Mexican			Open	The usual account, which the source calls unconfirmed.	weedmaps_haze
+haze_ancestry	haze	Pedigree	What ancestry is reported for Haze?	Colombian and Mexican, then South Indian, then Thai			Open	Clarke describes pollinations in successive years.	king_cannabible2001
+anandakanda_date	anandakanda_ganja	Date	When was the Ānandakanda written?	12th or 13th century	1100	1299	Open	Wujastyk, following earlier scholarship.	wujastyk2002
+anandakanda_date	anandakanda_ganja	Date	When was the Ānandakanda written?	14th century	1300	1399	Open	A 2017 journal article dates the text later.	jaos_anandakanda
+sour_diesel_pollen	sour_diesel	Pedigree	Which plant pollinated Chemdog to make Sour Diesel?	A Skunk-type plant			Open	One of the rival accounts relayed by Alchimia.	alchimia_diesel
+sour_diesel_pollen	sour_diesel	Pedigree	Which plant pollinated Chemdog to make Sour Diesel?	DNL			Open	Another rival account.	alchimia_diesel
+new_world_hemp	new_spain	Other	Where was hemp first grown in the Americas?	Mexico, before 1545			Open	Campos reports a settler’s own claim. No crop year is given.	campos2012
+new_world_hemp	new_spain	Other	Where was hemp first grown in the Americas?	Chile, in 1545			Open	A US government review says this was reported as the first crop.	ers_hemp2000

@@ -104,3 +104,6 @@ fibrimon	felina	Descent	Strong	Parent	2	Parent	verified	Pedigree given for Féli
 thc	dronabinol	Influence			1	The identified compound becomes a medicine	verified	The label names dronabinol as delta-9-THC, the compound whose structure appeared in 1964.	marinol2017,gaoni1964
 strain_names	label_test	Parallel			2	Store words and genetics part ways	verified	Two studies with different samples and markers. Both find store categories a poor guide to genetics.	schwabe2019,watts2021
 camp_raids	indoor	Influence			1	Outdoor enforcement as a pressure toward indoor growing	verified	The agency attributes part of the change to enforcement. Seizures alone cannot establish a statewide move indoors.	camp1987
+skunk1	dutch_seed_trade	Influence			1	Skunk becomes a founding Dutch seed line	reported	Clarke names it among the founding lines brought from North America.	king_cannabible2001
+haze	dutch_seed_trade	Influence			2	Haze becomes a founding Dutch seed line	reported	Clarke names it among the founding lines brought from North America.	king_cannabible2001
+northern_lights	dutch_seed_trade	Influence			3	Northern Lights becomes a founding Dutch seed line	reported	Clarke names it among the founding lines brought from North America.	king_cannabible2001
