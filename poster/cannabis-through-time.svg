@@ -200,6 +200,10 @@
 <path d="M 54.00 1520.00 L 3400.00 1520.00" fill="none" stroke="#D5D9CB" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="Map routes">
+<g id="edge-qimin_males-anandakanda_ganja">
+<path d="M 1185.00 1344.00 L 1192.00 1344.00 L 1192.00 1360.00 L 1000.00 1360.00 L 1000.00 1376.00 L 1013.00 1376.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1185.00 1344.00 L 1192.00 1344.00 L 1192.00 1360.00 L 1000.00 1360.00 L 1000.00 1376.00 L 1013.00 1376.00" fill="none" stroke="#80551F" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+</g>
 <g id="edge-linnaeus-lamarck">
 <path d="M 1185.00 528.00 L 1192.00 528.00 L 1192.00 584.00 L 1000.00 584.00 L 1000.00 600.00 L 1029.00 600.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1185.00 528.00 L 1192.00 528.00 L 1192.00 584.00 L 1000.00 584.00 L 1000.00 600.00 L 1029.00 600.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
@@ -2670,11 +2674,11 @@
 <text x="55" y="2248" fill="#4B605D" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Doubts: a “?” follows parents or dates that accounts dispute. “Disputed” beside a date means the breeder is disputed. The project lists every source. Not medical or legal advice.</text>
 </g>
 <g id="version-label">
-<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof 9e11c56f707a</text>
-<text x="345.529296875" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
+<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof a3434561c0e1</text>
+<text x="349.32275390625" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
 </g>
 <g id="print-provenance">
-<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof 9e11c56f707a</text>
-<text x="293.96875" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Project · https://github.com/rgoerwit/cannabis-through-time</text>
+<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof a3434561c0e1</text>
+<text x="297.5390625" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Project · https://github.com/rgoerwit/cannabis-through-time</text>
 </g>
 </svg>
