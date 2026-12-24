@@ -1,6 +1,6 @@
 # Cannabis Through Time
 
-One poster on how a wild plant became a crop, and how cannabis is grown and used now. It prints at 32 × 24 inches, or 48 × 32 if the chart outgrows that. All subject matter lives in `data/*.tsv`. The code in `src/` only checks and draws it.
+One poster on how a wild plant became a crop, and how cannabis is grown and used now. It prints at 48 × 32 inches. A 32 × 24 version also builds. All subject matter lives in `data/*.tsv`. The code in `src/` only checks and draws it.
 
 ## Skills
 

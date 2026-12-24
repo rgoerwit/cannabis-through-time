@@ -90,7 +90,7 @@ When a request would add many boxes or lines, explain the cost before editing: s
 
 ### Two sheet sizes
 
-The poster may be 32 × 24 or 48 × 32 inches. The tables do not change between them. Start on the smaller one. Move up when good entries keep being pushed off the map, when several cells need two cards in a row, or when changed cards are hard to read at print size. Run `make sizes` to compare, and let the user decide. Don't cut worthwhile material only to stay on the smaller sheet.
+The poster may be 32 × 24 or 48 × 32 inches. The tables do not change between them. The default is 48 × 32, because the smallest pedigree text is about 7 points there and about 5 on the smaller sheet. Run `make sizes` after layout changes so that both keep building. Let the user decide any change of default. Don't cut worthwhile material only to suit the smaller sheet.
 
 ## Source-to-output map
 

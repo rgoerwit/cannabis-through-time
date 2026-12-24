@@ -19,4 +19,4 @@ description: Change what appears on the Cannabis Through Time chart, including n
 6. Follow [build-poster](../build-poster/SKILL.md). Look at the changed region, both ends of each changed route, the matching lineage card and the key.
 7. Report the evidence, the change, what moved nearby and what is still uncertain. Give the absolute path to the PDF.
 
-If a request would crowd the map, explain what would become harder to read and offer a lineage card, a swap or the 48 × 32 inch sheet. Confirm before changing lanes, time bands, the default sheet size or the chart's basic organization.
+If a request would crowd the map, explain what would become harder to read and offer a lineage card or a swap. Confirm before changing lanes, time bands, the default sheet size or the chart's basic organization.
