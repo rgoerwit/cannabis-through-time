@@ -1,7 +1,5 @@
 source_id	target_id	style	type	contribution
-hops_split	oldest_pollen	Route	Descent	The Cannabis lineage after the split
-oldest_pollen	europe_dispersal	Route	Descent	Westward spread of wild populations
-oldest_pollen	domestication	Route	Descent	Wild Asian populations supply the founding gene pool
+hops_split	domestication	Route	Descent	Domestication within the Cannabis lineage
 domestication	divergence	Route	Descent	Early domesticates give rise to hemp and drug types
 domestication	chinese_landraces	Letter A	Descent	Living descendants of the basal pool
 tunnug	jirzankal	Route	Parallel	Psychoactive cannabis in burial rites
@@ -30,7 +28,7 @@ haze	blue_dream	Route	Descent	Parent
 haze	super_silver_haze	Route	Descent	Earlier ancestor
 gelato	runtz	Route	Descent	Parent
 animal_mints	wedding_cake	Route	Descent	Parent
-animal_cookies	animal_mints	Route	Descent	Parent
+animal_cookies	animal_mints	Letter G	Descent	Parent
 cannatonic	acdc	Route	Descent	Parent
 italian_hemp	kompolti	Route	Descent	Earlier ancestor
 italian_hemp	fibrimon	Route	Descent	Earlier ancestor

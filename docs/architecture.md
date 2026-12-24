@@ -26,7 +26,7 @@ Every cultivar on the poster needs a `reason` in `entries.tsv`. The build tests 
 
 | Reason | Test |
 | --- | --- |
-| `Leading` | People meet it now. It has a national sales ranking or a major award, or it turns up in two different stores or seed catalogs. |
+| `Leading` | Its own name appears in a published sales ranking, places at a major award, or turns up in two independent stores or seed catalogs. Report the scope of the ranking. |
 | `Ancestor` | It explains something later. A plant in the survey descends from it, or two plants on the poster do. It need not be sold today. |
 | `Trait` | It is the clearest case of a trait that changed the crop, such as CBD in place of THC, or flowering by age. |
 | `Use` | It stands for a major use beyond the flower: fiber, rope, grain, oil or pharmacy medicine. |
@@ -34,7 +34,7 @@ Every cultivar on the poster needs a `reason` in `entries.tsv`. The build tests 
 Follow these steps in order.
 
 1. **Survey the shelf.** Record what stores, seed companies, sales rankings, awards and official variety lists show in `market-snapshot.tsv`, with the date and place. Mix regions, medical and recreational menus, and US and European seed. One store shows local taste. Paid placement and a catalog's default order are weak signals, so say when that is what you saw.
-2. **Tie names to plants.** Match each name to a row in `cultivars.tsv`. Use `Same name` for the plant itself, including a feminized or autoflowering version. Use `Descendant` when a product is a further cross, such as MAC Stomper from MAC.
+2. **Tie names to plants.** Match each name to a row in `cultivars.tsv`. Use `Same name` for listings of the cultivar itself and `Descendant` for a documented further cross, such as MAC Stomper from MAC. Check the breeder's description of feminized and autoflowering products before matching them. Leave uncertain cultivar matches blank. Same-name sales rankings, store menus and catalogs support the green sale dot. Awards and official lists support recognition or registration.
 3. **Trace back.** Record the two parents, then their parents, until you reach a landrace or an honest "unknown." Record what kind of evidence stands behind each step.
 4. **Fill the gaps.** `make research` lists parents that several pedigrees name but the poster lacks, and names sold in several places that are not charted. A missing ancestor shared by two families is worth more than another new cross.
 5. **Check the plant, not just the name.** Look for what changed: leaf and habit, flowering, sex, resin, chemistry, use. The [botany guide](botany-guide.md#what-to-record-for-a-cultivar) lists the traits. If a new cross repeats its parents in all of these, the roster is enough.
@@ -90,7 +90,7 @@ When a request would add many boxes or lines, explain the cost before editing: s
 
 ### Two sheet sizes
 
-The poster may be 32 × 24 or 48 × 32 inches. The tables do not change between them. The default is 48 × 32, because the smallest pedigree text is about 7 points there and about 5 on the smaller sheet. Run `make sizes` after layout changes so that both keep building. Let the user decide any change of default. Don't cut worthwhile material only to suit the smaller sheet.
+The same tables fill both sheet sizes. Use 48 × 32 inches for wall print and 32 × 24 for a compact preview. Some pedigree text falls below 6 points in the preview. Run `make sizes` after layout changes. Let the user decide any change of default.
 
 ## Source-to-output map
 
@@ -99,8 +99,8 @@ data/*.tsv  →  src/content.py        loads the tables and checks every rule th
             →  src/poster.py         places cards, finds routes, draws matching PDF and SVG in build/
             →  src/lineage_audit.py  compares the finished SVG with the tables
             →  scripts/export_tables.py   preview and reference tables in build/
-            →  make release          copies build/ results to poster/ and data/reference/
-            →  make check            verifies those checked-in files without the print fonts
+            →  make release          stages fresh default-size results and writes the release manifest
+            →  make check            verifies the tracked inputs and outputs without print fonts
 ```
 
 The code contains no entries, dates or claims. The title, subtitle, coverage date and sheet size are the exceptions, at the top of `src/poster.py` and `src/content.py`.

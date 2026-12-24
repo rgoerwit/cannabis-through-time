@@ -90,7 +90,7 @@ Nine cards below the map follow the main plant lineages. A blue tab such as P5 o
 
 Each strand runs from the oldest plant to one a reader may find in a store. A cultivar outside the nine families has no blue tab, and its own card gives its parents.
 
-The strip above the cards explains Types I to V, which describe the ratio of THC to CBD. They are chemical groups and do not show ancestry, so one lineage can hold several. THCV and CBDV are a separate inherited trait and are marked `+`. Published work has no agreed IIa or IIIb. If a group needs dividing, use plain words such as "III · hemp" and "III · resin."
+The strip above the cards explains Types I to V. Types I–III compare THC and CBD, Type IV is CBG-dominant, and Type V has little or no cannabinoid. A lineage can contain several chemical types. THCV and CBDV are a separate inherited trait marked `+`. If a group needs dividing, use plain words such as "III · hemp" and "III · resin."
 
 ## The key
 
@@ -149,7 +149,7 @@ The drawing is 3,456 units wide at both sizes and is scaled to the paper. Becaus
 | Card height, breeding lane | 46, 40 | 32, 40 |
 | Cards per row in one cell | One, or two in bands at least 344 wide. Three in the breeding lane. | Two, or three in the breeding lane |
 | Cultivar name in print | about 9 points | about 13 points |
-| Smallest pedigree text in print | about 5 points | about 7 points |
+| Smallest text in this proof | 4.7 points | 6.5 points |
 | Lineage card height | 164 | 188 |
 
 Measurements run from the upper left. Content spans x = 54 to 3400. Time bands start at x = 304, and lanes start at y = 304. `rows` in `lanes.tsv` sets the rows in each lane. Card edges and routes sit on an 8-unit grid that leaves a clear channel between rows. Lineage cards are 1106 units wide, in three columns and three rows below the map. A card holds three strands with paired parents, plus one plain strand.

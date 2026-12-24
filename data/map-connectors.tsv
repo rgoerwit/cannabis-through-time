@@ -1,7 +1,5 @@
 source_id	target_id	style
-hops_split	oldest_pollen	Route
-oldest_pollen	europe_dispersal	Route
-oldest_pollen	domestication	Route
+hops_split	domestication	Route
 domestication	divergence	Route
 domestication	chinese_landraces	Letter A
 tunnug	jirzankal	Route
@@ -30,7 +28,7 @@ haze	blue_dream	Route
 haze	super_silver_haze	Route
 gelato	runtz	Route
 animal_mints	wedding_cake	Route
-animal_cookies	animal_mints	Route
+animal_cookies	animal_mints	Letter G
 cannatonic	acdc	Route
 italian_hemp	kompolti	Route
 italian_hemp	fibrimon	Route

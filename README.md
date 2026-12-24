@@ -2,7 +2,7 @@
 
 A poster that traces how cannabis evolved, how people domesticated and spread it, and how it is grown and used today. Start with something familiar, such as a store label or a law, and follow the lines back.
 
-**Status:** A working proof. It traces the plants on store shelves in December 2026 back to their landraces, beside the history of hemp, medicine, science and law. Most cultivar pedigrees come from breeders and sellers, and the poster marks them that way.
+**Status.** A working proof focused on cultivar pedigrees, with selected milestones in domestication, hemp, growing, medicine, science and law. It uses a December 2026 market snapshot drawn from selected menus, seed catalogs, sales rankings and variety lists. The poster marks pedigrees based on breeders' and sellers' accounts.
 
 [Current proof (PDF)](poster/cannabis-through-time.pdf) · [Image preview](poster/preview.png)
 
@@ -55,10 +55,11 @@ For a chat that cannot see this folder, attach the PDF and [the reconstruction g
 | Command | What it does |
 | --- | --- |
 | `make` | Builds and verifies the poster in `build/` |
-| `make sizes` | Builds both sheet sizes for comparison |
+| `make sizes` | Builds the 48 × 32 wall proof and the 32 × 24 preview |
 | `make research` | Validates the tables, updates the bibliography, then lists new files, ranked leads, drafts and gaps in the family tree |
-| `make release` | Builds, then refreshes `poster/` and `data/reference/` |
-| `make check` | Verifies the checked-in tables and print files without the fonts |
+| `make release` | Stages a fresh default-size build and refreshes the tracked assets, reference tables and release manifest |
+| `make check` | Verifies the release manifest, tables, PDF and SVG without poster fonts |
+| `make test` | Runs release and market-rule regression tests without poster fonts |
 
 ## Repository map
 
@@ -71,14 +72,14 @@ For a chat that cannot see this folder, attach the PDF and [the reconstruction g
 | [docs/research-intake.md](docs/research-intake.md) | How material is found, checked and ranked |
 | [docs/reconstruction.md](docs/reconstruction.md) | Time bands, turning points, lanes, line styles, lineage cards, the key, geometry and proof checks |
 | [docs/data-dictionary.md](docs/data-dictionary.md) | Every table and field |
-| [docs/bibliography.md](docs/bibliography.md) | Every source with its address and what was read, generated from the tables |
+| [docs/bibliography.md](docs/bibliography.md) | Sources in tiers 1–4 with their addresses and read status, generated from the tables |
 | [docs/macos-shell.md](docs/macos-shell.md) | Shell habits that avoid macOS and zsh errors |
 | Other files in [docs/](docs/) | Background notes, not vetted |
 | [src/](src/) | `content.py` checks the tables, `poster.py` draws, `lineage_audit.py` compares the two |
 | [scripts/](scripts/) | Export, verification and the research queue |
-| [poster/](poster/) | The checked-in PDF, SVG and preview |
+| [poster/](poster/) | The checked-in PDF, SVG, preview and release manifest |
 | [.github/](.github/) | Issue forms, pull request template and automated checks |
-| [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md) | Branches, print releases, GitHub setup and release history |
+| [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md) | Branches, print releases and release history |
 | [LICENSE](LICENSE), [LICENSES/](LICENSES/) | MIT for code, CC BY 4.0 for the poster and content |
 | `scratch/`, `build/` | Local work. Git ignores the contents. |
 
@@ -92,7 +93,7 @@ Print at **100%** or **Actual Size** on the matching sheet. The code under the t
 
 ### Choose a sheet size
 
-The same tables fill a 32 × 24 or a 48 × 32 inch sheet. The project uses 48 × 32, where the smallest names are easier to read. To try the smaller sheet:
+The same tables fill both sheets. Use 48 × 32 for a wall print and 32 × 24 for a compact preview. Some pedigree text falls below 6 points at the smaller size.
 
 - `make sizes` builds both, in `build/32x24/` and `build/48x32/`, so you can compare.
 - `make SIZE=32x24` builds one in the smaller size.

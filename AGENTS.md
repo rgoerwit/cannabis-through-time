@@ -20,7 +20,7 @@ This project traces cannabis from wild plant to crop and covers its historical a
 - Mark a claim `verified` only after opening a qualifying source that supports the exact wording. Record what was actually read.
 - Keep IDs stable. Distinguish genetic descent, documented influence, borrowed names and resemblance. Grade descent `Strong`, `Reported` or `Disputed` and use at most two parents per cultivar.
 - Trace cultivars from dated market evidence back to explanatory ancestors. Record each cultivar's `reason`. If space is tight, prioritize THC and CBD pedigrees while retaining the main fiber, seed and food lines.
-- Date present-day claims. Cover law where it changed cultivation, breeding or use. Limit U.S. legal coverage to the 1937 act, the 2018 hemp definition and its 2025 amendment. Keep coverage within history, botany and horticulture. The poster offers no medical, legal or cultivation advice.
+- Date present-day claims. Cover law where it changed cultivation, breeding or use. Use the 1937 act, the 2018 hemp definition and its 2025 amendment as the main federal landmarks. Include state-market history when it explains changes in the crop. Keep coverage descriptive and within history, botany and horticulture.
 
 ## Working with the checkout
 

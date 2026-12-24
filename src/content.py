@@ -51,6 +51,8 @@ PEDIGREE_BASES = {'Genotype', 'Record', 'Breeder', 'Seller', 'Disputed', 'Unknow
 BASIS_STRENGTHS = {'Genotype': {'Strong'}, 'Record': {'Strong'}, 'Breeder': {'Reported', 'Disputed'},
                    'Seller': {'Reported', 'Disputed'}, 'Disputed': {'Reported', 'Disputed'}, 'Unknown': set()}
 SIGNALS = {'Orders', 'Award', 'Store menu', 'Seed catalog', 'Official list'}
+SELLER_SIGNALS = {'Store menu', 'Seed catalog'}
+SALE_SIGNALS = SELLER_SIGNALS | {'Orders'}
 SCORE_WEIGHTS = {'explains': 3, 'gap': 2, 'evidence': 2, 'prominence': 1}
 # Documentation that ships with the project. Everything else in docs/ is background.
 GUIDES = {'architecture.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'macos-shell.md',
@@ -435,7 +437,8 @@ class Content:
 
     def on_sale(self):
         """Roster plants found under their own name in a store, seed catalog or sales ranking."""
-        return {row['cultivar_id'] for row in self.market if row['match'] == 'Same name' and row['signal'] != 'Award'}
+        return {row['cultivar_id'] for row in self.market
+                if row['match'] == 'Same name' and row['signal'] in SALE_SIGNALS}
 
     def descendants(self, key):
         """Everything downstream in the roster, however many steps away."""
@@ -452,19 +455,27 @@ class Content:
 
     def _check_reasons(self):
         """Leading and Ancestor can be tested. Trait and Use are judgments, explained in the summary."""
-        signals = defaultdict(set)
-        ranked = {row['cultivar_id'] for row in self.market if row['signal'] in {'Orders', 'Award'}}
+        sellers = defaultdict(set)
+        ranked = set()
         for row in self.market:
-            signals[row['cultivar_id']].add(row['source'])
+            if row['match'] != 'Same name':
+                continue
+            if row['signal'] in {'Orders', 'Award'}:
+                ranked.add(row['cultivar_id'])
+            elif row['signal'] in SELLER_SIGNALS:
+                sellers[row['cultivar_id']].add(row['source'])
+        surveyed = {row['cultivar_id'] for row in self.market}
+        drawn = self.drawn_entries()
         for key, row in self.entries.items():
             if row['placement'] == 'Register':
                 continue
             if row['reason'] == 'Leading':
-                require(key in ranked or len(signals[key]) >= 2,
-                        f'entry {key}: Leading needs a sales ranking, a major award, or two stores or catalogs in market-snapshot.tsv')
+                require(key in ranked or len(sellers[key]) >= 2,
+                        f'entry {key}: Leading needs a sales ranking, a major award, or two stores or catalogs '
+                        'with a Same name match in market-snapshot.tsv')
             elif row['reason'] == 'Ancestor':
                 below = self.descendants(key)
-                require(below & signals.keys() or len(below & self.drawn_entries()) >= 2,
+                require(below & surveyed or len(below & drawn) >= 2,
                         f'entry {key}: Ancestor needs a descendant in market-snapshot.tsv, or two on the poster')
 
     def uncharted_names(self):

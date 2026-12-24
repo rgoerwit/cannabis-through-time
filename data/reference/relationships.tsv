@@ -1,10 +1,7 @@
 source_id	source_title	target_id	target_title	type	strength	role	rank	contribution	status	placement	evidence_note	sources
-hops_split	Split from hops	oldest_pollen	Oldest likely pollen	Descent	Strong	Ancestor	1	The Cannabis lineage after the split	verified	Map route	The pollen is consistent with Cannabis. It is 8 million years younger than the estimated split.	mcpartland2019
-oldest_pollen	Oldest likely pollen	europe_dispersal	Wild spread to Europe	Descent	Strong	Ancestor	1	Westward spread of wild populations	verified	Map route	Same synthesis. The route is inferred from pollen dates.	mcpartland2019
-oldest_pollen	Oldest likely pollen	domestication	East Asian domestication	Descent	Strong	Ancestor	1	Wild Asian populations supply the founding gene pool	verified	Map route	The two studies agree on Asia. No single wild source population has been identified.	mcpartland2019,ren2021
+hops_split	Split from hops	domestication	East Asian domestication	Descent	Strong	Ancestor	1	Domestication within the Cannabis lineage	verified	Map route	The link spans unobserved wild generations. Neither the Chinese nor European pollen sites identify the founding population.	ren2021,mcpartland2019
 domestication	East Asian domestication	divergence	Hemp and drug types part	Descent	Strong	Ancestor	1	Early domesticates give rise to hemp and drug types	verified	Map route / P1	Direct finding of the genome study.	ren2021
 domestication	East Asian domestication	chinese_landraces	Ancestral pool survives	Descent	Strong	Ancestor	1	Living descendants of the basal pool	verified	Map letter A	Identified as closest descendants of the ancestral pool.	ren2021
-early_seeds	Seeds at settlements	domestication	East Asian domestication	Proposed			2	Early seeds may reflect the start of cultivation	draft	Register only	Dates overlap. Presence alone does not show domestication.	mcpartland2019
 tunnug	Tunnug-1 burial	jirzankal	Jirzankal braziers	Parallel			1	Psychoactive cannabis in burial rites	verified	Map route	Comparable chemistry and setting, about 300 years apart. No transmission shown.	gothenburg2026,ren2019
 yanghai	Yanghai tomb cache	jirzankal	Jirzankal braziers	Parallel			2	Psychoactive cannabis placed with the dead	verified	Register only	Both in present-day Xinjiang. No direct link shown.	russo2008,ren2019
 linnaeus	Cannabis sativa named	lamarck	C. indica proposed	Naming			1	Lamarck splits a second species from Linnaeus’s one	verified	Map route	McPartland and Small describe the break.	mcpartland_small2020
@@ -72,7 +69,7 @@ gsc	Girl Scout Cookies	animal_cookies	Animal Cookies	Descent	Reported	Parent	1	P
 skunk1	Skunk #1	tangie	Tangie	Descent	Reported	Parent	1	Parent	reported	Register only	Described as a remake of a 1990s favorite. DNA Genetics sells it.	leafly_tangie,dna_catalog
 chemdog	Chemdog	gmo	GMO Cookies	Descent	Reported	Parent	1	Parent	reported	P6	Also sold as Garlic Cookies.	leafly_gmo_cookies
 gsc	Girl Scout Cookies	gmo	GMO Cookies	Descent	Reported	Parent	2	Parent	reported	P6	Also sold as Garlic Cookies.	leafly_gmo_cookies
-animal_cookies	Animal Cookies	animal_mints	Animal Mints	Descent	Reported	Parent	1	Parent	reported	Map route / P8	No breeder or date.	leafly_animal_mints
+animal_cookies	Animal Cookies	animal_mints	Animal Mints	Descent	Reported	Parent	1	Parent	reported	Map letter G / P8	No breeder or date.	leafly_animal_mints
 gsc	Girl Scout Cookies	tropicana_cookies	Tropicana Cookies	Descent	Reported	Parent	1	Parent	reported	P8	Credited to Harry Palms of Bloom Seed Co.	leafly_tropicana_cookies
 tangie	Tangie	tropicana_cookies	Tropicana Cookies	Descent	Reported	Parent	2	Parent	reported	P8	Credited to Harry Palms of Bloom Seed Co.	leafly_tropicana_cookies
 granddaddy_purple	Granddaddy Purple	purple_punch	Purple Punch	Descent	Reported	Parent	1	Parent	reported	P5	No breeder or date.	leafly_purple_punch

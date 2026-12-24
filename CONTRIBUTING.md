@@ -1,6 +1,6 @@
 # Contributing
 
-You can suggest a correction, try an edit on your Mac, or offer a change to the shared poster. The GitHub parts of this guide apply once the project is published there.
+You can suggest a correction, build a private proof, or offer a change to the shared poster.
 
 ## Suggest a correction
 
@@ -24,7 +24,7 @@ Open a GitHub issue. Copy the version line under the title, say which box or lin
    open build/cannabis-through-time.pdf
    ```
 
-You can stop there for a private copy. To save the work in Git, run `make release` to refresh `poster/` and `data/reference/`, then `make check`. Review the changed files and commit the tables and artwork together.
+You can stop there for a private copy. For changes that affect the poster or its exports, run `make release` to refresh `poster/` and `data/reference/`, then `make check test`. Review and commit the inputs, artwork and manifest together. For research-only changes, run `make research` and `make check`.
 
 ## Share a change on GitHub
 
@@ -47,31 +47,27 @@ You can stop there for a private copy. To save the work in Git, run `make releas
 
 ## Print releases
 
-A working proof carries a code made from its own artwork, so two copies can be compared. A print edition carries a tag.
+A working proof carries a code derived from its artwork and coverage date. A print edition carries a tag. `poster/manifest.json` records the release inputs and exact file digests.
 
 1. Resolve every draft that `make` lists, including links and lineage cards. The build refuses to stamp a print edition that has one.
 2. Add a section to [CHANGELOG.md](CHANGELOG.md) with the tag, such as `print-2027-03-01`. Use `-r2` for a second edition on one day.
 3. Settle the sheet size with `DEFAULT_SIZE` in [src/content.py](src/content.py). A tag covers one size. Run `make`. Copy the full `Artwork SHA-256` into `PRINT_RELEASE_ARTWORK_SHA256` in [src/poster.py](src/poster.py), and set `PRINT_RELEASE_TAG`.
 4. Run `make release` and `make check`. The tag should appear under the title and in the footer, with a link to that edition's PDF.
-5. After merging, tag that commit on `main` and publish a GitHub release under the same tag with the exact PDF and SVG. Check that the printed link downloads the same file.
+5. After merging, tag that commit on `main` and publish a GitHub release under the same tag with the exact PDF and SVG. Compare the downloaded files to the manifest. Check that the footer's source and research links resolve at the edition tag.
 
 If the artwork changes later, the build goes back to a proof code and names the edition it was based on.
 
-## Set up the GitHub repository
+## Maintain the GitHub repository
 
-This is a one-time job for the owner. The local repo already names `https://github.com/rgoerwit/cannabis-through-time.git` as `origin`, but nothing has been created or pushed.
-
-1. Review the files, including the background notes in `docs/`, which become public. Make the first commit.
-2. Create an empty public repository named `cannabis-through-time`, with no README or license, and push `main`. Push before adding the ruleset, which would refuse an unsigned first commit.
-3. Under **Settings → Rules → Rulesets**, add an active ruleset named **Protect main** for the default branch:
+1. Under **Settings → Rules → Rulesets**, keep **Protect main** active on the default branch:
    - block deletion and force pushes, and require linear history and signed commits
    - require a pull request with one approval, including approval of the latest push, and dismiss approvals after new pushes
    - require resolved conversations, and allow squash and rebase merges
    - require the checks **Poster data and print files** and **Git history secret scan**, with the branch up to date
    - let repository admins bypass the rules. A sole maintainer cannot approve their own pull request.
-4. Under **Settings → General**, turn on automatic deletion of merged branches.
-5. Under **Settings → Advanced Security**, turn on Dependabot alerts, Dependabot security updates, secret scanning and push protection.
-6. Under **Settings → Actions → General**, give workflows read-only permission, and do not let them approve pull requests.
+2. Under **Settings → General**, enable automatic deletion of merged branches.
+3. Under **Settings → Advanced Security**, enable Dependabot alerts and security updates, secret scanning and push protection.
+4. Under **Settings → Actions → General**, keep workflow permissions read-only and workflow approval of pull requests disabled.
 
 Prefer squash merges. GitHub signs those commits, so they meet the signing rule.
 

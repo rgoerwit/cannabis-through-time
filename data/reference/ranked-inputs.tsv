@@ -1,8 +1,5 @@
 target_id	target_title	rank	source_id	source_title	type	contribution	placement
-oldest_pollen	Oldest likely pollen	1	hops_split	Split from hops	Descent	The Cannabis lineage after the split	Map route
-europe_dispersal	Wild spread to Europe	1	oldest_pollen	Oldest likely pollen	Descent	Westward spread of wild populations	Map route
-domestication	East Asian domestication	1	oldest_pollen	Oldest likely pollen	Descent	Wild Asian populations supply the founding gene pool	Map route
-domestication	East Asian domestication	2	early_seeds	Seeds at settlements	Proposed	Early seeds may reflect the start of cultivation	Register only
+domestication	East Asian domestication	1	hops_split	Split from hops	Descent	Domestication within the Cannabis lineage	Map route
 divergence	Hemp and drug types part	1	domestication	East Asian domestication	Descent	Early domesticates give rise to hemp and drug types	Map route / P1
 chinese_landraces	Ancestral pool survives	1	domestication	East Asian domestication	Descent	Living descendants of the basal pool	Map letter A
 jirzankal	Jirzankal braziers	1	tunnug	Tunnug-1 burial	Parallel	Psychoactive cannabis in burial rites	Map route
@@ -73,7 +70,7 @@ animal_cookies	Animal Cookies	1	gsc	Girl Scout Cookies	Descent	Parent	Register o
 tangie	Tangie	1	skunk1	Skunk #1	Descent	Parent	Register only
 gmo	GMO Cookies	1	chemdog	Chemdog	Descent	Parent	P6
 gmo	GMO Cookies	2	gsc	Girl Scout Cookies	Descent	Parent	P6
-animal_mints	Animal Mints	1	animal_cookies	Animal Cookies	Descent	Parent	Map route / P8
+animal_mints	Animal Mints	1	animal_cookies	Animal Cookies	Descent	Parent	Map letter G / P8
 tropicana_cookies	Tropicana Cookies	1	gsc	Girl Scout Cookies	Descent	Parent	P8
 tropicana_cookies	Tropicana Cookies	2	tangie	Tangie	Descent	Parent	P8
 purple_punch	Purple Punch	1	granddaddy_purple	Granddaddy Purple	Descent	Parent	P5

@@ -18,7 +18,7 @@ Tables are UTF-8 text with tabs between fields and one header row. Quotation mar
 | --- | --- |
 | `sources.tsv` | `id`; `tier` 1–5; `kind`; `title`; `locator`, a web address or a path in this repo; `read_extent` (Full, Partial, Abstract, Secondary, Unread); `read_date`; `notes` |
 | `candidates.tsv` | `id`; `proposal`; `lane`; `approx_date`; `lead_sources`; `question` to answer; `explains`, `gap`, `evidence`, `prominence`, each 0–3; `decision` (Queue, Verify, Promoted, Register, Reject); `rationale` |
-| `market-snapshot.tsv` | `observed_on`; `source`; `signal` (Orders, Award, Store menu, Seed catalog, Official list); `name` as sold; `cultivar_id`, empty if not in the roster; `match` (Same name or Descendant); `rank`, only if the source ranks; `form`; `detail`. A cultivar on sale under its own name gets a green dot. |
+| `market-snapshot.tsv` | `observed_on`; `source`; `signal` (Orders, Award, Store menu, Seed catalog, Official list); `name` as listed; `cultivar_id`, empty if unmatched; `match` (Same name or Descendant); `rank`, only if the source ranks; `form`; `detail`. Same-name Orders, Store menu and Seed catalog rows support the green dot. |
 | `evidence-review.tsv` | `claim`; `assessment`; `reasoning`; `sources`. Corrections, conflicts and settled arguments. |
 | `adjacent-topic-review.tsv` | `id`; `decision` (Lineage or Archive); `cannabis_ids` it helps explain; `rationale`; `sources` |
 
@@ -86,4 +86,5 @@ Tiers and scoring are explained in the [research guide](research-intake.md).
 | `ranked-inputs.tsv` | Inputs to each entry, strongest first |
 | `map-entries.tsv`, `map-routes.tsv`, `lineage-rows.tsv`, `turning-points.tsv` | Exact printed text, positions and connections |
 | `chronology.tsv` | Time bands with positions and entry counts |
-| `research-queue.tsv` | Open candidates by score |
+
+Use `make research` to see the live candidate queue.

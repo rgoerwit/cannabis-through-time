@@ -262,11 +262,11 @@ class Artwork:
         self.boxes_used.add('sale')
         self.dot(round(x, 2), y, radius, '#3E8E41', '#3E8E41', .5)
 
-    def diamond(self, x, y, radius, number):
+    def diamond(self, x, y, radius, number, href=None):
         self.boxes_used.add('turning')
         self.path([(x-radius, y), (x, y-radius), (x+radius, y), (x, y+radius)], WHITE, 1.2, fill=RUST, close=True)
         size = radius*(1.05 if len(str(number)) == 1 else .86)
-        self.text(x, round(y+size*.35, 2), str(number), 'strong', round(size, 2), '#FFFFFF', 'center')
+        self.text(x, round(y+size*.35, 2), str(number), 'strong', round(size, 2), '#FFFFFF', 'center', href)
 
     def tab(self, x, y, w, h, panel):
         self.boxes_used.add('tab')
@@ -532,7 +532,7 @@ def turning_points(d):
         for i, entry in enumerate(members):
             x, label = BOUNDS[band]+i*share, CONTENT.layout[entry]['turning_point']
             d.group(f'turning-{entry}')
-            d.diamond(round(x+17, 2), 240, 13, TURNING[entry])
+            d.diamond(round(x+17, 2), 240, 13, TURNING[entry], href=f'#entry-{entry}')
             d.text(round(x+35, 2), 237, label, 'strong', fit(label, 'strong', 15, share-42, 11, f'turning point {entry}'),
                    INK, href=f'#entry-{entry}')
             d.text(round(x+35, 2), 253, ENTRIES[entry]['date_label'], 'body', 13, MUTED)
@@ -906,7 +906,7 @@ def lineage_cards(d):
 def footer(d):
     d.group('Sources and scope')
     d.line(LEFT, FOOT, RIGHT, FOOT, INK, 1.5)
-    d.text(55, FOOT+27, 'Time scales vary by band. Click map titles for sources, and letters, tabs or turning-point numbers to jump. In lineage cards, names and sourced lines are linked.', 'body', 16, MUTED)
+    d.text(55, FOOT+27, 'Time scales vary by band. Click map titles for sources. Jump via letters, tabs or the numbers above the map. In lineage cards, names and sourced lines are linked.', 'body', 16, MUTED)
     d.text(55, FOOT+55, 'This poster records history and botany. It is not medical, legal or growing advice. Laws differ by place and change often.', 'body', 16, MUTED)
     d.text(3399, FOOT+27, 'Source register', 'strong', 16, TEAL, 'right', f'{REPOSITORY_URL}/blob/main/data/sources.tsv')
     d.text(3399, FOOT+55, 'How this poster was researched', 'strong', 16, TEAL, 'right', f'{REPOSITORY_URL}/blob/main/docs/research-intake.md')
