@@ -15,9 +15,9 @@ STEM = 'cannabis-through-time'
 TITLE = 'Cannabis Through Time'
 REPOSITORY_URL = 'https://github.com/rgoerwit/cannabis-through-time'
 
-# The same tables fill either sheet. Change DEFAULT_SIZE to move the project to the
-# larger one, or run make SIZE=48x32 for a single build. See docs/reconstruction.md.
-DEFAULT_SIZE = '32x24'
+# The same tables fill either sheet. DEFAULT_SIZE is the one released in poster/.
+# Run make SIZE=32x24 for a single build on the smaller one. See docs/reconstruction.md.
+DEFAULT_SIZE = '48x32'
 SHEET_SIZES = {'32x24': (32, 24), '48x32': (48, 32)}
 SIZE = environ.get('POSTER_SIZE') or DEFAULT_SIZE
 if SIZE not in SHEET_SIZES:

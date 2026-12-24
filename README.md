@@ -92,10 +92,10 @@ Print at **100%** or **Actual Size** on the matching sheet. The code under the t
 
 ### Choose a sheet size
 
-The same tables fill a 32 × 24 or a 48 × 32 inch sheet. The project starts on 32 × 24. When the chart gets crowded, move up:
+The same tables fill a 32 × 24 or a 48 × 32 inch sheet. The project uses 48 × 32, where the smallest names are easier to read. To try the smaller sheet:
 
 - `make sizes` builds both, in `build/32x24/` and `build/48x32/`, so you can compare.
-- `make SIZE=48x32` builds one in the other size.
+- `make SIZE=32x24` builds one in the smaller size.
 - To switch for good, change `DEFAULT_SIZE` in [src/content.py](src/content.py) and run `make release`.
 
 ### Build offline
