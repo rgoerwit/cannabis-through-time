@@ -1,14 +1,14 @@
 source_id	source_title	target_id	target_title	type	strength	role	rank	contribution	status	placement	evidence_note	sources
 hops_split	Split from hops	domestication	East Asian domestication	Descent	Strong	Ancestor	1	Domestication within the Cannabis lineage	verified	Map route	The link spans unobserved wild generations. Neither the Chinese nor European pollen sites identify the founding population.	ren2021,mcpartland2019
 domestication	East Asian domestication	divergence	Hemp and drug types part	Descent	Strong	Ancestor	1	Early domesticates give rise to hemp and drug types	verified	Map route / P1	Direct finding of the genome study.	ren2021
-domestication	East Asian domestication	chinese_landraces	Ancestral pool survives	Descent	Strong	Ancestor	1	Living descendants of the basal pool	verified	Map letter A	Identified as closest descendants of the ancestral pool.	ren2021
+domestication	East Asian domestication	chinese_landraces	Ancestral pool survives	Descent	Strong	Ancestor	1	Living descendants of the basal pool	verified	Register only	Identified as closest descendants of the ancestral pool.	ren2021
 tunnug	Tunnug-1 burial	jirzankal	Jirzankal braziers	Parallel			1	Psychoactive cannabis in burial rites	verified	Map route	Comparable chemistry and setting, about 300 years apart. No transmission shown.	gothenburg2026,ren2019
 yanghai	Yanghai tomb cache	jirzankal	Jirzankal braziers	Parallel			2	Psychoactive cannabis placed with the dead	verified	Register only	Both in present-day Xinjiang. No direct link shown.	russo2008,ren2019
 linnaeus	Cannabis sativa named	lamarck	C. indica proposed	Naming			1	Lamarck splits a second species from Linnaeus’s one	verified	Map route	McPartland and Small describe the break.	mcpartland_small2020
 lamarck	C. indica proposed	small_cronquist	One species, two subspecies	Naming			1	Indica kept as a subspecies	verified	Map route	The 1976 treatment carries both older names at a new rank.	mcpartland_small2020
 linnaeus	Cannabis sativa named	small_cronquist	One species, two subspecies	Naming			2	Sativa kept as the species and a subspecies	verified	Register only	The 1976 treatment carries both older names at a new rank.	mcpartland_small2020
-lamarck	C. indica proposed	label_test	“Sativa” and “Indica” tested	Naming			1	“Indica” becomes a retail label	verified	Map letter C	The word passes on. The tested labels do not track ancestry.	mcpartland_small2020,watts2021
-small_cronquist	One species, two subspecies	us_law	US hemp set by delta-9 THC	Influence			1	The 0.3% THC line moves from taxonomy into law	verified	Map letter F	McPartland and Small say many countries adopted the criterion. The 2018 US definition uses the same figure.	mcpartland_small2020,crs2018
+lamarck	C. indica proposed	label_test	“Sativa” and “Indica” tested	Naming			1	“Indica” becomes a retail label	verified	Register only	The word passes on. The tested labels do not track ancestry.	mcpartland_small2020,watts2021
+small_cronquist	One species, two subspecies	us_law	US hemp set by delta-9 THC	Influence			1	The 0.3% THC line moves from taxonomy into law	verified	Register only	McPartland and Small say many countries adopted the criterion. The 2018 US definition uses the same figure.	mcpartland_small2020,crs2018
 inheritance	THC and CBD inheritance	genome_map	THC and CBD genes mapped	Influence			1	The mapped genes determine the types seen in crosses	verified	Map route	Laverty cites the 2003 crosses as evidence for the one-locus model that the map tests.	demeijer2003,laverty2019
 thc	THC structure published	cb1	Cannabinoid receptor cloned	Influence			1	Receptor identified by its response to cannabinoids	verified	Map route	The receptor responds more to psychoactive than to non-psychoactive cannabinoids.	matsuda1990
 cb1	Cannabinoid receptor cloned	anandamide	Anandamide found	Influence			1	The receptor becomes the test for a natural partner	verified	Map route	Anandamide was found in a screen for ligands of this receptor.	devane1992
@@ -16,10 +16,10 @@ sinsemilla	Seedless flower in seizures	potency	Average THC triples	Influence			1
 divergence	Hemp and drug types part	potency	Average THC triples	Descent	Strong	Ancestor	2	Modern drug types descend from the drug lineage	verified	Register only	The genome study places current drug cultivars on this branch.	ren2021
 genome_map	THC and CBD genes mapped	pangenome	Cannabis pangenome	Influence			1	Later genomes widen the picture	verified	Register only	Lynch cites the 2019 map and includes its Finola assembly.	lynch2025,laverty2019
 divergence	Hemp and drug types part	south_asian	South Asian ganja and charas	Descent	Strong	Ancestor	1	The drug branch of the crop	verified	Map route / P2	Genomes place drug types on one branch. McPartland and Small see an older natural split between South and Central Asia.	ren2021,mcpartland_small2020
-divergence	Hemp and drug types part	hemp_types	CBD gene in fiber hemp	Descent	Strong	Ancestor	1	The fiber and seed branch of the crop	verified	Map letter B / P1	Genomes group hemp-type cultivars together.	ren2021
+divergence	Hemp and drug types part	hemp_types	CBD gene in fiber hemp	Descent	Strong	Ancestor	1	The fiber and seed branch of the crop	verified	P1	Genomes group hemp-type cultivars together.	ren2021
 divergence	Hemp and drug types part	finola	FINOLA	Descent	Strong	Ancestor	1	A modern oilseed member of the hemp branch	verified	P1	Laverty treats Finola as hemp, clearly separated from drug strains by its DNA. It carries the CBD gene and no THC gene.	laverty2019
 south_asian	South Asian ganja and charas	tropical_landraces	Tropical landraces	Descent	Strong	Ancestor	1	South Asian heritage of tropical landraces	verified	P2	Direct statement of both reviews.	mcpartland2018,mcpartland_small2020
-south_asian	South Asian ganja and charas	ihdc	Indian Hemp Commission	Influence			1	Ganja, charas and bhang are the subject of the inquiry	verified	Map letter E / P2	The report’s stated subject.	ihdc1894
+south_asian	South Asian ganja and charas	ihdc	Indian Hemp Commission	Influence			1	Ganja, charas and bhang are the subject of the inquiry	verified	P2	The report’s stated subject.	ihdc1894
 afghan_landraces	Afghan hashish plants	skunk1	Skunk #1	Descent	Reported	Ancestor	1	Compact habit and early flowering	reported	Map route / P3	The breeder’s account and two trade accounts agree on Afghan ancestry.	sensi_skunk,cannaconnection_skunk
 tropical_landraces	Tropical landraces	durban_poison	Durban Poison	Descent	Reported	Ancestor	1	A South African landrace line	reported	P2	The trade account names Durban. Another gives an Amsterdam source for the seed.	hightimes_durban
 afghan_landraces	Afghan hashish plants	northern_lights	Northern Lights	Descent	Disputed	Parent	1	Afghan parent	reported	P3	Listed without a named informant.	leafly_nl
@@ -28,7 +28,7 @@ northern_lights	Northern Lights	neville_haze	Neville’s Haze	Descent	Reported	A
 chemdog	Chemdog	sour_diesel	Sour Diesel	Descent	Reported	Parent	1	Seed parent	reported	P6	Every account read names Chemdog.	alchimia_diesel,leafly_sour
 chemdog	Chemdog	og_kush	OG Kush	Descent	Disputed	Parent	1	Possible parent	reported	Map route / P6	One of several accounts.	alchimia_diesel,leafly_og
 og_kush	OG Kush	gsc	Girl Scout Cookies	Descent	Reported	Parent	1	An OG Kush type	reported	Map route / P7	Listing credits the breeder but no document.	leafly_gsc
-durban_poison	Durban Poison	gsc	Girl Scout Cookies	Descent	Disputed	Parent	2	A Durban hybrid called F1 Durban	reported	Map route / P7	Jigga identified Durb as Durban Poison. Sherbinski disputes that identification.	leafly_gsc,leafly_cookies_history
+durban_poison	Durban Poison	gsc	Girl Scout Cookies	Descent	Disputed	Parent	2	A Durban hybrid called F1 Durban	reported	P7	Jigga identified Durb as Durban Poison. Sherbinski disputes that identification.	leafly_gsc,leafly_cookies_history
 gsc	Girl Scout Cookies	sherbert	Sherbert	Descent	Reported	Parent	1	One parent	reported	P7	The other is Pink Panties.	leafly_sherbert
 sherbert	Sherbert	gelato	Gelato	Descent	Reported	Parent	1	One parent	reported	P7	Listed without a named informant.	leafly_gelato
 gsc	Girl Scout Cookies	gelato	Gelato	Descent	Reported	Parent	2	The Thin Mint form	reported	P7	The page’s own pedigree box omits this parent.	leafly_gelato
@@ -42,17 +42,17 @@ acapulco_gold	Acapulco Gold	skunk1	Skunk #1	Descent	Reported	Ancestor	3	Earlier 
 thai	Thai landrace	northern_lights	Northern Lights	Descent	Disputed	Parent	2	Parent	reported	P3	Leafly gives the origin as rumor and the Dutch release as after 1985.	leafly_nl
 hindu_kush	Hindu Kush	og_kush	OG Kush	Descent	Disputed	Ancestor	2	Earlier ancestor	reported	P3	Chemdog appears in most accounts. The rest of the pedigree is contested.	leafly_hindu_kush
 cannatonic	Cannatonic	acdc	ACDC	Descent	Disputed	Parent	1	Parent	reported	Map route / P9	Selection account and overlapping commercial labels are both documented. Exact stock identity remains open.	leafly_acdc,oshaughnessy_cbd2013
-tropical_landraces	Tropical landraces	acapulco_gold	Acapulco Gold	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Map route / P2	Leafly lists it as Mexican with no breeder. Skunk #1 accounts name it as a parent.	leafly_acapulco_gold,sensi_skunk
-tropical_landraces	Tropical landraces	colombian_gold	Colombian Gold	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Map route / P2	Named in accounts of Skunk #1. Its own history was not found.	sensi_skunk,cannaconnection_skunk
-tropical_landraces	Tropical landraces	thai	Thai landrace	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Map route / P2	Named in several pedigrees. No single source line is documented.	weedmaps_haze,leafly_blueberry
-afghan_landraces	Afghan hashish plants	hindu_kush	Hindu Kush	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Map route / P3	Leafly lists OG Kush and Purple Kush as offspring. The name also travels without the plant.	leafly_hindu_kush
+tropical_landraces	Tropical landraces	acapulco_gold	Acapulco Gold	Descent	Reported	Ancestor	1	Earlier ancestor	reported	P2	Leafly lists it as Mexican with no breeder. Skunk #1 accounts name it as a parent.	leafly_acapulco_gold,sensi_skunk
+tropical_landraces	Tropical landraces	colombian_gold	Colombian Gold	Descent	Reported	Ancestor	1	Earlier ancestor	reported	P2	Named in accounts of Skunk #1. Its own history was not found.	sensi_skunk,cannaconnection_skunk
+tropical_landraces	Tropical landraces	thai	Thai landrace	Descent	Reported	Ancestor	1	Earlier ancestor	reported	P2	Named in several pedigrees. No single source line is documented.	weedmaps_haze,leafly_blueberry
+afghan_landraces	Afghan hashish plants	hindu_kush	Hindu Kush	Descent	Reported	Ancestor	1	Earlier ancestor	reported	P3	Leafly lists OG Kush and Purple Kush as offspring. The name also travels without the plant.	leafly_hindu_kush
 thai	Thai landrace	blueberry	Blueberry	Descent	Disputed	Ancestor	1	Earlier ancestor	reported	P5	The description says Purple Thai × Thai. The pedigree box says Afghani and Thai.	leafly_blueberry
 tropical_landraces	Tropical landraces	trainwreck	Trainwreck	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Register only	No breeder or date.	leafly_trainwreck
 afghan_landraces	Afghan hashish plants	trainwreck	Trainwreck	Descent	Reported	Ancestor	2	Earlier ancestor	reported	Register only	No breeder or date.	leafly_trainwreck
 skunk1	Skunk #1	uk_cheese	UK Cheese	Descent	Reported	Parent	1	Parent	reported	P3	A selection, so it has one source.	leafly_uk_cheese
 haze	Haze	jack_herer	Jack Herer	Descent	Reported	Parent	1	Parent	reported	P4	Leafly credits Sensi. Sensi’s own page gives no parents.	leafly_jack_herer
 og_kush	OG Kush	bubba_kush	Bubba Kush	Descent	Disputed	Ancestor	1	Earlier ancestor	reported	Register only	One account has OG Kush pollinating an unknown New Orleans plant, supposedly Northern Lights.	leafly_bubba_kush
-haze	Haze	super_silver_haze	Super Silver Haze	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Map route / P4	Three ancestors, so more than one cross. The date is that of its first Cannabis Cup win.	leafly_super_silver_haze
+haze	Haze	super_silver_haze	Super Silver Haze	Descent	Reported	Ancestor	1	Earlier ancestor	reported	P4	Three ancestors, so more than one cross. The date is that of its first Cannabis Cup win.	leafly_super_silver_haze
 skunk1	Skunk #1	super_silver_haze	Super Silver Haze	Descent	Reported	Ancestor	2	Earlier ancestor	reported	P4	Three ancestors, so more than one cross. The date is that of its first Cannabis Cup win.	leafly_super_silver_haze
 northern_lights	Northern Lights	super_silver_haze	Super Silver Haze	Descent	Reported	Ancestor	3	Earlier ancestor	reported	P4	Three ancestors, so more than one cross. The date is that of its first Cannabis Cup win.	leafly_super_silver_haze
 og_kush	OG Kush	face_off_og	Face Off OG	Descent	Reported	Parent	1	Parent	reported	P6	A selection, so it has one source.	leafly_face_off_og
@@ -61,7 +61,7 @@ mendocino_purps	Mendocino Purps	granddaddy_purple	Granddaddy Purple	Descent	Disp
 skunk1	Skunk #1	granddaddy_purple	Granddaddy Purple	Descent	Disputed	Ancestor	2	Earlier ancestor	reported	Register only	Leafly says Estes popularized it. Others say Big Bud × Purple Urkle.	leafly_granddaddy_purple
 afghan_landraces	Afghan hashish plants	granddaddy_purple	Granddaddy Purple	Descent	Disputed	Ancestor	3	Earlier ancestor	reported	Register only	Leafly says Estes popularized it. Others say Big Bud × Purple Urkle.	leafly_granddaddy_purple
 blueberry	Blueberry	blue_dream	Blue Dream	Descent	Reported	Parent	1	Parent	reported	P5	No breeder or date on the page read.	leafly_blue_dream
-haze	Haze	blue_dream	Blue Dream	Descent	Reported	Parent	2	Parent	reported	Map letter H / P5	No breeder or date on the page read.	leafly_blue_dream
+haze	Haze	blue_dream	Blue Dream	Descent	Reported	Parent	2	Parent	reported	P5	No breeder or date on the page read.	leafly_blue_dream
 skunk1	Skunk #1	green_crack	Green Crack	Descent	Reported	Parent	1	Parent	reported	Register only	Also sold as Green Crush and Mango Crack.	leafly_green_crack
 trainwreck	Trainwreck	pineapple_express	Pineapple Express	Descent	Reported	Parent	1	Parent	reported	P5	Made famous by a 2008 film, which does not date the plant.	leafly_pineapple_express
 super_silver_haze	Super Silver Haze	super_lemon_haze	Super Lemon Haze	Descent	Reported	Parent	1	Parent	reported	P4	Leafly calls it a two-time Cannabis Cup winner without giving years.	leafly_super_lemon_haze
@@ -69,13 +69,13 @@ gsc	Girl Scout Cookies	animal_cookies	Animal Cookies	Descent	Reported	Parent	1	P
 skunk1	Skunk #1	tangie	Tangie	Descent	Reported	Parent	1	Parent	reported	Register only	Described as a remake of a 1990s favorite. DNA Genetics sells it.	leafly_tangie,dna_catalog
 chemdog	Chemdog	gmo	GMO Cookies	Descent	Reported	Parent	1	Parent	reported	P6	Also sold as Garlic Cookies.	leafly_gmo_cookies
 gsc	Girl Scout Cookies	gmo	GMO Cookies	Descent	Reported	Parent	2	Parent	reported	P6	Also sold as Garlic Cookies.	leafly_gmo_cookies
-animal_cookies	Animal Cookies	animal_mints	Animal Mints	Descent	Reported	Parent	1	Parent	reported	Map letter G / P8	No breeder or date.	leafly_animal_mints
+animal_cookies	Animal Cookies	animal_mints	Animal Mints	Descent	Reported	Parent	1	Parent	reported	P8	No breeder or date.	leafly_animal_mints
 gsc	Girl Scout Cookies	tropicana_cookies	Tropicana Cookies	Descent	Reported	Parent	1	Parent	reported	P8	Credited to Harry Palms of Bloom Seed Co.	leafly_tropicana_cookies
 tangie	Tangie	tropicana_cookies	Tropicana Cookies	Descent	Reported	Parent	2	Parent	reported	P8	Credited to Harry Palms of Bloom Seed Co.	leafly_tropicana_cookies
 granddaddy_purple	Granddaddy Purple	purple_punch	Purple Punch	Descent	Reported	Parent	1	Parent	reported	P5	No breeder or date.	leafly_purple_punch
 gsc	Girl Scout Cookies	dosidos	Do-Si-Dos	Descent	Reported	Parent	1	Parent	reported	P6	Dated by Leafly’s 2021 award.	leafly_do_si_dos
 face_off_og	Face Off OG	dosidos	Do-Si-Dos	Descent	Reported	Parent	2	Parent	reported	P6	Dated by Leafly’s 2021 award.	leafly_do_si_dos
-animal_mints	Animal Mints	wedding_cake	Wedding Cake	Descent	Disputed	Parent	1	Parent	reported	Map route / P8	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
+animal_mints	Animal Mints	wedding_cake	Wedding Cake	Descent	Disputed	Parent	1	Parent	reported	P8	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
 triangle_kush	Triangle Kush	wedding_cake	Wedding Cake	Descent	Disputed	Parent	2	Parent	reported	P8	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
 alien_cookies	Alien Cookies	mac	MAC	Descent	Reported	Parent	1	Parent	reported	Register only	The pedigree box leaves out the Colombian ancestor.	leafly_mac
 animal_mints	Animal Mints	kush_mints	Kush Mints	Descent	Reported	Parent	1	Parent	reported	P8	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds. LA Weekly groups Animal Mints among Kush Mints crosses without giving its parents. The phrase does not establish the reverse pedigree.	leafly_kush_mints,cse_seedjunky2020,laweekly_strains2019

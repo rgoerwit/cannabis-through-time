@@ -6,7 +6,7 @@ from unittest import TestCase
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src'))
 
-from map_routing import Router, check_arrivals
+from map_routing import Router, check_arrivals, check_fan
 
 
 class MapRoutingTests(TestCase):
@@ -57,3 +57,19 @@ class MapRoutingTests(TestCase):
         ]
         with self.assertRaisesRegex(SystemExit, 'upper → target: the head needs clearance from lower → next'):
             check_arrivals(routes, self.cards)
+
+    def test_route_goes_around_a_turning_point_number(self):
+        plain = Router(self.cards, self.bounds, 8).route('upper', 'target', 'Strong')
+        corner_x, corner_y = plain[1]
+        marker = (corner_x, corner_y + 8, 6)
+        with self.assertRaisesRegex(SystemExit, 'runs into a turning-point number'):
+            check_arrivals([('upper', 'target', 'Strong', plain)], self.cards, [marker])
+        points = Router(self.cards, self.bounds, 8, markers=[marker]).route('upper', 'target', 'Strong')
+        check_arrivals([('upper', 'target', 'Strong', points)], self.cards, [marker])
+
+    def test_lineage_card_arrows_stay_apart_and_inside_the_box(self):
+        check_fan('row', [93, 100, 107], 100, 20, 6)
+        with self.assertRaisesRegex(SystemExit, 'arrowheads overlap'):
+            check_fan('row', [98, 102], 100, 20, 6)
+        with self.assertRaisesRegex(SystemExit, 'misses its box'):
+            check_fan('row', [88, 100], 100, 20, 6)

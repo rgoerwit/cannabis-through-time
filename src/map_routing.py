@@ -5,6 +5,7 @@ from heapq import heappop, heappush
 
 MAP_LINE_WIDTH, MAP_HEAD_SIZE, HEAD_SPREAD = 2.2, 9, .48
 TIP_GAP = 3
+MARKER_GAP = 1.5
 HEAD_SEPARATION = 2 * (MAP_HEAD_SIZE * HEAD_SPREAD + 1)
 
 
@@ -34,8 +35,30 @@ def intersects(rect, a, b):
             and min(a[1], b[1]) <= bottom and max(a[1], b[1]) >= top)
 
 
-def check_arrivals(paths, cards):
-    """Reject short, obstructed or wrongly oriented destinations before drawing."""
+def touches_marker(marker, a, b):
+    """Test an axis-aligned segment against a numbered diamond, with room for the line's stroke."""
+    x, y, radius = marker
+    near_x = min(max(x, min(a[0], b[0])), max(a[0], b[0]))
+    near_y = min(max(y, min(a[1], b[1])), max(a[1], b[1]))
+    return abs(x-near_x) + abs(y-near_y) < radius + MARKER_GAP
+
+
+def check_fan(label, ends, center, height, size):
+    """Keep arrowheads that share a lineage-card box apart and within its edge."""
+    half = size*HEAD_SPREAD
+    ends = sorted(ends)
+    if any(b-a < 2*half for a, b in zip(ends, ends[1:])):
+        raise SystemExit(f'{label}: arrowheads overlap. Split the row or use fewer parents.')
+    if ends and (ends[0] < center-height/2 or ends[-1] > center+height/2):
+        raise SystemExit(f'{label}: an arrow misses its box. Split the row or use fewer parents.')
+
+
+def check_arrivals(paths, cards, markers=()):
+    """Reject short, obstructed or wrongly oriented destinations, and lines that run into a number."""
+    for source, target, _, points in paths:
+        for marker in markers:
+            if any(touches_marker(marker, a, b) for a, b in zip(points, points[1:])):
+                raise SystemExit(f'Map route {source} → {target}: the line runs into a turning-point number.')
     for source, target, kind, points in paths:
         label = f'Map route {source} → {target}'
         (before_x, before_y), (tip_x, tip_y) = points[-2:]
@@ -62,14 +85,24 @@ def check_arrivals(paths, cards):
 class Router:
     """Find right-angle paths through the gaps between cards."""
 
-    def __init__(self, cards, bounds, step, arrivals=()):
-        self.cards, self.bounds, self.step = cards, bounds, step
+    def __init__(self, cards, bounds, step, arrivals=(), markers=()):
+        self.cards, self.bounds, self.step, self.markers = cards, bounds, step, markers
         self.blocked = set()
         for x, y, w, h, *_ in cards.values():
             for gx in range((x-2)//step+1, -(-(x+w+2)//step)):
                 for gy in range((y-2)//step+1, -(-(y+h+2)//step)):
                     self.blocked.add((gx, gy))
         self.used_steps, self.used_points = set(), set()
+        for x, y, radius in markers:
+            reach = int(radius+MARKER_GAP)//step + 1
+            for gx in range(int(x)//step-reach, int(x)//step+reach+2):
+                for gy in range(int(y)//step-reach, int(y)//step+reach+2):
+                    here = gx*step, gy*step
+                    if touches_marker((x, y, radius), here, here):
+                        self.blocked.add((gx, gy))
+                    for following in ((gx+1, gy), (gx, gy+1)):
+                        if touches_marker((x, y, radius), here, (following[0]*step, following[1]*step)):
+                            self.used_steps.add(((gx, gy), following))
         self.terminal_points = set()
         self.paths = []
         # Leave room for later arrivals when there is space to go around.
@@ -111,6 +144,8 @@ class Router:
                 continue
             channel = {(gx, gy) for gx in range(stop_x, bx//step)}
             if channel & self.blocked or channel & self.used_points:
+                continue
+            if any(touches_marker(marker, (stop_x*step, gy*step), (tip_x, gy*step)) for marker in self.markers):
                 continue
             area = head_clearance((tip_x, gy*step), kind)
             if area and any(intersects(area, a, b) for path in self.paths for a, b in zip(path, path[1:])):

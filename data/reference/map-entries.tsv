@@ -2,59 +2,59 @@ id	printed_text	lane	band	x	y	width	height	box	status
 hops_split	c. 28 million years ago · G / Split from hops / 1	Wild origins	Before 10,000 BCE	320	308	200	32	Cannabis	verified
 oldest_pollen	c. 19.6 million years ago · F / Cannabis-like pollen, China	Wild origins	Before 10,000 BCE	352	348	200	32	Cannabis	verified
 europe_dispersal	by c. 6 million years ago · F / Cannabis-like pollen, Europe	Wild origins	Before 10,000 BCE	392	388	200	32	Cannabis	verified
-wild_relatives	2025 · G / Wild relatives sought	Wild origins	2016–26	3144	348	200	32	Cannabis	verified
-domestication	c. 12,000 years ago · G / P1 / East Asian domestication / A to Ancestral pool survives / 2	Domestication	10,000 BCE–499 CE	656	428	200	32	Cannabis	verified
-divergence	c. 4,000 years ago · G / P1 / Hemp and drug types part / B to CBD gene in fiber hemp / 3	Domestication	10,000 BCE–499 CE	744	468	200	32	Cannabis	verified
-chinese_landraces	2021 · G / Ancestral pool survives / A from East Asian domestication	Domestication	2016–26	3032	468	200	32	Cannabis	verified
+wild_relatives	2025 · G / Wild cousins may survive / Likely in Asia, none yet found	Wild origins	2016–26	3144	348	200	32	Cannabis	verified
+domestication	c. 12,000 years ago · G / P1 / East Asian domestication / Single origin is debated / 2	Domestication	10,000 BCE–499 CE	640	468	200	32	Cannabis	verified
+divergence	c. 4,000 years ago · G / P1 / Hemp and drug types part / One crop bred for fiber or for drug / 3	Domestication	10,000 BCE–499 CE	744	428	200	32	Cannabis	verified
+chinese_landraces	2021 · G / Oldest gene pool survives / Feral and farm plants in China	Domestication	2016–26	3032	468	200	32	Cannabis	verified
 linnaeus	1753 · D / Cannabis sativa named / 4	Names & genomes	500–1799	984	508	200	32	Cannabis	verified
-lamarck	1785 · D / C. indica proposed / C to “Sativa” and “Indica” tested	Names & genomes	500–1799	1032	588	200	32	Cannabis	verified
-autoflower	1924 · D / Weedy hemp named / Janischevsky · Saratov	Names & genomes	1800–1936	1328	548	200	32	Cannabis	verified
-small_cronquist	1976 · D / One species, two subspecies / F to US hemp set by delta-9 THC	Names & genomes	1970–95	1944	548	200	32	Cannabis	verified
-inheritance	2003 · T / THC and CBD inheritance / Also: Breeding & cultivars	Names & genomes	1996–2015	2416	548	200	32	Cannabis	verified
-genome_map	2019 · G / THC and CBD genes mapped / Purple Kush × Finola	Names & genomes	2016–26	2888	508	200	32	Cannabis	verified
-strain_names	2019 · G / Strain names tested / Most had a mismatch	Names & genomes	2016–26	2888	548	200	32	Cannabis	verified
-pangenome	2025 · G / Cannabis pangenome / High diversity, few synthase forms / 12	Names & genomes	2016–26	3120	548	200	32	Cannabis	verified
-label_test	2021 · G / “Sativa” and “Indica” tested / C from C. indica proposed	Names & genomes	2016–26	3176	588	200	32	Cannabis	verified
+lamarck	1785 · D / C. indica proposed / A second species for drug plants	Names & genomes	500–1799	1032	588	200	32	Cannabis	verified
+autoflower	1924 · D / C. ruderalis named / Small weedy hemp from southern Russia	Names & genomes	1800–1936	1328	548	200	32	Cannabis	verified
+small_cronquist	1976 · D / One species, two subspecies / Its 0.3% THC line later enters US law	Names & genomes	1970–95	1944	548	200	32	Cannabis	verified
+inheritance	2003 · T / THC or CBD is inherited / Crosses show a simple 1:2:1 pattern	Names & genomes	1996–2015	2416	548	200	32	Cannabis	verified
+genome_map	2019 · G / THC and CBD genes mapped / Separate genes, inherited together	Names & genomes	2016–26	2888	508	200	32	Cannabis	verified
+strain_names	2019 · G / Same name, different plant / Most of 30 store strains had a mismatch	Names & genomes	2016–26	2888	548	200	32	Cannabis	verified
+pangenome	2025 · G / 193 genomes compared / Diverse plants, little variety in THC genes / 12	Names & genomes	2016–26	3120	548	200	32	Cannabis	verified
+label_test	2021 · G / “Sativa” vs “Indica” labels / No overall genetic difference found	Names & genomes	2016–26	3176	588	200	32	Cannabis	verified
 early_seeds	c. 8000 BCE · F / Seeds at settlements / Japan, then China	Fiber, seed & food	10,000 BCE–499 CE	648	668	200	32	Cannabis	verified
-five_grains	Han-era account · D / Hempseed in Five Grains / One Han-era list	Fiber, seed & food	10,000 BCE–499 CE	744	708	200	32	Cannabis	verified
+five_grains	Han-era account · D / China’s Five Grains / One Han-era list includes hempseed	Fiber, seed & food	10,000 BCE–499 CE	744	708	200	32	Cannabis	verified
 italian_hemp	traditional · D / Italian hemp / Carmagnola and other landraces	Fiber, seed & food	1800–1936	1320	628	200	32	Cannabis	verified
-kentucky_hemp	by 1913 · D / Kentucky hemp / From Chinese landraces	Fiber, seed & food	1800–1936	1320	708	200	32	Cultivar	verified
-fibrimon	1951–55 · D / P1 / Fibrimon / von Sengbusch	Fiber, seed & food	1937–69	1576	668	200	32	Cultivar	verified
-kompolti	1954 · D / P1 / Kompolti / GATE, Kompolt	Fiber, seed & food	1937–69	1584	628	200	32	Cultivar	verified
-felina	1960s · D / P1 / Félina / FNPC, France	Fiber, seed & food	1937–69	1624	708	200	32	Cultivar	verified
-finola	1995 · D / P1 / FINOLA / Type III · Callaway and Laakkonen	Fiber, seed & food	1970–95	2128	668	200	32	Cultivar	verified
+kentucky_hemp	by 1913 · D / Kentucky hemp / Bred from Chinese hemp, now extinct	Fiber, seed & food	1800–1936	1320	708	200	32	Cultivar	verified
+fibrimon	1951–55 · D / P1 / Fibrimon / Both sexes on one plant, so it ripens evenly	Fiber, seed & food	1937–69	1576	668	200	32	Cultivar	verified
+kompolti	1954 · D / P1 / Kompolti / Hungarian hemp for rope and fabric	Fiber, seed & food	1937–69	1584	628	200	32	Cultivar	verified
+felina	1960s · D / P1 / Félina / French hemp, still sold for seed	Fiber, seed & food	1937–69	1624	708	200	32	Cultivar	verified
+finola	1995 · D / P1 / FINOLA / Day-neutral oilseed from Russian strains	Fiber, seed & food	1970–95	2128	668	200	32	Cultivar	verified
 hemp_hearts	since 1998 · R / Hemp hearts as food / Hulled seed · Canada, US	Fiber, seed & food	1996–2015	2392	668	200	32	Cannabis	reported
-hemp_types	2020 · G / P1 / CBD gene in fiber hemp / B from Hemp and drug types part	Fiber, seed & food	2016–26	2944	668	200	32	Cannabis	verified
+hemp_types	2020 · G / P1 / Some hemp carries THC gene / A minority of plants in 62 varieties	Fiber, seed & food	2016–26	2944	668	200	32	Cannabis	verified
 eu_hemp_area	2022 · D / European fiber hemp / 33,020 ha, up 60% since 2015	Fiber, seed & food	2016–26	3032	628	200	32	Cannabis	verified
-us_hemp_crop	2025 · D / US hemp acreage by use / 21,693 acres for fiber	Fiber, seed & food	2016–26	3176	668	200	32	Cannabis	verified
-canada_seed	2026 · D / Canada lists 96 hemps / Finola, Katani, X-59	Fiber, seed & food	2016–26	3176	708	200	32	Cannabis	verified
-tunnug	c. 800 BCE · C / Tunnug-1 burial / Hair and seeds · Tuva	Ritual & social use	10,000 BCE–499 CE	640	748	200	32	Cannabis	verified
-yanghai	c. 700 BCE · C / Yanghai tomb cache / Also: Medicine & chemistry	Ritual & social use	10,000 BCE–499 CE	664	788	200	32	Cannabis	verified
+us_hemp_crop	2025 · D / Fiber leads US hemp acres / Then flower, grain and planting seed	Fiber, seed & food	2016–26	3176	668	200	32	Cannabis	verified
+canada_seed	2026 · D / Canada approves 96 hemps / Growers choose from an official list	Fiber, seed & food	2016–26	3176	708	200	32	Cannabis	verified
+tunnug	c. 800 BCE · C / Tunnug-1 burial / Cannabis traces in hair, seeds in the mound	Ritual & social use	10,000 BCE–499 CE	640	748	200	32	Cannabis	verified
+yanghai	c. 700 BCE · C / Yanghai tomb / A large cannabis store with THC	Ritual & social use	10,000 BCE–499 CE	664	788	200	32	Cannabis	verified
 jirzankal	c. 500 BCE · C / Jirzankal braziers / Ritual smoking · Pamirs	Ritual & social use	10,000 BCE–499 CE	744	828	200	32	Cannabis	verified
 hashish_islamic	c. 1250 · D / Hashish taxed in Egypt / A later chronicle dates the tax	Ritual & social use	500–1799	1016	788	200	32	Cannabis	verified
-shennong	1st–2nd c. CE · D / Cannabis in Chinese medicine / Plant part debated	Medicine & chemistry	10,000 BCE–499 CE	736	908	200	32	Cannabis	verified
-oshaughnessy_trials	1838 · D / O’Shaughnessy’s trials / Draws on Indian practice	Medicine & chemistry	1800–1936	1288	908	200	32	Cannabis	verified
-thc	1964 · C / THC structure published / 8	Medicine & chemistry	1937–69	1616	908	200	32	Cannabis	verified
-cb1	1990 · T / Cannabinoid receptor cloned	Medicine & chemistry	1970–95	1920	868	200	32	Related	verified
-dronabinol	1985 · D / Synthetic THC approved / For chemotherapy nausea	Medicine & chemistry	1970–95	2016	908	200	32	Related	verified
-anandamide	1992 · C / Anandamide found / The body’s own ligand	Medicine & chemistry	1970–95	2128	948	200	32	Related	verified
-bedrocan	2008 · R / Pharmacy cannabis / Dutch flower to Germany	Medicine & chemistry	1996–2015	2368	868	200	32	Cannabis	reported
-cannatonic	by 2008 · R / P9 / Cannatonic / Type II · Resin Seeds	Medicine & chemistry	1996–2015	2368	908	200	32	Cultivar	reported
-harlequin	by 2010 · R / Harlequin / Type II · From Colombian, Thai	Medicine & chemistry	1996–2015	2368	948	200	32	Cultivar	reported
-sour_tsunami	by 2010 · R / P9 / Sour Tsunami / Type III · Lawrence Ringo	Medicine & chemistry	1996–2015	2640	868	200	32	Cultivar	reported
-acdc	by 2013 · R / P9 / ACDC / Type III · Selected from Cannatonic?	Medicine & chemistry	1996–2015	2640	908	200	32	Cultivar	reported
-charlottes_web	c. 2013 · R / P9 / Charlotte’s Web / Type III · Stanley brothers	Medicine & chemistry	1996–2015	2640	948	200	32	Cultivar	reported
-cbd_trial	2017 · T / CBD epilepsy trial / Dravet syndrome	Medicine & chemistry	2016–26	2912	908	200	32	Cannabis	verified
-nasem	2017 · D / Review of three medical uses / Pain, nausea, spasticity	Medicine & chemistry	2016–26	3056	868	200	32	Cannabis	verified
-mn_patients	2022–25 · D / Inhaled products lead / 76% of Minnesota purchases	Medicine & chemistry	2016–26	3176	948	200	32	Cannabis	verified
-south_asian	P2 / Ganja and charas plants / by 1839 · D / I / E Type I · India and Nepal	Breeding & cultivars	1800–1936	1280	1084	216	40	Cannabis	verified
+shennong	1st–2nd c. CE · D / Cannabis in Chinese medicine / An early remedy list. Plant part debated	Medicine & chemistry	10,000 BCE–499 CE	736	908	200	32	Cannabis	verified
+oshaughnessy_trials	1838 · D / O’Shaughnessy’s trials / Indian remedy enters Western medicine	Medicine & chemistry	1800–1936	1288	908	200	32	Cannabis	verified
+thc	1964 · C / THC structure published / The main intoxicant is identified / 8	Medicine & chemistry	1937–69	1616	908	200	32	Cannabis	verified
+cb1	1990 · T / THC’s target in the brain / A receptor is cloned	Medicine & chemistry	1970–95	1920	868	200	32	Related	verified
+dronabinol	1985 · D / Synthetic THC approved / US drug for chemotherapy nausea	Medicine & chemistry	1970–95	2016	908	200	32	Related	verified
+anandamide	1992 · C / The body’s own version / Anandamide binds where THC does	Medicine & chemistry	1970–95	2128	948	200	32	Related	verified
+bedrocan	2008 · R / Flower sold in pharmacies / Standardized Dutch flower in Germany	Medicine & chemistry	1996–2015	2368	868	200	32	Cannabis	reported
+cannatonic	by 2008 · R / P9 / Cannatonic / Early CBD-rich plant · Type II	Medicine & chemistry	1996–2015	2368	908	200	32	Cultivar	reported
+harlequin	by 2010 · R / Harlequin / CBD beside THC · Type II	Medicine & chemistry	1996–2015	2368	948	200	32	Cultivar	reported
+sour_tsunami	by 2010 · R / P9 / Sour Tsunami / Four years of breeding for CBD · Type III	Medicine & chemistry	1996–2015	2640	868	200	32	Cultivar	reported
+acdc	by 2013 · R / P9 / ACDC / Mostly CBD · From Cannatonic?	Medicine & chemistry	1996–2015	2640	908	200	32	Cultivar	reported
+charlottes_web	c. 2013 · R / P9 / Charlotte’s Web / Made CBD extract widely known	Medicine & chemistry	1996–2015	2640	948	200	32	Cultivar	reported
+cbd_trial	2017 · T / CBD trial cuts seizures / In Dravet syndrome, a rare epilepsy	Medicine & chemistry	2016–26	2912	908	200	32	Cannabis	verified
+nasem	2017 · D / Medical evidence weighed / Modest benefit: pain, nausea, spasticity	Medicine & chemistry	2016–26	3056	868	200	32	Cannabis	verified
+mn_patients	2022–25 · D / Patients mostly inhale / 76% of Minnesota medical purchases	Medicine & chemistry	2016–26	3176	948	200	32	Cannabis	verified
+south_asian	P2 / Ganja and charas plants / by 1839 · D / I / Type I · India and Nepal	Breeding & cultivars	1800–1936	1280	1084	216	40	Cannabis	verified
 tropical_landraces	P2 / Tropical landraces / past centuries · D / I / Type I · Thailand to Mexico	Breeding & cultivars	1800–1936	1280	1132	216	40	Cannabis	verified
 afghan_landraces	P3 / Afghan hashish plants / described 1929 · D / Broad leaves, compact flowers	Breeding & cultivars	1800–1936	1280	1180	216	40	Cannabis	verified
 hindu_kush	P3 / Hindu Kush / traditional · R / I / Afghanistan, Pakistan	Breeding & cultivars	1937–69	1576	1036	216	40	Cannabis	reported
 acapulco_gold	P2 / Acapulco Gold / by the 1970s · R / I / Mexico	Breeding & cultivars	1937–69	1576	1084	216	40	Cannabis	reported
 colombian_gold	P2 / Colombian Gold / by the 1970s · R / Colombia	Breeding & cultivars	1937–69	1576	1132	216	40	Cannabis	reported
 thai	P2 / Thai landrace / by the 1970s · R / Thailand	Breeding & cultivars	1937–69	1576	1180	216	40	Cannabis	reported
-haze	P4 / Haze / early 1970s · R / Haze brothers / H to Blue Dream	Breeding & cultivars	1970–95	1864	988	216	40	Cultivar	reported
+haze	P4 / Haze / early 1970s · R / Haze brothers / From Thai, Colombian, Mexican?	Breeding & cultivars	1970–95	1864	988	216	40	Cultivar	reported
 maui_wowie	Maui Wowie / 1970s · R / Unknown / I / Hawaiian × Unknown	Breeding & cultivars	1970–95	1864	1036	216	40	Cultivar	reported
 skunk1	P4 / Skunk #1 / late 1970s · R / Sacred Seeds / I / From Afghan, Colombian, Mexican / 9	Breeding & cultivars	1970–95	1864	1084	216	40	Cultivar	reported
 blueberry	P5 / Blueberry / late 1970s · R / DJ Short / I / From Thai?	Breeding & cultivars	1970–95	1864	1132	216	40	Cultivar	reported
@@ -74,19 +74,19 @@ granddaddy_purple	P5 / Granddaddy Purple / by 2003 · R / Ken Estes / I / Mendo 
 pineapple_express	P5 / Pineapple Express / undated · R / I / Trainwreck × Hawaiian	Breeding & cultivars	1996–2015	2368	1228	144	40	Cultivar	reported
 trainwreck	P5 / Trainwreck / by 2007 · R / I / From tropical, Afghan	Breeding & cultivars	1996–2015	2368	1276	144	40	Cultivar	reported
 super_lemon_haze	P4 / Super Lemon Haze / by 2008 · R / Green House / I / SSH × Lemon Skunk	Breeding & cultivars	1996–2015	2536	988	144	40	Cultivar	reported
-blue_dream	P5 / Blue Dream / by 2009 · R / I / H Blueberry × Haze?	Breeding & cultivars	1996–2015	2536	1036	144	40	Cultivar	reported
+blue_dream	P5 / Blue Dream / by 2009 · R / I / Blueberry × Haze?	Breeding & cultivars	1996–2015	2536	1036	144	40	Cultivar	reported
 triangle_kush	P8 / Triangle Kush / by 2011 · R / I / Parents not known	Breeding & cultivars	1996–2015	2536	1084	144	40	Cultivar	reported
 green_crack	Green Crack / by 2012 · R / I / Skunk #1 × Unknown	Breeding & cultivars	1996–2015	2536	1132	144	40	Cultivar	reported
 gsc	P7 / Girl Scout Cookies / by 2012 · R / Jigga / I / OG Kush × Durban line?	Breeding & cultivars	1996–2015	2536	1180	144	40	Cultivar	reported
 sherbert	P7 / Sherbert / c. 2012 · R / Mr. Sherbinski / I / GSC × Pink Panties	Breeding & cultivars	1996–2015	2536	1228	144	40	Cultivar	reported
-animal_cookies	P8 / Animal Cookies / by 2013 · R / I / G to Animal Mints	Breeding & cultivars	1996–2015	2536	1276	144	40	Cultivar	reported
+animal_cookies	P8 / Animal Cookies / by 2013 · R / I / GSC × Fire OG	Breeding & cultivars	1996–2015	2536	1276	144	40	Cultivar	reported
 original_glue	Original Glue / by 2014 · R / GG Strains / I / Chem’s Sister and two others	Breeding & cultivars	1996–2015	2704	988	144	40	Cultivar	reported
 strawberry_cough	Strawberry Cough / by 2013 · R / I / Haze × Strawberry Fields?	Breeding & cultivars	1996–2015	2704	1036	144	40	Cultivar	reported
 tangie	P8 / Tangie / by 2013 · R / I / Skunk #1 × California Orange	Breeding & cultivars	1996–2015	2704	1084	144	40	Cultivar	reported
 gelato	P7 / Gelato / c. 2014 · R / I / Sherbert × GSC	Breeding & cultivars	1996–2015	2704	1132	144	40	Cultivar	reported
 potency	Average THC triples / 1995–2014 · C / 4% to 12% in US seizures / 10	Breeding & cultivars	1996–2015	2704	1180	144	40	Cannabis	verified
 zkittlez	P7 / Zkittlez / by 2015 · R / Terp Hogz / I / Grape Ape × Grapefruit?	Breeding & cultivars	1996–2015	2704	1228	144	40	Cultivar	reported
-animal_mints	P8 / Animal Mints / by 2019 · R / Seed Junky / I / G from Animal Cookies	Breeding & cultivars	2016–26	2888	988	144	40	Cultivar	reported
+animal_mints	P8 / Animal Mints / by 2019 · R / Seed Junky / I / Animal Cookies × SinMint	Breeding & cultivars	2016–26	2888	988	144	40	Cultivar	reported
 biscotti	Biscotti / c. 2016 · R / Disputed / I / Parentage disputed	Breeding & cultivars	2016–26	2888	1036	144	40	Cultivar	reported
 blueberry_muffin	Blueberry Muffin / by 2017 · R / Humboldt Seed / I / Razzleberry × P.P.D.	Breeding & cultivars	2016–26	2888	1084	144	40	Cultivar	reported
 dosidos	P6 / Do-Si-Dos / by 2021 · R / I / GSC × Face Off OG	Breeding & cultivars	2016–26	2888	1132	144	40	Cultivar	reported
@@ -105,22 +105,22 @@ animal_face	Animal Face / by 2022 · R / Seed Junky / I / Face Off OG × Animal 
 cap_junky	P8 / Cap Junky / by 2021 · R / Seed Junky +1 / I / Alien Cookies × Kush Mints	Breeding & cultivars	2016–26	3240	1084	144	40	Cultivar	reported
 jealousy	P7 / Jealousy / by 2022 · R / Seed Junky / I / Sherbert × Gelato	Breeding & cultivars	2016–26	3240	1132	144	40	Cultivar	reported
 permanent_marker	P7 / Permanent Marker / 2022 · R / Seed Junky / I / Jealousy × (Biscotti × Sherb)	Breeding & cultivars	2016–26	3240	1180	144	40	Cultivar	reported
-thcv_lines	High-THCV lines / by 2023 · R / Phylos / Parents not known	Breeding & cultivars	2016–26	3240	1228	144	40	Cultivar	reported
-male_removal	by 1894 · D / Seedless ganja in Bengal / Recorded by the hemp inquiry	Growing methods	1800–1936	1312	1324	200	32	Cannabis	verified
-fiber_field	reported 1913 · D / Dew retting hemp / Separates fiber from stalk	Growing methods	1800–1936	1320	1364	200	32	Cannabis	verified
-indoor	1986–87 · D / Indoor seizures rise / 167 indoor seizures in 1987	Growing methods	1970–95	2040	1364	200	32	Cannabis	verified
-sinsemilla	1995–2014 · C / Seedless flower in seizures / US seizures, 1995–2014	Growing methods	1996–2015	2416	1364	200	32	Cannabis	verified
-lowryder	early 2000s · R / P9 / Lowryder / The Joint Doctor	Growing methods	1996–2015	2448	1324	200	32	Cultivar	reported
-cloning	reviewed 2016 · D / Cloning narrows the pool / Also: Breeding & cultivars	Growing methods	2016–26	2888	1324	200	32	Cannabis	verified
-triploid_cultivars	by 2021 · D / Triploid hemp sets fewer seeds / Oregon CBD · tested in 2021	Growing methods	2016–26	3032	1364	200	32	Cannabis	verified
-auto_gene	2024 · G / Autoflowering gene found / Also: Names & genomes	Growing methods	2016–26	3176	1324	200	32	Cannabis	verified
-ihdc	1893–94 · D / Indian Hemp Commission / E from Ganja and charas plants / 5	Law & trade	1800–1936	1280	1404	200	32	Cannabis	verified
-mexico_ban	1920 · D / Mexico’s national ban / 6	Law & trade	1800–1936	1312	1444	200	32	Cannabis	verified
-geneva	1925 · D / Geneva opium convention / After Egypt raises hashish	Law & trade	1800–1936	1336	1484	200	32	Cannabis	verified
-tax_act	1937 · D / US Marihuana Tax Act / 7	Law & trade	1937–69	1584	1444	200	32	Cannabis	verified
-camp_raids	from 1983 · D / California crop raids / Outdoor crop enforcement	Law & trade	1970–95	2000	1444	200	32	Cannabis	verified
-california_prop215	1996 · D / California medical use / AIDS organizers press for access	Law & trade	1996–2015	2368	1404	200	32	Cannabis	verified
-uruguay	2013 · D / Uruguay regulates / Whole market, first country	Law & trade	1996–2015	2592	1444	200	32	Cannabis	verified
-us_law	2018 · D / US hemp set by delta-9 THC / F from One species, two subspecies / 11	Law & trade	2016–26	2888	1404	200	32	Cannabis	verified
-us_hemp_amended	2025–26 · D / US hemp definition amended / Total THC now counts, THCA too / 13	Law & trade	2016–26	3120	1444	200	32	Cannabis	verified
-germany	2024 · D / Germany’s Cannabis Act	Law & trade	2016–26	3176	1484	200	32	Cannabis	verified
+thcv_lines	High-THCV lines / by 2023 · R / Phylos / + / Parents not known	Breeding & cultivars	2016–26	3240	1228	144	40	Cultivar	reported
+male_removal	by 1894 · D / Seedless ganja in Bengal / Growers prevented pollination	Growing methods	1800–1936	1312	1324	200	32	Cannabis	verified
+fiber_field	reported 1913 · D / Dew retting hemp / Weather loosens fiber from the stalk	Growing methods	1800–1936	1320	1364	200	32	Cannabis	verified
+indoor	1986–87 · D / More indoor grows seized / California: 112 in 1986, 167 in 1987	Growing methods	1970–95	2112	1364	200	32	Cannabis	verified
+sinsemilla	1995–2014 · C / Seedless flower takes over / A growing share of US seizures	Growing methods	1996–2015	2416	1364	200	32	Cannabis	verified
+lowryder	early 2000s · R / P9 / Lowryder / Early autoflower: blooms by age	Growing methods	1996–2015	2448	1324	200	32	Cultivar	reported
+cloning	reviewed 2016 · D / Cloning narrows the pool / Identical plants share weaknesses	Growing methods	2016–26	2888	1324	200	32	Cannabis	verified
+triploid_cultivars	by 2021 · D / Three chromosome sets / Triploid hemp sets far fewer seeds	Growing methods	2016–26	3032	1364	200	32	Cannabis	verified
+auto_gene	2024 · G / An autoflowering gene found / Bloom no longer waits for long nights	Growing methods	2016–26	3176	1324	200	32	Cannabis	verified
+ihdc	1893–94 · D / Indian Hemp Commission / Found little harm in moderate use / 5	Law & trade	1800–1936	1280	1404	200	32	Cannabis	verified
+mexico_ban	1920 · D / Mexico’s national ban / For largely domestic reasons / 6	Law & trade	1800–1936	1312	1444	200	32	Cannabis	verified
+geneva	1925 · D / Cannabis enters drug treaty / Egypt raises hashish at Geneva	Law & trade	1800–1936	1336	1484	200	32	Cannabis	verified
+tax_act	1937 · D / US Marihuana Tax Act / A steep tax makes most dealing impractical / 7	Law & trade	1937–69	1584	1444	200	32	Cannabis	verified
+camp_raids	from 1983 · D / California crop raids / Crews target outdoor plants	Law & trade	1970–95	1880	1444	200	32	Cannabis	verified
+california_prop215	1996 · D / California medical use / AIDS campaigners win a statewide vote	Law & trade	1996–2015	2368	1404	200	32	Cannabis	verified
+uruguay	2013 · D / Uruguay legalizes / First country to regulate the whole market	Law & trade	1996–2015	2592	1444	200	32	Cannabis	verified
+us_law	2018 · D / US law redefines hemp / Up to 0.3% delta-9 THC. THCA not named / 11	Law & trade	2016–26	2888	1404	200	32	Cannabis	verified
+us_hemp_amended	2025–26 · D / US hemp limit tightened / Total THC now counts, including THCA / 13	Law & trade	2016–26	3120	1444	200	32	Cannabis	verified
+germany	2024 · D / Germany eases its law / Adults may possess and grow limited amounts	Law & trade	2016–26	3176	1484	200	32	Cannabis	verified

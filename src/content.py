@@ -286,7 +286,7 @@ class Content:
             require(row['title'] and row['date_label'], f'{label}: needs a title and date_label')
             require((row['evidence_code'] == 'R') == (row['status'] == 'reported') or row['status'] == 'draft',
                     f'{label}: evidence code R and status reported go together')
-            require(not row['chem_type'] or row['chem_type'] in self.main_types(), f'{label}: unknown chem_type')
+            require(not row['chem_type'] or row['chem_type'] in self.chemical_types, f'{label}: unknown chem_type')
             require(row['box'] != 'Cultivar' or row['breeder'], f'{label}: name the breeder, or say Unknown or Disputed')
             require(not row['lineage'] or row['lineage'] in self.panels, f'{label}: unknown lineage card')
             require(not row['reason'] or row['reason'] in REASONS, f'{label}: reason must be one of {sorted(REASONS)}')

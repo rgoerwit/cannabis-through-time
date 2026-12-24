@@ -45,7 +45,7 @@ Use one row per distinct answer. Keep `claim_id`, `subject_id`, `field` and `que
 | `lane`, `also_lane` | Main lane and an optional second one, by `lane_id` |
 | `placement` | Map, Card (lineage card only) or Register |
 | `box` | Cannabis for an event, finding or landrace; Cultivar; or Related for another organism or compound |
-| `chem_type` | I to V, or empty if no source gives it |
+| `chem_type` | I to V, `+V` for a THCV-rich line, or empty if no source gives it |
 | `breeder` | Person or firm credited. Required for a cultivar, even if it is "Unknown" or "Disputed." |
 | `lineage` | The lineage card, 1–9, named on its blue tab. The entry must appear on that card. |
 | `reason` | Leading, Ancestor, Trait or Use. Required for a cultivar. See [what earns a place](architecture.md#named-plants). |

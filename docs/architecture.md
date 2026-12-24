@@ -108,7 +108,7 @@ data/*.tsv  →  src/content.py        loads the tables and checks every rule th
 
 The code contains no entries, dates or claims. The title, subtitle, coverage date and sheet size are the exceptions, at the top of `src/poster.py` and `src/content.py`.
 
-Routes reserve a straight approach after the final bend, with room for the arrowhead or diamond. Shared destinations use separate ports. The build checks terminal length and clearance at each size. If a route cannot fit, change placement or use a matching letter, then inspect both ends.
+Routes reserve a straight approach after the final bend, with room for the arrowhead or diamond. Shared destinations use separate ports. Routes also keep clear of the numbered turning-point diamonds. The build checks terminal length, clearance and contact with numbers at each size, and checks that arrows in lineage cards stay apart and meet their box. If a route cannot fit, change placement or use a matching letter, then inspect both ends.
 
 See the [editorial roadmap](editorial-roadmap.md) for the layout trials and research priorities.
 

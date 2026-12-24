@@ -17,7 +17,7 @@ from reportlab.pdfgen import canvas
 
 from content import (PAGE_POINTS, REPOSITORY_URL, ROOT, SHEET_INCHES, SHEET_LABEL, SIZE, STEM, TITLE, UNLISTED, Content,
                      joining, mark, named_plants, parse_sequence, split)
-from map_routing import HEAD_SPREAD, MAP_HEAD_SIZE, MAP_LINE_WIDTH, Router, check_arrivals, head_length
+from map_routing import HEAD_SPREAD, MAP_HEAD_SIZE, MAP_LINE_WIDTH, Router, check_arrivals, check_fan, head_length
 
 SUBTITLE = 'How the plant evolved, was domesticated and became part of human life'
 COVERAGE = 'Coverage through December 2026'
@@ -85,6 +85,8 @@ BOX_KEY = (
     ('draft', 'Draft: source still to be read'),
     ('modern', 'Green columns: 1937 onward'),
 )
+# The table's CBD to THC limits of 0.5 and 3, in words.
+TYPE_RATIOS = {'I': 'over twice as much THC as CBD', 'II': 'between the two', 'III': 'over three times as much CBD as THC'}
 EVIDENCE_KEY = {'G': 'genetic', 'F': 'fossil or archaeological', 'C': 'chemical', 'D': 'documentary',
                 'T': 'trial or experiment', 'R': 'reported by growers or sellers'}
 
@@ -518,15 +520,22 @@ def grid(d):
     d.end()
 
 
+def turning_mark(entry):
+    """Center and radius of the numbered diamond on a card."""
+    x, y, _, _, lane, _ = CARDS[entry]
+    return x-1, y+1, 9.5 if LANES[lane]['lane_id'] == PEDIGREE_LANE else 8.5*TYPE
+
+
 def network(d):
     d.group('Map routes')
     pairs = [(row['source_id'], row['target_id']) for row in CONTENT.connectors if row['style'] == 'Route']
     # Short routes claim their direct paths before long ones look for a way around.
     pairs.sort(key=lambda pair: (abs(CARDS[pair[0]][0]-CARDS[pair[1]][0]) + abs(CARDS[pair[0]][1]-CARDS[pair[1]][1]), pair))
     routes = [(a, b, mark(LINKS[a, b])) for a, b in pairs]
-    router = Router(CARDS, (GRID_X, GRID_TOP, RIGHT, GRID_BOTTOM), STEP, ((b, kind) for _, b, kind in routes))
+    markers = [turning_mark(entry) for entry in TURNING]
+    router = Router(CARDS, (GRID_X, GRID_TOP, RIGHT, GRID_BOTTOM), STEP, ((b, kind) for _, b, kind in routes), markers)
     paths = [(a, b, kind, router.route(a, b, kind)) for a, b, kind in routes]
-    check_arrivals(paths, CARDS)
+    check_arrivals(paths, CARDS, markers)
     for a, b, kind, points in paths:
         d.group(f'edge-{a}-{b}')
         d.relationship(points, kind, MAP_LINE_WIDTH, MAP_HEAD_SIZE, HALO, head=False)
@@ -591,7 +600,7 @@ def pedigree_text(d, entry, x, y, w):
         d.text(round(left, 2), y+24.5, row['breeder'], 'body', fit(row['breeder'], 'body', 8.8, space, 6.6, f'{label} breeder'), MUTED)
     if row['chem_type']:
         d.rect(x+w-19, y+27.5, 15, 10, RUST, None, 0, 2)
-        d.text(x+w-11.5, y+35.6, row['chem_type'], 'strong', 8.4, '#FFFFFF', 'center')
+        d.text(x+w-11.5, y+35.6, row['chem_type'][0] if row['chem_type'].startswith('+') else row['chem_type'], 'strong', 8.4, '#FFFFFF', 'center')
         inner -= 16
     jumps = JUMPS.get(entry)
     if jumps:
@@ -607,7 +616,7 @@ def pedigree_text(d, entry, x, y, w):
     if text:
         d.text(x+9, y+35.8, text, 'body', fit(text, 'body', 8.8, inner, 7.4, f'{label} parents'), INK)
     if entry in TURNING:
-        d.diamond(x-1, y+1, 9.5, TURNING[entry])
+        d.diamond(*turning_mark(entry), TURNING[entry])
 
 
 def map_entries(d):
@@ -633,13 +642,15 @@ def map_entries(d):
             d.sale(x+w-(46 if row['status'] == 'draft' else 37)*k, y+6.5*k, 3.4*k)
         name = print_title(entry)
         jumps = JUMPS.get(entry)
-        if row['box'] == 'Cultivar':
+        if layout.get('print_note'):
+            note = layout['print_note']
+        elif row['box'] == 'Cultivar':
             credit = pedigree(entry) if row['breeder'] == 'Not named' else row['breeder']
             note = ' · '.join(part for part in (row['chem_type'] and f"Type {row['chem_type']}", credit) if part)
         elif row['also_lane']:
             note = f"Also: {CONTENT.lanes[row['also_lane']]['printed_name']}"
         else:
-            note = layout.get('print_note', '')
+            note = ''
         second = bool(jumps or note)
         size = fit(name, 'strong', (14.6 if second else 15.4)*k, inner, 10.4*k, label)
         d.text(x+9, y+(22.5 if second else 26)*k, name, 'strong', size)
@@ -656,7 +667,7 @@ def map_entries(d):
         elif note:
             d.text(x+9, y+32.8*k, note, 'body', fit(note, 'body', 9.4*k, inner, 7.4*k, label), MUTED)
         if entry in TURNING:
-            d.diamond(x-1, y+1, 8.5*k, TURNING[entry])
+            d.diamond(*turning_mark(entry), TURNING[entry])
         d.end()
     d.end()
 
@@ -715,6 +726,9 @@ def draw_strand(d, panel, x, y, stride, row):
             d.lines_used.add('Cross')
             right = max(ax+aw for _, ax, _, aw in first)
             d.text(right+7, middle+5, '×', 'strong', 15, ROUTE_COLOR, 'center')
+        for target, _, by, _ in second:
+            tall = min(20, stride/len(second)-4)
+            check_fan(f'{label}, {target}', [by+(i-(len(first)-1)/2)*7 for i in range(len(first))], by, tall, 6)
         for i, (source, ax, ay, aw) in enumerate(first):
             for target, bx, by, _ in second:
                 end = by+(i-(len(first)-1)/2)*7
@@ -751,9 +765,9 @@ def chemical_types(d):
     y = PANEL_TOP-66
     d.group('Chemical types')
     d.text(55, y+16, 'Chemical types', 'headline', 23)
-    d.text(55, y+34, 'On cards: filled = main type,', 'body', 12.5, MUTED)
-    d.text(55, y+48, 'outlined = also found', 'body', 12.5, MUTED)
-    d.text(55, y+62, 'Living plants make acid forms.', 'body', 12.5, MUTED)
+    d.text(55, y+32, 'Cards: filled = main, outlined = also.', 'body', 12, MUTED)
+    d.text(55, y+46, 'Plants make THCA and CBDA.', 'body', 12, MUTED)
+    d.text(55, y+60, 'Heat turns them into THC and CBD.', 'body', 12, MUTED)
     each = (RIGHT-270)/len(CONTENT.chemical_types)
     for i, (name, row) in enumerate(CONTENT.chemical_types.items()):
         x = round(270+i*each, 2)
@@ -763,9 +777,9 @@ def chemical_types(d):
         else:
             d.text(x+16, y+18, '+', 'strong', 22, RUST, 'center')
         d.text(x+42, y+18, row['label'], 'strong', 17)
-        note = row['evidence_note'].split('. ')[0].rstrip('.') if name in ('I', 'II', 'III') else ''
+        note = TYPE_RATIOS.get(name, '')
         if note:
-            d.text(x+50+width(row['label'], 'strong', 17), y+17, note.replace('CBD to THC ratio ', 'CBD:THC '), 'body', 13, MUTED)
+            d.text(x+50+width(row['label'], 'strong', 17), y+17, note, 'body', 13, MUTED)
         lines = wrap(row['description'], 'body', 13, each-16)
         if len(lines) > 2:
             raise SystemExit(f'Chemical type {name}: the description needs fewer words')
@@ -808,8 +822,8 @@ def lineage_cards(d):
 def footer(d):
     d.group('Sources and scope')
     d.line(LEFT, FOOT, RIGHT, FOOT, INK, 1.5)
-    d.text(55, FOOT+27, 'c. means approximate. By marks a documented date. Undated means unknown. Each time band has its own scale.', 'body', 16, MUTED)
-    d.text(55, FOOT+55, 'Disputed after a date flags breeder credit. A question mark flags a disputed detail. See the project for sources. This poster is not medical or legal advice.', 'body', 16, MUTED)
+    d.text(55, FOOT+27, 'Dates: “c.” means about. “By 2012” means known by then, perhaps much older. “Undated” means nobody knows. Each time band has its own scale.', 'body', 16, MUTED)
+    d.text(55, FOOT+55, 'Doubts: a “?” follows parents or dates that accounts dispute. “Disputed” beside a date means the breeder is disputed. The project lists every source. Not medical or legal advice.', 'body', 16, MUTED)
     d.end()
 
 
