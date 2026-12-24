@@ -1,0 +1,182 @@
+# Bibliography
+
+Every source found so far, with its address and what was read. This page is generated from [data/sources.tsv](../data/sources.tsv) by `make research`. Edit the table, not this page.
+
+"Uses" counts the rows of chart data that cite a source.
+
+## Original studies, laws and official data
+
+| Source | ID | Read | Uses | Notes |
+| --- | --- | --- | --- | --- |
+| [7 U.S.C. § 1639o, definition of hemp, with the 2025 amendment note](<https://www.law.cornell.edu/uscode/text/7/1639o>) | `usc_1639o` | Partial, 2026-12-23 | 3 | Shows the 2018 text and the wording substituted by Pub. L. 119-37, § 781. |
+| [Alvarez, Queirolo & Sotto 2023, on the Uruguayan cannabis market (Journal of Cannabis Research 5:26)](<https://doi.org/10.1186/s42238-023-00189-6>) | `alvarez2023` | Partial, 2026-12-23 | 1 | Passages on Law 19.172 read in PMC10337049. |
+| [Borroto Fernandez et al. 2020, cannabinoid synthase genotypes in hemp and drug-type cannabis](<https://doi.org/10.1111/1556-4029.14242>) | `borroto2020` | Abstract, 2026-12-23 | 2 | 62 European hemp cultivars compared with seized seed. |
+| [Cerrato et al. 2021, Phytocannabinomics](<https://doi.org/10.1016/j.talanta.2021.122313>) | `cerrato2021` | Abstract, 2026-12-23 |  | Subgroups within the five types, based on minor cannabinoids. |
+| [de Meijer 1995, Fibre hemp cultivars: a survey of origin, ancestry, availability and brief agronomic characteristics](<https://bibliography.maps.org/resources/download/17714>) | `demeijer1995` | Partial, 2026-12-23 | 14 | Pedigrees from breeding institutes, read through the Italian section. |
+| [de Meijer et al. 2003, The inheritance of chemical phenotype in Cannabis sativa L.](<https://doi.org/10.1093/genetics/163.1.335>) | `demeijer2003` | Abstract, 2026-12-23 | 2 | PubMed 12586720. |
+| [Devane et al. 1992, Isolation and structure of a brain constituent that binds to the cannabinoid receptor](<https://doi.org/10.1126/science.1470919>) | `devane1992` | Abstract, 2026-12-23 | 2 | PubMed 1470919. |
+| [Devinsky et al. 2017, Trial of cannabidiol for drug-resistant seizures in the Dravet syndrome](<https://doi.org/10.1056/NEJMoa1611618>) | `devinsky2017` | Abstract, 2026-12-23 | 1 | PubMed 28538134. Funded by the manufacturer. |
+| [ElSohly et al. 2016, Changes in cannabis potency over the last 2 decades (1995–2014)](<https://doi.org/10.1016/j.biopsych.2016.01.004>) | `elsohly2016` | Abstract, 2026-12-23 | 3 | PubMed 26903403. Seized US samples, so not a survey of all cannabis. |
+| [FDA label for Marinol (dronabinol), 2017](<https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/018651s029lbl.pdf>) | `marinol2017` | Partial, 2026-12-23 | 2 | Indications and initial approval year read. |
+| [Haiden et al. 2026, Propyl cannabinoid biosynthesis in an S1 progeny](<https://doi.org/10.1007/s11103-026-01690-1>) | `haiden2026` | Abstract, 2026-12-23 | 1 | University of Connecticut. Genetics of the short side chain behind THCV and CBDV. |
+| [Health Canada, List of approved cultivars for the 2026 growing season](<https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/producing-selling-hemp/commercial-licence/list-approved-cultivars-cannabis-sativa.html>) | `canada_cultivars2026` | Full, 2026-12-23 | 2 | The count of 96 is ours, from the table. |
+| [Henry et al. 2020, SNP assay of cultivated North American cannabis](<https://doi.org/10.1186/s42238-020-00036-y>) | `henry2020` | Full, 2026-12-23 | 6 | Five genetic clusters, 420 samples, 23 markers. Abstract and Table 1 swap the terpene labels of K1 and K3. Most authors work for testing or cannabis firms. |
+| [Hillig & Mahlberg 2004, A chemotaxonomic analysis of cannabinoid variation in Cannabis](<https://doi.org/10.3732/ajb.91.6.966>) | `hillig2004` | Abstract, 2026-12-23 | 1 | 157 accessions. THCV and CBDV common only in the C. indica group. |
+| [Laverty et al. 2019, A physical and genetic map of Cannabis sativa](<https://doi.org/10.1101/gr.242594.118>) | `laverty2019` | Abstract, 2026-12-23 | 5 | PubMed 30409771. |
+| [Leckie et al. 2024, Loss of daylength sensitivity by splice site mutation in Cannabis pseudo-response regulator](<https://doi.org/10.1111/tpj.16726>) | `leckie2024` | Abstract, 2026-12-23 | 1 | Authors work for Aurora Cannabis. |
+| [Li et al. 2019, Origin of angiosperms and the puzzle of the Jurassic gap](<https://doi.org/10.1038/s41477-019-0421-0>) | `li2019` | Abstract, 2026-12-23 | 1 | Crown flowering plants dated to the Upper Triassic, well before their oldest sure fossils. |
+| [Lynch et al. 2025, Domesticated cannabinoid synthases amid a wild mosaic cannabis pangenome](<https://doi.org/10.1038/s41586-025-09065-0>) | `lynch2025` | Abstract, 2026-12-23 | 3 | PubMed 40437092. |
+| [Marihuana Tax Act of 1937, 50 Stat. 551](<https://www.govinfo.gov/content/pkg/STATUTE-50/pdf/STATUTE-50-Pg551-2.pdf>) | `statute1937` | Partial, 2026-12-23 | 1 | The page range opens with an unrelated act of the same date. Read chapter 553 itself. |
+| [Matsuda et al. 1990, Structure of a cannabinoid receptor and functional expression of the cloned cDNA](<https://doi.org/10.1038/346561a0>) | `matsuda1990` | Abstract, 2026-12-23 | 2 | PubMed 2165569. |
+| [Mayong et al. 2026, Hierarchical chemotaxonomic differentiation](<https://doi.org/10.3390/plants15071077>) | `mayong2026` | Abstract, 2026-12-23 |  | CBC-rich and CBGA-rich groups within THC-dominant plants. 36 varieties. |
+| [McPartland & Small 2020, A classification of endangered high-THC cannabis domesticates and their wild relatives](<https://doi.org/10.3897/phytokeys.144.46700>) | `mcpartland_small2020` | Partial, 2026-12-23 | 19 | Passages on Linnaeus, Lamarck, Small & Cronquist and the 0.3% criterion read in PMC7148385. |
+| [McPartland 2018, Cannabis systematics at the levels of family, genus, and species](<https://doi.org/10.1089/can.2018.0039>) | `mcpartland2018` | Full, 2026-12-23 | 6 | Hop split, plant family, and what Sativa and Indica have meant. |
+| [McPartland, Hegman & Long 2019, Cannabis in Asia: its center of origin and early cultivation](<https://doi.org/10.1007/s00334-019-00731-8>) | `mcpartland2019` | Abstract, 2026-12-23 | 8 | Abstract read at the University of Nottingham Ningbo repository. Full text still to be read. |
+| [Minnesota Office of Cannabis Management 2026, Medical cannabis use patterns, August 2022 to September 2025](<https://mn.gov/ocm/assets/OCMProductUseReport_tcm1202-766976.pdf>) | `mn_ocm2026` | Partial, 2026-12-23 | 1 | Products, forms and qualifying conditions read. |
+| [O’Shaughnessy, On the preparations of the Indian hemp, or gunjah (Calcutta, reprinted London)](<https://www.gutenberg.org/ebooks/67959>) | `oshaughnessy` | Partial, 2026-12-23 | 3 | Case dates of November 1838 read in the text. Accounts of the first publication date vary between 1838 and 1839. |
+| [Padgitt-Cobb et al. 2023, An improved assembly of the Cascade hop genome](<https://doi.org/10.1093/hr/uhac281>) | `padgitt2023` | Partial, 2026-12-23 | 2 | Divergence-time passages read. Several competing estimates for the hop split. |
+| [Philbrook et al. 2023, Naturally occurring triploidy in Cannabis](<https://doi.org/10.3390/plants12233927>) | `philbrook2023` | Abstract, 2026-12-23 |  | Guelph and Dark Heart Nursery. Mentions the clonal cultivar Mac1 as triploid. |
+| [Reimann-Philipp et al. 2020, Chemovar nomenclature in Nevada](<https://doi.org/10.1089/can.2018.0063>) | `reimann2020` | Abstract, 2026-12-23 |  | Three terpene groups that did not match twelve genetic clades. |
+| [Ren et al. 2019, The origins of cannabis smoking: chemical residue evidence from the Pamirs](<https://doi.org/10.1126/sciadv.aaw1391>) | `ren2019` | Abstract, 2026-12-23 | 3 | PubMed 31206023. |
+| [Ren et al. 2021, Large-scale whole-genome resequencing unravels the domestication history of Cannabis sativa](<https://doi.org/10.1126/sciadv.abg2286>) | `ren2021` | Partial, 2026-12-23 | 9 | Abstract and the dating and origin passages read in PMC8284894. |
+| [Report of the Indian Hemp Drugs Commission, 1893–94](<https://deriv.nls.uk/dcn9/7443/74435011.9.htm>) | `ihdc1894` | Partial, 2026-12-23 | 2 | One page of the conclusions read at the National Library of Scotland. |
+| [Russo et al. 2008, Phytochemical and genetic analyses of ancient cannabis from Central Asia](<https://doi.org/10.1093/jxb/ern260>) | `russo2008` | Abstract, 2026-12-23 | 2 | PubMed 19036842. |
+| [Sawler et al. 2015, The genetic structure of marijuana and hemp](<https://doi.org/10.1371/journal.pone.0133292>) | `sawler2015` | Partial, 2026-12-23 | 1 | 81 marijuana and 43 hemp samples. |
+| [Schwabe & McGlaughlin 2019, Genetic tools weed out misconceptions of strain reliability in Cannabis sativa](<https://doi.org/10.1186/s42238-019-0001-1>) | `schwabe2019` | Abstract, 2026-12-23 | 2 | 30 strains from dispensaries in three states. |
+| [Smith et al. 2022, Phytochemical diversity of commercial Cannabis in the United States](<https://doi.org/10.1371/journal.pone.0267498>) | `smith2022` | Partial, 2026-12-23 | 1 | Three terpene clusters among THC-dominant samples from six states. One author was at Leafly. |
+| [UPOV TG/276/2, Hemp, Cannabis, test guidelines (August 2025)](<https://www.upov.int/edocs/tgdocs/en/tg276.pdf>) | `upov2025` | Partial, 2026-12-23 | 1 | Grouping characteristics and example varieties read. Basis for the fields in cultivars.tsv. |
+| [USDA NASS, National Hemp Report, released April 16, 2026](<https://release.nass.usda.gov/reports/hempan26.txt>) | `nass2026` | Partial, 2026-12-23 | 1 | 2025 figures. State tables not read. |
+| [Watts et al. 2021, Cannabis labelling is associated with genetic variation in terpene synthase genes](<https://doi.org/10.1038/s41477-021-01003-y>) | `watts2021` | Abstract, 2026-12-23 | 3 | PubMed 34650264. |
+| [Westmoreland and Bugbee 2022, Root-zone phosphorus](<https://doi.org/10.3389/fpls.2022.1015652>) | `westmoreland2022` | Abstract, 2026-12-23 |  | Utah State. Extra phosphorus did not raise yield or cannabinoids in one high-CBD variety. |
+
+## Reviews, books and official summaries
+
+| Source | ID | Read | Uses | Notes |
+| --- | --- | --- | --- | --- |
+| [Clarke & Merlin 2016, Cannabis domestication, breeding history, present-day genetic diversity, and future prospects](<https://agris.fao.org/search/en/records/65de240db766d82b18fc60c7>) | `clarke_merlin2016` | Abstract, 2026-12-23 | 1 | Abstract in the FAO AGRIS record. Full text should settle several breeding leads. |
+| [Congressional Research Service, 2018 Farm Bill primer: hemp cultivation and processing](<https://www.everycrsreport.com/reports/IF11088.html>) | `crs2018` | Partial, 2026-12-23 | 2 | Definition and Controlled Substances Act passages read. |
+| [Congressional Research Service, Changes to the statutory definition of hemp (IF13136, updated September 2026)](<https://www.everycrsreport.com/reports/IF13136.html>) | `crs2026` | Partial, 2026-12-23 | 3 | Later changes after September 2026 not checked. |
+| [European Commission, Hemp](<https://agriculture.ec.europa.eu/farming/crop-productions-and-plant-based-products/hemp_en>) | `eu_hemp` | Full, 2026-12-23 | 1 | Area and output for 2015 and 2022. |
+| [National Academies 2017, The health effects of cannabis and cannabinoids: chapter highlights](<https://nap.nationalacademies.org/resource/24625/Cannabis_chapter_highlights.pdf>) | `nasem2017` | Full, 2026-12-23 | 1 | Highlights only. The full report grades the evidence. |
+| [UN Bulletin on Narcotics 1962, The cannabis problem: a note on the problem and the history of international action](<https://www.unodc.org/unodc/en/data-and-analysis/bulletin/bulletin_1962-01-01_4_page005.html>) | `unodc1962` | Partial, 2026-12-23 | 1 | Passages on the 1924–25 Geneva conference and convention read. |
+| [University of Gothenburg 2026, 2800-year-old hair reveals cannabis use](<https://www.gu.se/en/news/2800-year-old-hair-reveals-cannabis-use>) | `gothenburg2026` | Full, 2026-12-23 | 2 | Announcement from an institution involved in the study. |
+
+## Journalism, guides and museums
+
+| Source | ID | Read | Uses | Notes |
+| --- | --- | --- | --- | --- |
+| [CMS expert guide, Cannabis law and legislation in Germany](<https://cms.law/en/int/expert-guides/cms-expert-guide-to-a-legal-roadmap-to-cannabis/germany>) | `cms_germany` | Partial, 2026-12-23 | 1 | Law-firm guide. Replace with the Federal Law Gazette text. |
+
+## Seed sellers, breeders, stores and trade press
+
+| Source | ID | Read | Uses | Notes |
+| --- | --- | --- | --- | --- |
+| [Alchimia, Origins of Diesel](<https://www.alchimiaweb.com/blogen/origins-diesel/>) | `alchimia_diesel` | Partial, 2026-12-23 | 8 | Repeats Chemdog’s own account and rival accounts of Sour Diesel and OG Kush. |
+| [Barney’s Farm, home page](<https://www.barneysfarm.com/>) | `barneys_catalog` | Partial, 2026-12-23 | 7 | Best sellers read in summary. |
+| [Bedrocan, products and history in Germany](<https://bedrocan.com/bedrocan-cannabis-has-been-available-in-germany-for-almost-20-years/>) | `bedrocan_site` | Partial, 2026-12-23 | 1 | Product table read at bedrocan.com/cannabis-products/cannabis-flowers. |
+| [Black Bear Owatonna, recreational and medical menus](<https://blackbearowatonna.dispensary.shop/rec/menu>) | `blackbear_menu` | Partial, 2026-12-23 | 42 | Flower, prerolls and part of the vape list, December 2026. |
+| [CannaConnection 2024, Origins of the Skunk strain](<https://www.cannaconnection.com/blog/18485-origins-skunk-strain>) | `cannaconnection_skunk` | Partial, 2026-12-23 | 8 | Gives the late 1970s. Hedges on the order of crosses. |
+| [Charlotte’s Web, About us](<https://www.charlottesweb.com/about-us>) | `charlottesweb_site` | Partial, 2026-12-23 | 2 | Established 2013. Does not name the breeders or parents. |
+| [DNA Genetics, home page](<https://dnagenetics.com/>) | `dna_catalog` | Partial, 2026-12-23 | 11 | Founded in Amsterdam in 2004. |
+| [FINOLA company site](<https://finola.fi/>) | `finola_site` | Partial, 2026-12-23 | 2 | Oilseed hemp. Company dates from 1995. |
+| [Hemp-it, Semences](<https://www.hemp-it.coop/semences/>) | `hempit_site` | Partial, 2026-12-23 | 15 | French cooperative. Varieties listed by use. |
+| [High Times, The history of Durban Poison](<https://hightimes.com/strains/cannabeginners-the-history-of-durban-poison/>) | `hightimes_durban` | Partial, 2026-12-23 | 3 | Names no informant. Sensi Seeds gives a different route to the seed. |
+| [Humboldt Seed Company, Feminized seeds](<https://humboldtseedcompany.com/feminized-seeds/>) | `humboldt_seed` | Partial, 2026-12-23 | 11 | Names and best-seller list. Several cultivar pages read. |
+| [Leafly, Acapulco Gold](<https://www.leafly.com/strains/acapulco-gold>) | `leafly_acapulco_gold` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, ACDC](<https://www.leafly.com/strains/acdc>) | `leafly_acdc` | Partial, 2026-12-23 | 4 | CBD-dominant, selected from Cannatonic. No date or breeder. |
+| [Leafly, Ak 47](<https://www.leafly.com/strains/ak-47>) | `leafly_ak_47` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Alien Cookies](<https://www.leafly.com/strains/alien-cookies>) | `leafly_alien_cookies` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Amnesia Haze](<https://www.leafly.com/strains/amnesia-haze>) | `leafly_amnesia_haze` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Animal Cookies](<https://www.leafly.com/strains/animal-cookies>) | `leafly_animal_cookies` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Animal Face](<https://www.leafly.com/strains/animal-face>) | `leafly_animal_face` | Partial, 2026-12-23 | 5 | Description, pedigree box and averages. |
+| [Leafly, Animal Mints](<https://www.leafly.com/strains/animal-mints>) | `leafly_animal_mints` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Big Bud](<https://www.leafly.com/strains/big-bud>) | `leafly_big_bud` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Biscotti](<https://www.leafly.com/strains/biscotti>) | `leafly_biscotti` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Blue Dream](<https://www.leafly.com/strains/blue-dream>) | `leafly_blue_dream` | Partial, 2026-12-23 | 5 | Description, pedigree box and averages. |
+| [Leafly, Blueberry](<https://www.leafly.com/strains/blueberry>) | `leafly_blueberry` | Partial, 2026-12-23 | 7 | Description, pedigree box and averages. |
+| [Leafly, Bubba Kush](<https://www.leafly.com/strains/bubba-kush>) | `leafly_bubba_kush` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Cannatonic](<https://www.leafly.com/strains/cannatonic>) | `leafly_cannatonic` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Cap Junky](<https://www.leafly.com/strains/cap-junky>) | `leafly_cap_junky` | Partial, 2026-12-23 | 4 | Description, pedigree box and averages. |
+| [Leafly, Cereal Milk](<https://www.leafly.com/strains/cereal-milk>) | `leafly_cereal_milk` | Partial, 2026-12-23 | 2 | Description, pedigree box and averages. |
+| [Leafly, Do Si Dos](<https://www.leafly.com/strains/do-si-dos>) | `leafly_do_si_dos` | Partial, 2026-12-23 | 5 | Description, pedigree box and averages. |
+| [Leafly, Donny Burger](<https://www.leafly.com/strains/donny-burger>) | `leafly_donny_burger` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Face Off Og](<https://www.leafly.com/strains/face-off-og>) | `leafly_face_off_og` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Gelato](<https://www.leafly.com/strains/gelato>) | `leafly_gelato` | Partial, 2026-12-23 | 5 | Names no breeder. No date. |
+| [Leafly, Gmo Cookies](<https://www.leafly.com/strains/gmo-cookies>) | `leafly_gmo_cookies` | Partial, 2026-12-23 | 4 | Description, pedigree box and averages. |
+| [Leafly, Granddaddy Purple](<https://www.leafly.com/strains/granddaddy-purple>) | `leafly_granddaddy_purple` | Partial, 2026-12-23 | 6 | Description, pedigree box and averages. |
+| [Leafly, Grape Ape](<https://www.leafly.com/strains/grape-ape>) | `leafly_grape_ape` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Green Crack](<https://www.leafly.com/strains/green-crack>) | `leafly_green_crack` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, GSC](<https://www.leafly.com/strains/gsc>) | `leafly_gsc` | Partial, 2026-12-23 | 5 | Credits the California breeder Jigga. No date. |
+| [Leafly, Harlequin](<https://www.leafly.com/strains/harlequin>) | `leafly_harlequin` | Partial, 2026-12-23 | 4 | Description, pedigree box and averages. |
+| [Leafly, Headband](<https://www.leafly.com/strains/headband>) | `leafly_headband` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Hindu Kush](<https://www.leafly.com/strains/hindu-kush>) | `leafly_hindu_kush` | Partial, 2026-12-23 | 4 | Description, pedigree box and averages. |
+| [Leafly, Ice Cream Cake](<https://www.leafly.com/strains/ice-cream-cake>) | `leafly_ice_cream_cake` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Jack Herer](<https://www.leafly.com/strains/jack-herer>) | `leafly_jack_herer` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Jealousy](<https://www.leafly.com/strains/jealousy>) | `leafly_jealousy` | Partial, 2026-12-23 | 5 | Description, pedigree box and averages. |
+| [Leafly, Kush Mints](<https://www.leafly.com/strains/kush-mints>) | `leafly_kush_mints` | Partial, 2026-12-23 | 4 | Description, pedigree box and averages. |
+| [Leafly, Lemon Skunk](<https://www.leafly.com/strains/lemon-skunk>) | `leafly_lemon_skunk` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Mac](<https://www.leafly.com/strains/mac>) | `leafly_mac` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Master Kush](<https://www.leafly.com/strains/master-kush>) | `leafly_master_kush` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Maui Wowie](<https://www.leafly.com/strains/maui-wowie>) | `leafly_maui_wowie` | Partial, 2026-12-23 | 2 | Description, pedigree box and averages. |
+| [Leafly, Mendocino Purps](<https://www.leafly.com/strains/mendocino-purps>) | `leafly_mendocino_purps` | Partial, 2026-12-23 | 2 | Description, pedigree box and averages. |
+| [Leafly, Mimosa](<https://www.leafly.com/strains/mimosa>) | `leafly_mimosa` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Northern Lights](<https://www.leafly.com/strains/northern-lights>) | `leafly_nl` | Partial, 2026-12-23 | 4 | Origin given as rumor. |
+| [Leafly, OG Kush](<https://www.leafly.com/strains/og-kush>) | `leafly_og` | Partial, 2026-12-23 | 4 | Chemdog and Hindu Kush listed as parents. Text also mentions Lemon Thai. |
+| [Leafly, Original Glue](<https://www.leafly.com/strains/original-glue>) | `leafly_original_glue` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Permanent Marker](<https://www.leafly.com/strains/permanent-marker>) | `leafly_permanent_marker` | Partial, 2026-12-23 | 5 | Description, pedigree box and averages. |
+| [Leafly, Pineapple Express](<https://www.leafly.com/strains/pineapple-express>) | `leafly_pineapple_express` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Purple Punch](<https://www.leafly.com/strains/purple-punch>) | `leafly_purple_punch` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Runtz](<https://www.leafly.com/strains/runtz>) | `leafly_runtz` | Partial, 2026-12-23 | 6 | Description, pedigree box and averages. |
+| [Leafly, Sherbert](<https://www.leafly.com/strains/sunset-sherbert>) | `leafly_sherbert` | Partial, 2026-12-23 | 3 | Credits Mr. Sherbinski. No date. |
+| [Leafly, Skunk 1](<https://www.leafly.com/strains/skunk-1>) | `leafly_skunk1` | Partial, 2026-12-23 | 3 | Uncredited editorial text and average lab values. |
+| [Leafly, Sour Diesel](<https://www.leafly.com/strains/sour-diesel>) | `leafly_sour` | Partial, 2026-12-23 | 4 | Popular in the early 1990s. Uncredited. |
+| [Leafly, Sour Tsunami](<https://www.leafly.com/strains/sour-tsunami>) | `leafly_sour_tsunami` | Partial, 2026-12-23 | 4 | Description, pedigree box and averages. |
+| [Leafly, Strawberry Cough](<https://www.leafly.com/strains/strawberry-cough>) | `leafly_strawberry_cough` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Super Boof](<https://www.leafly.com/strains/super-boof>) | `leafly_super_boof` | Partial, 2026-12-23 | 5 | Description, pedigree box and averages. |
+| [Leafly, Super Lemon Haze](<https://www.leafly.com/strains/super-lemon-haze>) | `leafly_super_lemon_haze` | Partial, 2026-12-23 | 4 | Description, pedigree box and averages. |
+| [Leafly, Super Silver Haze](<https://www.leafly.com/strains/super-silver-haze>) | `leafly_super_silver_haze` | Partial, 2026-12-23 | 7 | Description, pedigree box and averages. |
+| [Leafly, Super Skunk](<https://www.leafly.com/strains/super-skunk>) | `leafly_super_skunk` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Tangie](<https://www.leafly.com/strains/tangie>) | `leafly_tangie` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, The best-selling weed strains of 2026](<https://www.leafly.com/news/strains-products/best-selling-weed-strains>) | `leafly_top2026` | Partial, 2026-12-23 | 8 | Ranks strains by orders that include them, January 1 to December 4, 2026, in 24 adult-use markets. Leafly customers only. |
+| [Leafly, Trainwreck](<https://www.leafly.com/strains/trainwreck>) | `leafly_trainwreck` | Partial, 2026-12-23 | 4 | Description, pedigree box and averages. |
+| [Leafly, Triangle Kush](<https://www.leafly.com/strains/triangle-kush>) | `leafly_triangle_kush` | Partial, 2026-12-23 | 2 | Description, pedigree box and averages. |
+| [Leafly, Triangle Mints](<https://www.leafly.com/strains/triangle-mints>) | `leafly_triangle_mints` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Tropicana Cookies](<https://www.leafly.com/strains/tropicana-cookies>) | `leafly_tropicana_cookies` | Partial, 2026-12-23 | 4 | Description, pedigree box and averages. |
+| [Leafly, Uk Cheese](<https://www.leafly.com/strains/uk-cheese>) | `leafly_uk_cheese` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
+| [Leafly, Wedding Cake](<https://www.leafly.com/strains/wedding-cake>) | `leafly_wedding_cake` | Partial, 2026-12-23 | 6 | Description, pedigree box and averages. |
+| [Leafly, White Cbg](<https://www.leafly.com/strains/white-cbg>) | `leafly_white_cbg` | Partial, 2026-12-23 | 2 | Description, pedigree box and averages. |
+| [Leafly, White Truffle](<https://www.leafly.com/strains/white-truffle>) | `leafly_white_truffle` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, White Widow](<https://www.leafly.com/strains/white-widow>) | `leafly_white_widow` | Partial, 2026-12-23 | 2 | Description, pedigree box and averages. |
+| [Leafly, Zkittlez](<https://www.leafly.com/strains/zkittlez>) | `leafly_zkittlez` | Partial, 2026-12-23 | 2 | Description, pedigree box and averages. |
+| [Leafly, Zoap](<https://www.leafly.com/strains/zoap>) | `leafly_zoap` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Manitoba Harvest, Our story](<https://manitobaharvest.com/pages/our-story>) | `manitoba_harvest` | Partial, 2026-12-23 | 1 | Names no hemp variety. |
+| [MN THC Co. Lakeville menu](<https://shop.mnthc.co/lakeville/?order=brand>) | `mnthc_menu` | Partial, 2026-12-23 | 33 | Flower, prerolls and vapes, December 2026. The flower page showed paid placements. |
+| [North Atlantic Seed Co., Best sellers](<https://www.northatlanticseed.com/best-sellers/>) | `northatlantic` | Partial, 2026-12-23 | 14 | First page, in the order shown. |
+| [Oregon CBD, Seed catalog](<https://oregoncbdseeds.com/catalog/>) | `oregoncbd_catalog` | Partial, 2026-12-23 | 2 | CBD, CBG, CBDV and triploid lines with stated parents. |
+| [Phylos, High-THCV varieties](<https://seeds.phylos.bio/pages/thcv>) | `phylos_thcv` | Partial, 2026-12-23 | 2 | Names no parents and no year. |
+| [Royal Queen Seeds, US catalog](<https://www.royalqueenseeds.com/us/>) | `rqs_catalog` | Partial, 2026-12-23 | 12 | Names only. |
+| [SeedFinder, home page](<https://seedfinder.eu/en/>) | `seedfinder` | Partial, 2026-12-23 |  | Describes its fields. Entries are user-supplied. |
+| [Sensi Seeds, Feminized seeds](<https://sensiseeds.com/en/feminized-seeds>) | `sensi_catalog` | Partial, 2026-12-23 | 9 | Names only. |
+| [Sensi Seeds, Sam the Skunkman and the evolution of hybrids](<https://sensiseeds.com/en/blog/sam-the-skunkman-the-evolution-of-hybrids/>) | `sensi_skunk` | Partial, 2026-12-23 | 11 | Breeder interview on the site of a firm that sells the seed. |
+| [Weedmaps 2020, The history of Haze strains](<https://weedmaps.com/news/2020/10/the-history-of-haze-strains/>) | `weedmaps_haze` | Full, 2026-12-23 | 12 | Calls the origin stories unconfirmed and hearsay. |
+
+## Known but not yet read
+
+Leads, pages that failed to open, and works known only through someone else. Check the note before trying one again.
+
+| Source | ID | Read | Uses | Notes |
+| --- | --- | --- | --- | --- |
+| [Campos 2012, Home Grown: Marijuana and the Origins of Mexico’s War on Drugs](<https://uncpress.org/book/9781469613727/home-grown>) | `campos2012` | Secondary, 2026-12-23 | 2 | Known through reviews. Read the chapter on the 1920 decree. |
+| [de Meijer 1995 at the International Hemp Association](<http://www.internationalhempassociation.org/jiha/iha02205.html>) | `x_iha` | Unread, 2026-12-23 |  | Certificate error. Use the MAPS copy. |
+| [Direct evidence for psychoactive cannabis use 2800 years ago (Science, November 2026)](<https://doi.org/10.1126/science.aeg3800>) | `tunnug2026` | Secondary, 2026-12-23 | 1 | Known only through the university announcement. Read the paper before relying on details. |
+| [Dutch Passion, company history](<https://dutch-passion.com/en/about-dutch-passion>) | `x_dutchpassion` | Unread, 2026-12-23 |  | Refuses automated reading. Open it in a browser. Wanted for the origin of feminized seed. |
+| [Gaoni & Mechoulam 1964, Isolation, structure, and partial synthesis of an active constituent of hashish](<https://doi.org/10.1021/ja01062a046>) | `gaoni1964` | Secondary, 2026-12-23 | 2 | Citation and opening claim seen through later papers only. |
+| [Green House Seeds](<https://www.greenhouseseeds.nl>) | `x_greenhouse` | Unread, 2026-12-23 |  | Shows only an age gate. |
+| [Hemp Genetics International, varieties](<https://hempgenetics.com/varieties/>) | `x_hgi` | Unread, 2026-12-23 |  | Page not found (404). Wanted for X-59, CRS-1 and Katani. |
+| [Minnesota Department of Health, medical cannabis](<https://www.health.state.mn.us/people/cannabis/>) | `x_mdh` | Unread, 2026-12-23 |  | Refuses automated reading. Open it in a browser. The program has moved to the Office of Cannabis Management. |
+| [National Academies 2017 at NCBI Bookshelf](<https://www.ncbi.nlm.nih.gov/books/NBK425767/>) | `x_nbk` | Unread, 2026-12-23 |  | Refuses automated reading. Open it in a browser. |
+| [National Academies 2017, full report](<https://nap.nationalacademies.org/read/24625/chapter/2>) | `x_nap` | Unread, 2026-12-23 |  | Refuses automated reading. Open it in a browser. |
+| [Project CBD, the story of CBD](<https://www.projectcbd.org/science/story-cbd>) | `x_projectcbd` | Unread, 2026-12-23 |  | Page not found (404). Wanted for Cannatonic and Harlequin. |
+| [Seedsman, The origins of Lowryder](<https://blog.seedsman.com/the-origins-of-lowryder-cannabis-strain/>) | `seedsman_lowryder` | Secondary, 2026-12-23 | 2 | Known from a search summary only. |
+| [Sensi Seeds, company history](<https://sensiseeds.com/en/blog/history-of-sensi-seeds/>) | `x_sensi_history` | Unread, 2026-12-23 |  | Page not found (404). |
+| [Serious Seeds](<https://www.serious-seeds.com>) | `x_serious` | Unread, 2026-12-23 |  | Address did not resolve. Wanted for AK-47. |

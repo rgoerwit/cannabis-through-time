@@ -2,7 +2,7 @@
 from collections import Counter, defaultdict
 from xml.etree import ElementTree
 
-from content import UNLISTED, mark, parse_sequence
+from content import UNLISTED, joining, mark, parse_sequence
 
 XLINK = '{http://www.w3.org/1999/xlink}href'
 
@@ -19,13 +19,15 @@ def expect(condition, message):
 def expected_key(content):
     """Every kind of box, badge and line the tables put on the poster."""
     entries = [content.entries[key] for key in content.drawn_entries()]
-    columns = [(column, following) for row in content.panel_rows
-               for steps in [parse_sequence(row['sequence'])] for column, following in zip(steps, steps[1:])]
+    columns = [(column, [target for i, target in enumerate(steps[n+1]) if i not in joining(row['sequence'])[n+1]])
+               for row in content.panel_rows for steps in [parse_sequence(row['sequence'])]
+               for n, column in enumerate(steps[:-1])]
     letters = any(row['style'] != 'Route' for row in content.connectors)
     boxes = {{'Cannabis': 'plain', 'Cultivar': 'cultivar', 'Related': 'related'}[row['box']] for row in entries}
     boxes |= {'lane', 'modern', 'tab'} | ({'letter'} if letters else set())
     boxes |= {'start'} if any(row['highlight'] == 'yes' for row in content.layout.values()) else set()
     boxes |= {'turning'} if content.turning_points() else set()
+    boxes |= {'sale'} if content.on_sale() & content.on_map() else set()
     boxes |= {'draft'} if content.drafts() else set()
     boxes |= {'unlisted'} if any(source == UNLISTED for column, _ in columns for source, _ in column) else set()
     lines = {mark(content.links[pair]) for pair in content.drawn_links()}

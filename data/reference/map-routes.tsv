@@ -8,7 +8,6 @@ tunnug	jirzankal	Route	Parallel	Psychoactive cannabis in burial rites
 linnaeus	lamarck	Route	Naming	Lamarck splits a second species from Linnaeus’s one
 lamarck	small_cronquist	Route	Naming	Indica kept as a subspecies
 lamarck	label_test	Letter C	Naming	“Indica” becomes a retail label
-small_cronquist	us_law	Route	Influence	The 0.3% THC line moves from taxonomy into law
 inheritance	genome_map	Route	Influence	The mapped genes determine the types seen in crosses
 thc	cb1	Route	Influence	Receptor identified by its response to cannabinoids
 cb1	anandamide	Route	Influence	The receptor becomes the test for a natural partner
@@ -16,15 +15,24 @@ sinsemilla	potency	Route	Influence	More seedless flower in the sample raises the
 divergence	south_asian	Route	Descent	The drug branch of the crop
 divergence	hemp_types	Letter B	Descent	The fiber and seed branch of the crop
 afghan_landraces	skunk1	Route	Descent	Compact habit and early flowering
-tropical_landraces	skunk1	Route	Descent	Colombian and Mexican parents
-tropical_landraces	haze	Route	Descent	Mexican, Colombian and Thai plants
-tropical_landraces	durban_poison	Route	Descent	A South African landrace line
-chemdog	sour_diesel	Letter D	Descent	Seed parent
 chemdog	og_kush	Route	Descent	Possible parent
 og_kush	gsc	Route	Descent	An OG Kush type
 durban_poison	gsc	Route	Descent	A Durban hybrid called F1 Durban
-gsc	sherbert	Route	Descent	One parent
-gsc	gelato	Route	Descent	The Thin Mint form
 mexico_ban	tax_act	Route	Influence	Mexican ideas and policy shape the US debate
 south_asian	ihdc	Letter E	Influence	Ganja, charas and bhang are the subject of the inquiry
 us_law	us_hemp_amended	Route	Influence	The amendment rewrites the 2018 definition
+tropical_landraces	acapulco_gold	Route	Descent	Earlier ancestor
+tropical_landraces	colombian_gold	Route	Descent	Earlier ancestor
+tropical_landraces	thai	Route	Descent	Earlier ancestor
+afghan_landraces	hindu_kush	Route	Descent	Earlier ancestor
+colombian_gold	skunk1	Route	Descent	Earlier ancestor
+haze	blue_dream	Route	Descent	Parent
+haze	super_silver_haze	Route	Descent	Earlier ancestor
+gelato	runtz	Route	Descent	Parent
+animal_mints	wedding_cake	Route	Descent	Parent
+animal_cookies	animal_mints	Route	Descent	Parent
+cannatonic	acdc	Route	Descent	Parent
+italian_hemp	kompolti	Route	Descent	Earlier ancestor
+italian_hemp	fibrimon	Route	Descent	Earlier ancestor
+thc	dronabinol	Route	Influence	The identified compound becomes a medicine
+small_cronquist	us_law	Letter F	Influence	The 0.3% THC line moves from taxonomy into law

@@ -12,6 +12,7 @@ small_cronquist	One species, two subspecies	1	lamarck	C. indica proposed	Naming	
 small_cronquist	One species, two subspecies	2	linnaeus	Cannabis sativa named	Naming	Sativa kept as the species and a subspecies	Register only
 genome_map	THC and CBD genes mapped	1	inheritance	THC and CBD inheritance	Influence	The mapped genes determine the types seen in crosses	Map route
 label_test	“Sativa” and “Indica” tested	1	lamarck	C. indica proposed	Naming	“Indica” becomes a retail label	Map letter C
+label_test	“Sativa” and “Indica” tested	2	strain_names	Strain names tested	Parallel	Store words and genetics part ways	Register only
 pangenome	Cannabis pangenome	1	genome_map	THC and CBD genes mapped	Influence	Later genomes widen the picture	Register only
 cb1	Cannabinoid receptor cloned	1	thc	THC structure published	Influence	Receptor identified by its response to cannabinoids	Map route
 anandamide	Anandamide found	1	cb1	Cannabinoid receptor cloned	Influence	The receptor becomes the test for a natural partner	Map route
@@ -19,24 +20,89 @@ potency	Average THC triples	1	sinsemilla	Shift to sinsemilla	Influence	More seed
 potency	Average THC triples	2	divergence	Hemp and drug types part	Descent	Modern drug types descend from the drug lineage	Register only
 ihdc	Indian Hemp Commission	1	south_asian	South Asian ganja and charas	Influence	Ganja, charas and bhang are the subject of the inquiry	Map letter E / P2
 tax_act	US Marihuana Tax Act	1	mexico_ban	Mexico’s national ban	Influence	Mexican ideas and policy shape the US debate	Map route
-us_law	US hemp set by delta-9 THC	1	small_cronquist	One species, two subspecies	Influence	The 0.3% THC line moves from taxonomy into law	Map route
+us_law	US hemp set by delta-9 THC	1	small_cronquist	One species, two subspecies	Influence	The 0.3% THC line moves from taxonomy into law	Map letter F
 us_hemp_amended	US hemp definition amended	1	us_law	US hemp set by delta-9 THC	Influence	The amendment rewrites the 2018 definition	Map route
 south_asian	South Asian ganja and charas	1	divergence	Hemp and drug types part	Descent	The drug branch of the crop	Map route / P2
-tropical_landraces	Tropical landraces	1	south_asian	South Asian ganja and charas	Descent	South Asian heritage of tropical landraces	P2 / P4
-haze	Haze	1	tropical_landraces	Tropical landraces	Descent	Mexican, Colombian and Thai plants	Map route / P5
-skunk1	Skunk #1	1	afghan_landraces	Afghan hashish plants	Descent	Compact habit and early flowering	Map route / P3 / P5
-skunk1	Skunk #1	2	tropical_landraces	Tropical landraces	Descent	Colombian and Mexican parents	Map route / P5
-durban_poison	Durban Poison	1	tropical_landraces	Tropical landraces	Descent	A South African landrace line	Map route / P4
-northern_lights	Northern Lights	1	afghan_landraces	Afghan hashish plants	Descent	Afghan parent	P3 / P6
-northern_lights	Northern Lights	2	tropical_landraces	Tropical landraces	Descent	Thai parent	P6
-neville_haze	Neville’s Haze	1	haze	Haze	Descent	Haze used as a parent twice	P6
+tropical_landraces	Tropical landraces	1	south_asian	South Asian ganja and charas	Descent	South Asian heritage of tropical landraces	P2
+haze	Haze	1	thai	Thai landrace	Descent	Earlier ancestor	P2
+haze	Haze	2	colombian_gold	Colombian Gold	Descent	Earlier ancestor	Register only
+haze	Haze	3	acapulco_gold	Acapulco Gold	Descent	Earlier ancestor	Register only
+skunk1	Skunk #1	1	afghan_landraces	Afghan hashish plants	Descent	Compact habit and early flowering	Map route / P3
+skunk1	Skunk #1	2	colombian_gold	Colombian Gold	Descent	Earlier ancestor	Map route / P2
+skunk1	Skunk #1	3	acapulco_gold	Acapulco Gold	Descent	Earlier ancestor	P2
+durban_poison	Durban Poison	1	tropical_landraces	Tropical landraces	Descent	A South African landrace line	P2
+northern_lights	Northern Lights	1	afghan_landraces	Afghan hashish plants	Descent	Afghan parent	P3
+northern_lights	Northern Lights	2	thai	Thai landrace	Descent	Parent	P3
+neville_haze	Neville’s Haze	1	haze	Haze	Descent	Haze used as a parent twice	Register only
 neville_haze	Neville’s Haze	2	northern_lights	Northern Lights	Descent	Northern Lights #5, one generation back	Register only
-sour_diesel	Sour Diesel	1	chemdog	Chemdog	Descent	Seed parent	Map letter D / P7
-og_kush	OG Kush	1	chemdog	Chemdog	Descent	Possible parent	Map route / P7
-gsc	Girl Scout Cookies	1	og_kush	OG Kush	Descent	An OG Kush type	Map route / P8
-gsc	Girl Scout Cookies	2	durban_poison	Durban Poison	Descent	A Durban hybrid called F1 Durban	Map route / P8
-sherbert	Sherbert	1	gsc	Girl Scout Cookies	Descent	One parent	Map route / P8
-gelato	Gelato	1	sherbert	Sherbert	Descent	One parent	P8
-gelato	Gelato	2	gsc	Girl Scout Cookies	Descent	The Thin Mint form	Map route / P8
+sour_diesel	Sour Diesel	1	chemdog	Chemdog	Descent	Seed parent	P6
+og_kush	OG Kush	1	chemdog	Chemdog	Descent	Possible parent	Map route / P6
+og_kush	OG Kush	2	hindu_kush	Hindu Kush	Descent	Earlier ancestor	P3
+gsc	Girl Scout Cookies	1	og_kush	OG Kush	Descent	An OG Kush type	Map route / P7
+gsc	Girl Scout Cookies	2	durban_poison	Durban Poison	Descent	A Durban hybrid called F1 Durban	Map route / P7
+sherbert	Sherbert	1	gsc	Girl Scout Cookies	Descent	One parent	P7
+gelato	Gelato	1	sherbert	Sherbert	Descent	One parent	P7
+gelato	Gelato	2	gsc	Girl Scout Cookies	Descent	The Thin Mint form	P7
+acdc	ACDC	1	cannatonic	Cannatonic	Descent	Parent	Map route / P9
 finola	FINOLA	1	divergence	Hemp and drug types part	Descent	A modern oilseed member of the hemp branch	P1
 hemp_types	Hemp varieties tested	1	divergence	Hemp and drug types part	Descent	The fiber and seed branch of the crop	Map letter B / P1
+acapulco_gold	Acapulco Gold	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	Map route / P2
+colombian_gold	Colombian Gold	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	Map route / P2
+thai	Thai landrace	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	Map route / P2
+hindu_kush	Hindu Kush	1	afghan_landraces	Afghan hashish plants	Descent	Earlier ancestor	Map route / P3
+blueberry	Blueberry	1	thai	Thai landrace	Descent	Earlier ancestor	P5
+trainwreck	Trainwreck	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	Register only
+trainwreck	Trainwreck	2	afghan_landraces	Afghan hashish plants	Descent	Earlier ancestor	Register only
+uk_cheese	UK Cheese	1	skunk1	Skunk #1	Descent	Parent	P3
+jack_herer	Jack Herer	1	haze	Haze	Descent	Parent	P4
+bubba_kush	Bubba Kush	1	og_kush	OG Kush	Descent	Earlier ancestor	Register only
+super_silver_haze	Super Silver Haze	1	haze	Haze	Descent	Earlier ancestor	Map route / P4
+super_silver_haze	Super Silver Haze	2	skunk1	Skunk #1	Descent	Earlier ancestor	P4
+super_silver_haze	Super Silver Haze	3	northern_lights	Northern Lights	Descent	Earlier ancestor	P4
+face_off_og	Face Off OG	1	og_kush	OG Kush	Descent	Parent	P6
+strawberry_cough	Strawberry Cough	1	haze	Haze	Descent	Parent	Register only
+granddaddy_purple	Granddaddy Purple	1	mendocino_purps	Mendocino Purps	Descent	Earlier ancestor	P5
+granddaddy_purple	Granddaddy Purple	2	skunk1	Skunk #1	Descent	Earlier ancestor	Register only
+granddaddy_purple	Granddaddy Purple	3	afghan_landraces	Afghan hashish plants	Descent	Earlier ancestor	Register only
+blue_dream	Blue Dream	1	blueberry	Blueberry	Descent	Parent	P5
+blue_dream	Blue Dream	2	haze	Haze	Descent	Parent	Map route / P5
+green_crack	Green Crack	1	skunk1	Skunk #1	Descent	Parent	Register only
+pineapple_express	Pineapple Express	1	trainwreck	Trainwreck	Descent	Parent	P5
+super_lemon_haze	Super Lemon Haze	1	super_silver_haze	Super Silver Haze	Descent	Parent	P4
+animal_cookies	Animal Cookies	1	gsc	Girl Scout Cookies	Descent	Parent	Register only
+tangie	Tangie	1	skunk1	Skunk #1	Descent	Parent	Register only
+gmo	GMO Cookies	1	chemdog	Chemdog	Descent	Parent	P6
+gmo	GMO Cookies	2	gsc	Girl Scout Cookies	Descent	Parent	P6
+animal_mints	Animal Mints	1	animal_cookies	Animal Cookies	Descent	Parent	Map route / P8
+tropicana_cookies	Tropicana Cookies	1	gsc	Girl Scout Cookies	Descent	Parent	P8
+tropicana_cookies	Tropicana Cookies	2	tangie	Tangie	Descent	Parent	P8
+purple_punch	Purple Punch	1	granddaddy_purple	Granddaddy Purple	Descent	Parent	P5
+dosidos	Do-Si-Dos	1	gsc	Girl Scout Cookies	Descent	Parent	P6
+dosidos	Do-Si-Dos	2	face_off_og	Face Off OG	Descent	Parent	P6
+wedding_cake	Wedding Cake	1	animal_mints	Animal Mints	Descent	Parent	Map route / P8
+wedding_cake	Wedding Cake	2	triangle_kush	Triangle Kush	Descent	Parent	P8
+mac	MAC	1	alien_cookies	Alien Cookies	Descent	Parent	Register only
+kush_mints	Kush Mints	1	animal_mints	Animal Mints	Descent	Parent	P8
+kush_mints	Kush Mints	2	bubba_kush	Bubba Kush	Descent	Parent	P8
+mimosa	Mimosa	1	purple_punch	Purple Punch	Descent	Parent	P5
+biscotti	Biscotti	1	gelato	Gelato	Descent	Parent	Register only
+runtz	Runtz	1	zkittlez	Zkittlez	Descent	Parent	P7
+runtz	Runtz	2	gelato	Gelato	Descent	Parent	Map route / P7
+super_boof	Super Boof	1	tropicana_cookies	Tropicana Cookies	Descent	Parent	P8
+jealousy	Jealousy	1	sherbert	Sherbert	Descent	Parent	P7
+jealousy	Jealousy	2	gelato	Gelato	Descent	Parent	P7
+animal_face	Animal Face	1	face_off_og	Face Off OG	Descent	Parent	Register only
+animal_face	Animal Face	2	animal_mints	Animal Mints	Descent	Parent	Register only
+cap_junky	Cap Junky	1	alien_cookies	Alien Cookies	Descent	Parent	P8
+cap_junky	Cap Junky	2	kush_mints	Kush Mints	Descent	Parent	P8
+permanent_marker	Permanent Marker	1	jealousy	Jealousy	Descent	Parent	P7
+permanent_marker	Permanent Marker	2	biscotti	Biscotti	Descent	Earlier ancestor	Register only
+harlequin	Harlequin	1	colombian_gold	Colombian Gold	Descent	Earlier ancestor	Register only
+harlequin	Harlequin	2	thai	Thai landrace	Descent	Earlier ancestor	Register only
+sour_tsunami	Sour Tsunami	1	sour_diesel	Sour Diesel	Descent	Parent	P9
+alien_cookies	Alien Cookies	1	gsc	Girl Scout Cookies	Descent	Parent	Register only
+fibrimon	Fibrimon	1	italian_hemp	Italian hemp	Descent	Earlier ancestor	Map route / P1
+kompolti	Kompolti	1	italian_hemp	Italian hemp	Descent	Earlier ancestor	Map route / P1
+felina	Félina	1	kompolti	Kompolti	Descent	Parent	P1
+felina	Félina	2	fibrimon	Fibrimon	Descent	Parent	P1
+dronabinol	Synthetic THC approved	1	thc	THC structure published	Influence	The identified compound becomes a medicine	Map route

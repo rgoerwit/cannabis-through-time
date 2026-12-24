@@ -1,0 +1,86 @@
+id	name	short_name	other_names	origin	maintained_as	sex_type	flowering	leaflets	cannabinoids	lead_terpene	uses	parents	ancestors	pedigree_basis	notes	sources
+haze	Haze			California							Flower		thai, colombian_gold, acapulco_gold	Disputed	The source calls the origin stories unconfirmed. Some accounts credit David Watson instead.	weedmaps_haze
+skunk1	Skunk #1	Skunk #1		California	Seed						Flower		afghan_landraces, colombian_gold, acapulco_gold	Breeder	The breeder’s account appears on the site of a firm that sells the seed. Accounts differ on the order of crosses.	sensi_skunk,cannaconnection_skunk,leafly_skunk1
+durban_poison	Durban Poison			South Africa							Flower		tropical_landraces	Seller	Placed in the 1970s by convention. Accounts of who brought the seed out disagree.	hightimes_durban
+northern_lights	Northern Lights	N. Lights		United States and Netherlands							Flower	afghan_landraces, thai		Disputed	Leafly gives the origin as rumor and the Dutch release as after 1985.	leafly_nl
+neville_haze	Neville’s Haze			Netherlands							Flower	haze, ?:NL #5 × Haze	northern_lights	Seller	Position in time is approximate.	weedmaps_haze
+chemdog	Chemdog			United States	Clone						Flower			Unknown	Parents unknown. The account comes from the grower through a seed seller.	alchimia_diesel
+sour_diesel	Sour Diesel			United States							Flower	chemdog, ?:Skunk or DNL		Disputed	Accounts agree on Chemdog and disagree about the pollen parent.	alchimia_diesel,leafly_sour
+og_kush	OG Kush			California							Flower	chemdog, ?:Kush hybrid	hindu_kush	Disputed	Chemdog appears in most accounts. The rest of the pedigree is contested.	alchimia_diesel,leafly_og
+gsc	Girl Scout Cookies	GSC	GSC	California							Flower	og_kush, durban_poison		Seller	Position in time is approximate.	leafly_gsc
+sherbert	Sherbert			California							Flower	gsc, ?:Pink Panties		Breeder	Position in time is approximate.	leafly_sherbert
+gelato	Gelato			Not stated							Flower	sherbert, gsc		Seller	Position in time is approximate.	leafly_gelato
+acdc	ACDC			United States					CBD 13%, THC 1%		Flower, Extract	cannatonic		Seller	Position in time is approximate.	leafly_acdc
+charlottes_web	Charlotte’s Web			Colorado							Extract	?:Drug type, ?:Hemp		Seller	The company page gives 2013 but not the breeders or parents. Find an independent source for both.	charlottesweb_site
+lowryder	Lowryder			Canada	Seed		Day-neutral				Flower		?:Mexican Rudy	Seller	Open a direct account. The breeder’s own history could not be loaded.	seedsman_lowryder
+finola	FINOLA			Finland	Seed			5			Seed		divergence	Record	Read the breeders’ 1996 paper for the date and parents. Laverty confirms its use as a hemp parent.	finola_site,laverty2019,upov2025
+acapulco_gold	Acapulco Gold	Mexican		Mexico	Seed				THC 18%, CBG 1%	Caryophyllene	Flower		tropical_landraces	Seller	Leafly lists it as Mexican with no breeder. Skunk #1 accounts name it as a parent.	leafly_acapulco_gold,sensi_skunk
+colombian_gold	Colombian Gold	Colombian		Colombia	Seed						Flower		tropical_landraces	Seller	Named in accounts of Skunk #1. Its own history was not found.	sensi_skunk,cannaconnection_skunk
+thai	Thai landrace	Thai		Thailand	Seed						Flower		tropical_landraces	Seller	Named in several pedigrees. No single source line is documented.	weedmaps_haze,leafly_blueberry
+hindu_kush	Hindu Kush			Afghanistan and Pakistan	Seed				THC 19%, CBG 1%	Limonene	Resin, Flower		afghan_landraces	Seller	Leafly lists OG Kush and Purple Kush as offspring. The name also travels without the plant.	leafly_hindu_kush
+maui_wowie	Maui Wowie		Maui Waui	Hawaii					THC 19%	Myrcene	Flower	?:Hawaiian, ?:Unknown		Seller	The second parent is unknown and the page gives no date.	leafly_maui_wowie
+blueberry	Blueberry			United States					THC 17%, CBG 1%	Myrcene	Flower		thai	Disputed	The description says Purple Thai × Thai. The pedigree box says Afghani and Thai.	leafly_blueberry
+big_bud	Big Bud			United States and Netherlands					THC 14%	Pinene	Flower		northern_lights, skunk1, afghan_landraces	Seller	The description names three ancestors and the box two. Kept off the chart: one survey source.	leafly_big_bud
+mendocino_purps	Mendocino Purps	Mendo Purps		California	Clone						Flower			Unknown	No parents given. BC Bud Depot later made a seed line.	leafly_mendocino_purps
+trainwreck	Trainwreck			Not stated					THC 17%, CBG 1%	Terpinolene	Flower		tropical_landraces, afghan_landraces	Seller	No breeder or date.	leafly_trainwreck
+uk_cheese	UK Cheese			United Kingdom	Clone				THC 20%, CBG 1%	Terpinolene	Flower	skunk1		Seller	A selection, so it has one source.	leafly_uk_cheese
+jack_herer	Jack Herer		JH	Netherlands					THC 18%, CBG 1%	Terpinolene	Flower	haze, ?:NL #5 × Shiva Skunk		Seller	Leafly credits Sensi. Sensi’s own page gives no parents.	leafly_jack_herer
+white_widow	White Widow			Netherlands					THC 15%, CBG 1%	Myrcene	Flower	?:Brazilian, ?:South Indian		Seller	Leafly credits the firm. No second source read.	leafly_white_widow
+bubba_kush	Bubba Kush			Not stated					THC 17%	Caryophyllene	Flower		og_kush	Disputed	One account has OG Kush pollinating an unknown New Orleans plant, supposedly Northern Lights.	leafly_bubba_kush
+super_silver_haze	Super Silver Haze	SSH		Netherlands					THC 21%, CBG 1%	Myrcene	Flower		haze, skunk1, northern_lights	Seller	Three ancestors, so more than one cross. The date is that of its first Cannabis Cup win.	leafly_super_silver_haze
+face_off_og	Face Off OG			California					THC 22%, CBG 1%	Myrcene	Flower	og_kush		Seller	A selection, so it has one source.	leafly_face_off_og
+triangle_kush	Triangle Kush	Triangle Kush		Not stated					THC 20%, CBG 1%	Myrcene	Flower			Unknown	Leafly gives no parents or date.	leafly_triangle_kush
+strawberry_cough	Strawberry Cough			Not stated					THC 19%, CBG 1%	Myrcene	Flower	haze, ?:Strawberry Fields		Disputed	Leafly calls its origins mysterious and the parents only “thought to be.”	leafly_strawberry_cough
+granddaddy_purple	Granddaddy Purple	GDP	GDP, Grand Daddy Purp	Not stated					THC 17%	Myrcene	Flower		mendocino_purps, skunk1, afghan_landraces	Disputed	Leafly says Estes popularized it. Others say Big Bud × Purple Urkle.	leafly_granddaddy_purple
+blue_dream	Blue Dream			Not stated					THC 21%	Myrcene	Flower	blueberry, haze		Seller	No breeder or date on the page read.	leafly_blue_dream
+green_crack	Green Crack		Green Crush, Mango Crack	Not stated					THC 17%, CBG 1%	Myrcene	Flower	skunk1, ?:Unknown		Seller	Also sold as Green Crush and Mango Crack.	leafly_green_crack
+pineapple_express	Pineapple Express			Not stated					THC 20%, CBG 1%	Myrcene	Flower	trainwreck, ?:Hawaiian		Seller	Made famous by a 2008 film, which does not date the plant.	leafly_pineapple_express
+super_lemon_haze	Super Lemon Haze		SLH	Netherlands					THC 19%, CBG 1%	Terpinolene	Flower	super_silver_haze, ?:Lemon Skunk		Seller	Leafly calls it a two-time Cannabis Cup winner without giving years.	leafly_super_lemon_haze
+animal_cookies	Animal Cookies	Animal Cookies		Not stated					THC 19%	Caryophyllene	Flower	gsc, ?:Fire OG		Seller	No breeder or date.	leafly_animal_cookies
+tangie	Tangie			Not stated					THC 17%, CBG 1%	Myrcene	Flower	skunk1, ?:California Orange		Seller	Described as a remake of a 1990s favorite. DNA Genetics sells it.	leafly_tangie,dna_catalog
+original_glue	Original Glue		GG4, Gorilla Glue	Not stated					THC 20%	Caryophyllene	Flower		?:Chem’s Sister, ?:Sour Dubb, ?:Chocolate Diesel	Breeder	Dated by two 2014 Cannabis Cup wins. Three ancestors named.	leafly_original_glue
+zkittlez	Zkittlez	Zkittlez	Z, The Original Z	Not stated					THC 20%, CBG 1%	Caryophyllene	Flower	?:Grape Ape, ?:Grapefruit		Disputed	The page calls the parents alleged and mentions a third, undisclosed plant.	leafly_zkittlez
+gmo	GMO Cookies		Garlic Cookies	Not stated					THC 28%	Caryophyllene	Flower	chemdog, gsc		Seller	Also sold as Garlic Cookies.	leafly_gmo_cookies
+animal_mints	Animal Mints			Not stated					THC 18%	Caryophyllene	Flower	animal_cookies, ?:SinMint		Seller	No breeder or date.	leafly_animal_mints
+tropicana_cookies	Tropicana Cookies	Tropicana		Not stated					THC 16%, CBG 1%	Caryophyllene	Flower	gsc, tangie		Seller	Credited to Harry Palms of Bloom Seed Co.	leafly_tropicana_cookies
+purple_punch	Purple Punch			Not stated					THC 18%	Caryophyllene	Flower	granddaddy_purple, ?:Larry OG		Seller	No breeder or date.	leafly_purple_punch
+blueberry_muffin	Blueberry Muffin			California	Seed				THC 20–28%		Flower	?:Razzleberry, ?:P.P.D.		Breeder	Dated by an Emerald Cup placing. The breeder’s page.	humboldt_seed
+dosidos	Do-Si-Dos			Not stated					THC 20%	Limonene	Flower	gsc, face_off_og		Seller	Dated by Leafly’s 2021 award.	leafly_do_si_dos
+wedding_cake	Wedding Cake			Not stated					THC 24%, CBG 1%	Caryophyllene	Flower	animal_mints, triangle_kush		Disputed	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
+mac	MAC		Miracle Alien Cookies	Not stated					THC 22%	Limonene	Flower	alien_cookies, ?:Starfighter × Colombian		Seller	The pedigree box leaves out the Colombian ancestor.	leafly_mac
+kush_mints	Kush Mints			Not stated					THC 28%, CBG 1%	Limonene	Flower	animal_mints, bubba_kush		Seller	Leafly’s credit. No second source read.	leafly_kush_mints
+mimosa	Mimosa			Not stated					THC 19%	Myrcene	Flower	purple_punch, ?:Clementine		Seller	Symbiotic Genetics released a refined version.	leafly_mimosa
+biscotti	Biscotti			Not stated					THC 20%	Caryophyllene	Flower	gelato, ?:Florida OG		Disputed	Another account gives Motorbreath × Gelato 41.	leafly_biscotti
+runtz	Runtz			Not stated					THC 21%	Caryophyllene	Flower	zkittlez, gelato		Seller	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
+ice_cream_cake	Ice Cream Cake			Not stated					THC 22%	Caryophyllene	Flower	wedding_cake, gelato		Seller	No breeder or date. Kept off the chart: one survey source.	leafly_ice_cream_cake
+super_boof	Super Boof		Blockberry	California					THC 26%	Myrcene	Flower	tropicana_cookies, ?:Black Cherry Punch		Seller	Leafly credits the breeder and gives the year.	leafly_super_boof
+cereal_milk	Cereal Milk			Not stated					THC 25%, CBG 1%	Caryophyllene	Flower	?:Y Life, ?:Snowman		Seller	Y Life is given as Cookies × Cherry Pie.	leafly_cereal_milk
+white_cbg	White CBG			Not stated	Seed				CBG 10%, THC 0%	Caryophyllene	Flower, Extract			Unknown	Sold by its breeder. No parents given.	leafly_white_cbg,oregoncbd_catalog
+thcv_lines	High-THCV lines			Not stated	Seed						Flower, Extract			Unknown	A breeder’s claim. No year or named parents.	phylos_thcv
+jealousy	Jealousy			Not stated					THC 25%	Caryophyllene	Flower	sherbert, gelato		Seller	Dated by Leafly’s 2022 award.	leafly_jealousy
+animal_face	Animal Face			Not stated					THC 30%	Myrcene	Flower	face_off_og, animal_mints		Seller	Dated by a 2022 Emerald Cup win.	leafly_animal_face
+cap_junky	Cap Junky		Miracle Mints	Not stated	Clone						Flower	alien_cookies, kush_mints		Seller	Clones were on sale in 2021. No THC average on the page, so the type rests on the store menus.	leafly_cap_junky,blackbear_menu,mnthc_menu
+permanent_marker	Permanent Marker			Not stated					THC 25%	Myrcene	Flower	jealousy, ?:Biscotti × Sherb	biscotti	Seller	The pedigree box leaves out the Sherb step.	leafly_permanent_marker
+zoap	Zoap			California					THC 21%	Caryophyllene	Flower	?:Rainbow Sherbet, ?:Pink Guava		Disputed	The page gives a second, different history. Kept off the chart: one survey source.	leafly_zoap
+cannatonic	Cannatonic			Not stated					CBD 9%, THC 4%	Myrcene	Flower, Extract	?:MK Ultra, ?:G13 Haze		Seller	No breeder or date on the page read.	leafly_cannatonic
+harlequin	Harlequin			Not stated					CBD 9%, THC 5%	Myrcene	Flower, Extract		colombian_gold, thai	Seller	Colombian Gold, Nepali, Thai and Swiss plants are named. The box shows two.	leafly_harlequin
+sour_tsunami	Sour Tsunami			California					CBD 13%, THC 1%	Myrcene	Flower, Extract	sour_diesel, ?:NYC Diesel		Seller	Leafly credits the breeder. No year.	leafly_sour_tsunami
+alien_cookies	Alien Cookies			Not stated					THC 25%, CBG 1%	Limonene	Flower	gsc, ?:Alien Dawg		Seller	No date.	leafly_alien_cookies
+italian_hemp	Italian hemp	Italian		Northern Italy	Seed						Fiber			Unknown	A landrace, older than the date used to place it.	demeijer1995
+kentucky_hemp	Kentucky hemp			United States	Seed						Fiber		?:Chinese landraces	Record	The survey cites Dewey’s reports of 1913 and 1927. The first selection was Minnesota No. 8.	demeijer1995
+fibrimon	Fibrimon			Germany	Seed	Monoecious					Fiber		italian_hemp, ?:Central Russian, ?:Turkish	Record	Bred at the Max Planck Institute in Hamburg.	demeijer1995
+kompolti	Kompolti			Hungary	Seed	Dioecious					Fiber, Rope		italian_hemp	Record	Registered in 1954. Selected by way of Fleischmann hemp.	demeijer1995
+felina	Félina		Félina 32, Félina 34	France	Seed	Monoecious					Fiber, Seed	kompolti, fibrimon		Record	Pedigree given for Félina 34, crossed back to Fibrimon 24. Félina 32 is assumed to be the same family.	demeijer1995,hempit_site
+ak47	AK-47			Not stated					THC 19%	Myrcene	Flower		?:Colombian, ?:Mexican, ?:Thai, ?:Afghan	Seller	Kept off the chart. Its family is already shown.	leafly_ak_47
+master_kush	Master Kush			Netherlands					THC 17%, CBG 1%	Myrcene	Flower		hindu_kush	Seller	Kept off the chart. Its family is already shown.	leafly_master_kush
+headband	Headband			Not stated					THC 20%, CBG 1%	Caryophyllene	Flower	og_kush, sour_diesel		Seller	Kept off the chart. Its family is already shown.	leafly_headband
+amnesia_haze	Amnesia Haze			Not stated					THC 19%, CBG 1%	Myrcene	Flower		haze, afghan_landraces	Disputed	Kept off the chart. Its family is already shown.	leafly_amnesia_haze
+super_skunk	Super Skunk			Not stated					THC 16%, CBG 1%	Caryophyllene	Flower	skunk1, afghan_landraces		Seller	Kept off the chart. Its family is already shown.	leafly_super_skunk
+lemon_skunk	Lemon Skunk			Not stated					THC 19%, CBG 1%	Caryophyllene	Flower	skunk1		Seller	Kept off the chart. Its family is already shown.	leafly_lemon_skunk
+grape_ape	Grape Ape			Not stated					THC 18%	Myrcene	Flower		mendocino_purps, skunk1, afghan_landraces	Seller	Kept off the chart. Its family is already shown.	leafly_grape_ape
+triangle_mints	Triangle Mints			Not stated					THC 27%, CBG 2%	Caryophyllene	Flower	triangle_kush, animal_mints		Seller	Kept off the chart. Its family is already shown.	leafly_triangle_mints
+donny_burger	Donny Burger			Not stated					THC 27%	Caryophyllene	Flower	gmo, ?:Han-Solo Burger		Seller	Kept off the chart. Its family is already shown.	leafly_donny_burger
+white_truffle	White Truffle			Michigan					THC 24%	Caryophyllene	Flower	?:Gorilla Butter		Seller	Kept off the chart. Its family is already shown.	leafly_white_truffle
+south_asian	South Asian ganja and charas plants	South Asian		India and Nepal	Seed						Flower, Resin		divergence	Genotype	The custom is older than the text. Landraces collected in the 1970s–1990s had THC to CBD ratios of 7 or more.	oshaughnessy,mcpartland_small2020
+tropical_landraces	Tropical landraces	tropical		Southeast Asia, Africa and the Americas	Seed						Flower		south_asian	Genotype	Arrival dates differ by region and are not settled here.	mcpartland2018,mcpartland_small2020
+afghan_landraces	Afghan hashish plants	Afghan		Afghanistan and neighbors	Seed						Resin			Unknown	Vavilov and Bukinich described them. The plants are older. THC to CBD ratios fell below 7.	mcpartland_small2020,mcpartland2018

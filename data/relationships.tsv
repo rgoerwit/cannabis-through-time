@@ -24,11 +24,8 @@ divergence	finola	Descent	Strong	Ancestor	1	A modern oilseed member of the hemp 
 south_asian	tropical_landraces	Descent	Strong	Ancestor	1	South Asian heritage of tropical landraces	verified	Direct statement of both reviews.	mcpartland2018,mcpartland_small2020
 south_asian	ihdc	Influence			1	Ganja, charas and bhang are the subject of the inquiry	verified	The report’s stated subject.	ihdc1894
 afghan_landraces	skunk1	Descent	Reported	Ancestor	1	Compact habit and early flowering	reported	The breeder’s account and two trade accounts agree on Afghan ancestry.	sensi_skunk,cannaconnection_skunk
-tropical_landraces	skunk1	Descent	Reported	Ancestor	2	Colombian and Mexican parents	reported	Accounts agree on Colombian Gold and Acapulco Gold, not on the order of crosses.	sensi_skunk,cannaconnection_skunk
-tropical_landraces	haze	Descent	Disputed	Ancestor	1	Mexican, Colombian and Thai plants	reported	The source calls the story unconfirmed.	weedmaps_haze
 tropical_landraces	durban_poison	Descent	Reported	Ancestor	1	A South African landrace line	reported	The trade account names Durban. Another gives an Amsterdam source for the seed.	hightimes_durban
 afghan_landraces	northern_lights	Descent	Disputed	Parent	1	Afghan parent	reported	Listed without a named informant.	leafly_nl
-tropical_landraces	northern_lights	Descent	Disputed	Parent	2	Thai parent	reported	Listed without a named informant.	leafly_nl
 haze	neville_haze	Descent	Reported	Parent	1	Haze used as a parent twice	reported	One trade account.	weedmaps_haze
 northern_lights	neville_haze	Descent	Reported	Ancestor	2	Northern Lights #5, one generation back	reported	One trade account.	weedmaps_haze
 chemdog	sour_diesel	Descent	Reported	Parent	1	Seed parent	reported	Every account read names Chemdog.	alchimia_diesel,leafly_sour
@@ -40,3 +37,72 @@ sherbert	gelato	Descent	Reported	Parent	1	One parent	reported	Listed without a n
 gsc	gelato	Descent	Reported	Parent	2	The Thin Mint form	reported	The page’s own pedigree box omits this parent.	leafly_gelato
 mexico_ban	tax_act	Influence			1	Mexican ideas and policy shape the US debate	draft	Read Campos on how far this holds. Mexican influence and Mexican immigration are separate arguments.	campos2012
 us_law	us_hemp_amended	Influence			1	The amendment rewrites the 2018 definition	verified	The amending section strikes and replaces the 2018 text.	usc_1639o,crs2026
+thai	haze	Descent	Disputed	Ancestor	1	Earlier ancestor	reported	The source calls the origin stories unconfirmed. Some accounts credit David Watson instead.	weedmaps_haze
+colombian_gold	haze	Descent	Disputed	Ancestor	2	Earlier ancestor	reported	The source calls the origin stories unconfirmed. Some accounts credit David Watson instead.	weedmaps_haze
+acapulco_gold	haze	Descent	Disputed	Ancestor	3	Earlier ancestor	reported	The source calls the origin stories unconfirmed. Some accounts credit David Watson instead.	weedmaps_haze
+colombian_gold	skunk1	Descent	Reported	Ancestor	2	Earlier ancestor	reported	The breeder’s account appears on the site of a firm that sells the seed. Accounts differ on the order of crosses.	sensi_skunk,cannaconnection_skunk
+acapulco_gold	skunk1	Descent	Reported	Ancestor	3	Earlier ancestor	reported	The breeder’s account appears on the site of a firm that sells the seed. Accounts differ on the order of crosses.	sensi_skunk,cannaconnection_skunk
+thai	northern_lights	Descent	Disputed	Parent	2	Parent	reported	Leafly gives the origin as rumor and the Dutch release as after 1985.	leafly_nl
+hindu_kush	og_kush	Descent	Disputed	Ancestor	2	Earlier ancestor	reported	Chemdog appears in most accounts. The rest of the pedigree is contested.	leafly_hindu_kush
+cannatonic	acdc	Descent	Reported	Parent	1	Parent	reported	Position in time is approximate.	leafly_acdc
+tropical_landraces	acapulco_gold	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Leafly lists it as Mexican with no breeder. Skunk #1 accounts name it as a parent.	leafly_acapulco_gold,sensi_skunk
+tropical_landraces	colombian_gold	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Named in accounts of Skunk #1. Its own history was not found.	sensi_skunk,cannaconnection_skunk
+tropical_landraces	thai	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Named in several pedigrees. No single source line is documented.	weedmaps_haze,leafly_blueberry
+afghan_landraces	hindu_kush	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Leafly lists OG Kush and Purple Kush as offspring. The name also travels without the plant.	leafly_hindu_kush
+thai	blueberry	Descent	Disputed	Ancestor	1	Earlier ancestor	reported	The description says Purple Thai × Thai. The pedigree box says Afghani and Thai.	leafly_blueberry
+tropical_landraces	trainwreck	Descent	Reported	Ancestor	1	Earlier ancestor	reported	No breeder or date.	leafly_trainwreck
+afghan_landraces	trainwreck	Descent	Reported	Ancestor	2	Earlier ancestor	reported	No breeder or date.	leafly_trainwreck
+skunk1	uk_cheese	Descent	Reported	Parent	1	Parent	reported	A selection, so it has one source.	leafly_uk_cheese
+haze	jack_herer	Descent	Reported	Parent	1	Parent	reported	Leafly credits Sensi. Sensi’s own page gives no parents.	leafly_jack_herer
+og_kush	bubba_kush	Descent	Disputed	Ancestor	1	Earlier ancestor	reported	One account has OG Kush pollinating an unknown New Orleans plant, supposedly Northern Lights.	leafly_bubba_kush
+haze	super_silver_haze	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Three ancestors, so more than one cross. The date is that of its first Cannabis Cup win.	leafly_super_silver_haze
+skunk1	super_silver_haze	Descent	Reported	Ancestor	2	Earlier ancestor	reported	Three ancestors, so more than one cross. The date is that of its first Cannabis Cup win.	leafly_super_silver_haze
+northern_lights	super_silver_haze	Descent	Reported	Ancestor	3	Earlier ancestor	reported	Three ancestors, so more than one cross. The date is that of its first Cannabis Cup win.	leafly_super_silver_haze
+og_kush	face_off_og	Descent	Reported	Parent	1	Parent	reported	A selection, so it has one source.	leafly_face_off_og
+haze	strawberry_cough	Descent	Disputed	Parent	1	Parent	reported	Leafly calls its origins mysterious and the parents only “thought to be.”	leafly_strawberry_cough
+mendocino_purps	granddaddy_purple	Descent	Disputed	Ancestor	1	Earlier ancestor	reported	Leafly says Estes popularized it. Others say Big Bud × Purple Urkle.	leafly_granddaddy_purple
+skunk1	granddaddy_purple	Descent	Disputed	Ancestor	2	Earlier ancestor	reported	Leafly says Estes popularized it. Others say Big Bud × Purple Urkle.	leafly_granddaddy_purple
+afghan_landraces	granddaddy_purple	Descent	Disputed	Ancestor	3	Earlier ancestor	reported	Leafly says Estes popularized it. Others say Big Bud × Purple Urkle.	leafly_granddaddy_purple
+blueberry	blue_dream	Descent	Reported	Parent	1	Parent	reported	No breeder or date on the page read.	leafly_blue_dream
+haze	blue_dream	Descent	Reported	Parent	2	Parent	reported	No breeder or date on the page read.	leafly_blue_dream
+skunk1	green_crack	Descent	Reported	Parent	1	Parent	reported	Also sold as Green Crush and Mango Crack.	leafly_green_crack
+trainwreck	pineapple_express	Descent	Reported	Parent	1	Parent	reported	Made famous by a 2008 film, which does not date the plant.	leafly_pineapple_express
+super_silver_haze	super_lemon_haze	Descent	Reported	Parent	1	Parent	reported	Leafly calls it a two-time Cannabis Cup winner without giving years.	leafly_super_lemon_haze
+gsc	animal_cookies	Descent	Reported	Parent	1	Parent	reported	No breeder or date.	leafly_animal_cookies
+skunk1	tangie	Descent	Reported	Parent	1	Parent	reported	Described as a remake of a 1990s favorite. DNA Genetics sells it.	leafly_tangie,dna_catalog
+chemdog	gmo	Descent	Reported	Parent	1	Parent	reported	Also sold as Garlic Cookies.	leafly_gmo_cookies
+gsc	gmo	Descent	Reported	Parent	2	Parent	reported	Also sold as Garlic Cookies.	leafly_gmo_cookies
+animal_cookies	animal_mints	Descent	Reported	Parent	1	Parent	reported	No breeder or date.	leafly_animal_mints
+gsc	tropicana_cookies	Descent	Reported	Parent	1	Parent	reported	Credited to Harry Palms of Bloom Seed Co.	leafly_tropicana_cookies
+tangie	tropicana_cookies	Descent	Reported	Parent	2	Parent	reported	Credited to Harry Palms of Bloom Seed Co.	leafly_tropicana_cookies
+granddaddy_purple	purple_punch	Descent	Reported	Parent	1	Parent	reported	No breeder or date.	leafly_purple_punch
+gsc	dosidos	Descent	Reported	Parent	1	Parent	reported	Dated by Leafly’s 2021 award.	leafly_do_si_dos
+face_off_og	dosidos	Descent	Reported	Parent	2	Parent	reported	Dated by Leafly’s 2021 award.	leafly_do_si_dos
+animal_mints	wedding_cake	Descent	Disputed	Parent	1	Parent	reported	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
+triangle_kush	wedding_cake	Descent	Disputed	Parent	2	Parent	reported	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
+alien_cookies	mac	Descent	Reported	Parent	1	Parent	reported	The pedigree box leaves out the Colombian ancestor.	leafly_mac
+animal_mints	kush_mints	Descent	Reported	Parent	1	Parent	reported	Leafly credits Mr. Nice Seeds. Check, since the parents come from Seed Junky’s line.	leafly_kush_mints
+bubba_kush	kush_mints	Descent	Reported	Parent	2	Parent	reported	Leafly credits Mr. Nice Seeds. Check, since the parents come from Seed Junky’s line.	leafly_kush_mints
+purple_punch	mimosa	Descent	Reported	Parent	1	Parent	reported	Symbiotic Genetics released a refined version.	leafly_mimosa
+gelato	biscotti	Descent	Disputed	Parent	1	Parent	reported	Another account gives Motorbreath × Gelato 41.	leafly_biscotti
+zkittlez	runtz	Descent	Reported	Parent	1	Parent	reported	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
+gelato	runtz	Descent	Reported	Parent	2	Parent	reported	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
+tropicana_cookies	super_boof	Descent	Reported	Parent	1	Parent	reported	Leafly credits the breeder and gives the year.	leafly_super_boof
+sherbert	jealousy	Descent	Reported	Parent	1	Parent	reported	Dated by Leafly’s 2022 award.	leafly_jealousy
+gelato	jealousy	Descent	Reported	Parent	2	Parent	reported	Dated by Leafly’s 2022 award.	leafly_jealousy
+face_off_og	animal_face	Descent	Reported	Parent	1	Parent	reported	Dated by a 2022 Emerald Cup win.	leafly_animal_face
+animal_mints	animal_face	Descent	Reported	Parent	2	Parent	reported	Dated by a 2022 Emerald Cup win.	leafly_animal_face
+alien_cookies	cap_junky	Descent	Reported	Parent	1	Parent	reported	Clones were on sale in 2021. No THC average on the page, so the type rests on the store menus.	leafly_cap_junky,blackbear_menu,mnthc_menu
+kush_mints	cap_junky	Descent	Reported	Parent	2	Parent	reported	Clones were on sale in 2021. No THC average on the page, so the type rests on the store menus.	leafly_cap_junky,blackbear_menu,mnthc_menu
+jealousy	permanent_marker	Descent	Reported	Parent	1	Parent	reported	The pedigree box leaves out the Sherb step.	leafly_permanent_marker
+biscotti	permanent_marker	Descent	Reported	Ancestor	2	Earlier ancestor	reported	The pedigree box leaves out the Sherb step.	leafly_permanent_marker
+colombian_gold	harlequin	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Colombian Gold, Nepali, Thai and Swiss plants are named. The box shows two.	leafly_harlequin
+thai	harlequin	Descent	Reported	Ancestor	2	Earlier ancestor	reported	Colombian Gold, Nepali, Thai and Swiss plants are named. The box shows two.	leafly_harlequin
+sour_diesel	sour_tsunami	Descent	Reported	Parent	1	Parent	reported	Leafly credits the breeder. No year.	leafly_sour_tsunami
+gsc	alien_cookies	Descent	Reported	Parent	1	Parent	reported	No date.	leafly_alien_cookies
+italian_hemp	fibrimon	Descent	Strong	Ancestor	1	Earlier ancestor	verified	Bred at the Max Planck Institute in Hamburg.	demeijer1995
+italian_hemp	kompolti	Descent	Strong	Ancestor	1	Earlier ancestor	verified	Registered in 1954. Selected by way of Fleischmann hemp.	demeijer1995
+kompolti	felina	Descent	Strong	Parent	1	Parent	verified	Pedigree given for Félina 34, crossed back to Fibrimon 24. Félina 32 is assumed to be the same family.	demeijer1995,hempit_site
+fibrimon	felina	Descent	Strong	Parent	2	Parent	verified	Pedigree given for Félina 34, crossed back to Fibrimon 24. Félina 32 is assumed to be the same family.	demeijer1995,hempit_site
+thc	dronabinol	Influence			1	The identified compound becomes a medicine	draft	Dronabinol is the drug name for THC. The label gives the compound, and the 1964 paper its structure.	marinol2017,gaoni1964
+strain_names	label_test	Parallel			2	Store words and genetics part ways	verified	Two studies with different samples and markers. Both find store categories a poor guide to genetics.	schwabe2019,watts2021

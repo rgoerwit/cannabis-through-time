@@ -44,9 +44,16 @@ CITABLE_TIERS = {'1', '2', '3'}
 BACKGROUND_TIER = '5'
 DECISIONS = {'Queue', 'Verify', 'Promoted', 'Register', 'Reject'}
 REVIEW_DECISIONS = {'Lineage', 'Archive'}
+# Why a named plant earned its place. See docs/architecture.md, Decide what earns a place.
+REASONS = {'Leading', 'Ancestor', 'Trait', 'Use'}
+# How the parents are known, and the strength of line each basis can support.
+PEDIGREE_BASES = {'Genotype', 'Record', 'Breeder', 'Seller', 'Disputed', 'Unknown'}
+BASIS_STRENGTHS = {'Genotype': {'Strong'}, 'Record': {'Strong'}, 'Breeder': {'Reported', 'Disputed'},
+                   'Seller': {'Reported', 'Disputed'}, 'Disputed': {'Reported', 'Disputed'}, 'Unknown': set()}
+SIGNALS = {'Orders', 'Award', 'Store menu', 'Seed catalog', 'Official list'}
 SCORE_WEIGHTS = {'explains': 3, 'gap': 2, 'evidence': 2, 'prominence': 1}
 # Documentation that ships with the project. Everything else in docs/ is background.
-GUIDES = {'architecture.md', 'botany-guide.md', 'data-dictionary.md', 'macos-shell.md',
+GUIDES = {'architecture.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'macos-shell.md',
           'reconstruction.md', 'research-intake.md'}
 
 
@@ -86,15 +93,28 @@ def split(value):
 
 
 def parse_sequence(value):
-    """Turn 'a > b:Label, c > d' into columns of (id, printed label) pairs."""
+    """Turn 'a > b:Label, +c > d' into columns of (id, printed label) pairs.
+
+    A leading + marks a plant that joins at that step, so nothing before it is its parent.
+    """
     columns = []
     for column in value.split('>'):
         items = []
         for item in split(column):
-            entry, _, label = item.partition(':')
+            entry, _, label = item.lstrip('+').partition(':')
             items.append((entry.strip(), label.strip()))
         columns.append(items)
     return columns
+
+
+def joining(value):
+    """For each step of a sequence, the positions of plants that join there."""
+    return [{i for i, item in enumerate(split(column)) if item.startswith('+')} for column in value.split('>')]
+
+
+def named_plants(value):
+    """Split a parents or ancestors field into (id, printed name). The id is ? for a plant with no row."""
+    return [(item, '') if not item.startswith('?:') else (UNLISTED, item[2:]) for item in split(value)]
 
 
 def mark(link):
@@ -136,6 +156,8 @@ class Content:
         self.candidates = keyed(table('candidates'), 'id', 'candidates.tsv')
         self.adjacent = keyed(table('adjacent-topic-review'), 'id', 'adjacent-topic-review.tsv')
         self.evidence_review = table('evidence-review')
+        self.cultivars = keyed(table('cultivars'), 'id', 'cultivars.tsv')
+        self.market = table('market-snapshot')
         self.links = {}
         self._check_sources()
         self._check_types()
@@ -146,6 +168,9 @@ class Content:
         self._check_panels()
         self._check_adjacent()
         self._check_candidates()
+        self._check_market()
+        self._check_cultivars()
+        self._check_reasons()
 
     def _cited(self, row, label):
         ids = split(row['sources'])
@@ -222,6 +247,8 @@ class Content:
             require(not row['chem_type'] or row['chem_type'] in self.main_types(), f'{label}: unknown chem_type')
             require(row['box'] != 'Cultivar' or row['breeder'], f'{label}: name the breeder, or say Unknown or Disputed')
             require(not row['lineage'] or row['lineage'] in self.panels, f'{label}: unknown lineage card')
+            require(not row['reason'] or row['reason'] in REASONS, f'{label}: reason must be one of {sorted(REASONS)}')
+            require(row['box'] != 'Cultivar' or row['reason'], f'{label}: say why this cultivar earns a place')
             try:
                 self.band_index(int(row['year']))
             except ValueError:
@@ -294,16 +321,17 @@ class Content:
         """Yield (panel, source, target) for each neighboring pair on a lineage card."""
         for row in self.panel_rows:
             columns = parse_sequence(row['sequence'])
-            for left, right in zip(columns, columns[1:]):
+            joins = joining(row['sequence'])
+            for n, (left, right) in enumerate(zip(columns, columns[1:])):
                 for source, _ in left:
-                    for target, _ in right:
-                        if source != UNLISTED:
+                    for i, (target, _) in enumerate(right):
+                        if source != UNLISTED and i not in joins[n+1]:
                             yield row['panel'], source, target
 
     def is_cross(self, column, target):
         """Two boxes that are the two parents of the next one. An unlisted plant counts as a parent."""
         return len(column) == 2 and all(
-            source == UNLISTED or self.links[source, target]['role'] == 'Parent' for source, _ in column)
+            source == UNLISTED or self.links.get((source, target), {}).get('role') == 'Parent' for source, _ in column)
 
     def drawn_links(self):
         pairs = {(row['source_id'], row['target_id']) for row in self.connectors}
@@ -365,6 +393,98 @@ class Content:
             if row['box'] == 'Related' and row['placement'] != 'Register':
                 require(self.adjacent.get(key, {}).get('decision') == 'Lineage',
                         f'entry {key}: a related organism or compound needs an approved adjacent-topic review')
+
+    def _check_market(self):
+        for n, row in enumerate(self.market, 2):
+            label = f'market-snapshot.tsv:{n}'
+            self._cited({'sources': row['source']}, label)
+            require(row['observed_on'] and row['name'], f'{label}: needs a date and a name')
+            require(row['signal'] in SIGNALS, f'{label}: signal must be one of {sorted(SIGNALS)}')
+            require(not row['cultivar_id'] or row['cultivar_id'] in self.cultivars, f'{label}: unknown cultivar_id')
+            require(row['match'] in ({'Same name', 'Descendant'} if row['cultivar_id'] else {''}),
+                    f'{label}: match is Same name or Descendant, and needs a cultivar_id')
+
+    def _check_cultivars(self):
+        """The roster and the descent lines must tell the same story."""
+        for key, row in self.entries.items():
+            require(row['box'] != 'Cultivar' or key in self.cultivars, f'entry {key}: a cultivar needs a row in cultivars.tsv')
+        for key, row in self.cultivars.items():
+            label = f'cultivar {key}'
+            require(self._cited(row, label), f'{label}: needs at least one source')
+            require(row['pedigree_basis'] in PEDIGREE_BASES, f'{label}: pedigree_basis must be one of {sorted(PEDIGREE_BASES)}')
+            parents, ancestors = named_plants(row['parents']), named_plants(row['ancestors'])
+            require(len(parents) <= 2, f'{label}: a cross has two parents. Put older sources in ancestors.')
+            require(bool(parents or ancestors) or row['pedigree_basis'] == 'Unknown',
+                    f'{label}: with no parents or ancestors, pedigree_basis is Unknown')
+            for role, plants in (('Parent', parents), ('Ancestor', ancestors)):
+                for plant, _ in plants:
+                    if plant == UNLISTED:
+                        continue
+                    require(plant in self.cultivars or plant in self.entries, f'{label}: unknown plant {plant}. Use ?:Name.')
+                    if key not in self.entries or plant not in self.entries:
+                        continue
+                    link = self.links.get((plant, key), {})
+                    require(link.get('role') == role or link.get('status') == 'draft',
+                            f'{label}: relationships.tsv does not have {plant} as {role}')
+                    require(link['strength'] in BASIS_STRENGTHS[row['pedigree_basis']] or link['status'] == 'draft',
+                            f"{label}: a {row['pedigree_basis']} pedigree cannot support a {link['strength']} line")
+            named = {plant for plant, _ in parents + ancestors}
+            for (source, target), link in self.links.items():
+                require(target != key or link['type'] != 'Descent' or source in named,
+                        f'{label}: relationships.tsv has {source}, but the roster does not')
+
+    def on_sale(self):
+        """Roster plants found under their own name in a store, seed catalog or sales ranking."""
+        return {row['cultivar_id'] for row in self.market if row['match'] == 'Same name' and row['signal'] != 'Award'}
+
+    def descendants(self, key):
+        """Everything downstream in the roster, however many steps away."""
+        children = defaultdict(set)
+        for child, row in self.cultivars.items():
+            for plant, _ in named_plants(row['parents']) + named_plants(row['ancestors']):
+                children[plant].add(child)
+        found, waiting = set(), [key]
+        while waiting:
+            for child in children[waiting.pop()] - found:
+                found.add(child)
+                waiting.append(child)
+        return found
+
+    def _check_reasons(self):
+        """Leading and Ancestor can be tested. Trait and Use are judgments, explained in the summary."""
+        signals = defaultdict(set)
+        ranked = {row['cultivar_id'] for row in self.market if row['signal'] in {'Orders', 'Award'}}
+        for row in self.market:
+            signals[row['cultivar_id']].add(row['source'])
+        for key, row in self.entries.items():
+            if row['placement'] == 'Register':
+                continue
+            if row['reason'] == 'Leading':
+                require(key in ranked or len(signals[key]) >= 2,
+                        f'entry {key}: Leading needs a sales ranking, a major award, or two stores or catalogs in market-snapshot.tsv')
+            elif row['reason'] == 'Ancestor':
+                below = self.descendants(key)
+                require(below & signals.keys() or len(below & self.drawn_entries()) >= 2,
+                        f'entry {key}: Ancestor needs a descendant in market-snapshot.tsv, or two on the poster')
+
+    def uncharted_names(self):
+        """Names in two or more survey sources that match no charted plant."""
+        seen = defaultdict(set)
+        for row in self.market:
+            if row['cultivar_id'] not in self.entries:
+                seen[row['name']].add(row['source'])
+        return sorted(((len(where), name) for name, where in seen.items() if len(where) > 1), reverse=True)
+
+    def missing_ancestors(self):
+        """Plants that two or more pedigrees name but the poster lacks."""
+        named = defaultdict(set)
+        for key, row in self.cultivars.items():
+            for plant, name in named_plants(row['parents']) + named_plants(row['ancestors']):
+                if plant == UNLISTED and name != 'Unknown':
+                    named[name].add(key)
+                elif plant != UNLISTED and plant not in self.entries:
+                    named[self.cultivars[plant]['name']].add(key)
+        return sorted(((len(keys), name, sorted(keys)) for name, keys in named.items() if len(keys) > 1), reverse=True)
 
     def _check_candidates(self):
         for key, row in self.candidates.items():

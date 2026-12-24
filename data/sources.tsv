@@ -58,3 +58,97 @@ charlottesweb_site	4	Seller	Charlotte’s Web, About us	https://www.charlotteswe
 finola_site	4	Seller	FINOLA company site	https://finola.fi/	Partial	2026-12-23	Oilseed hemp. Company dates from 1995.
 seedsman_lowryder	4	Seed seller	Seedsman, The origins of Lowryder	https://blog.seedsman.com/the-origins-of-lowryder-cannabis-strain/	Secondary	2026-12-23	Known from a search summary only.
 usc_1639o	1	Statute	7 U.S.C. § 1639o, definition of hemp, with the 2025 amendment note	https://www.law.cornell.edu/uscode/text/7/1639o	Partial	2026-12-23	Shows the 2018 text and the wording substituted by Pub. L. 119-37, § 781.
+demeijer1995	1	Breeder survey	de Meijer 1995, Fibre hemp cultivars: a survey of origin, ancestry, availability and brief agronomic characteristics	https://bibliography.maps.org/resources/download/17714	Partial	2026-12-23	Pedigrees from breeding institutes, read through the Italian section.
+upov2025	1	Test guideline	UPOV TG/276/2, Hemp, Cannabis, test guidelines (August 2025)	https://www.upov.int/edocs/tgdocs/en/tg276.pdf	Partial	2026-12-23	Grouping characteristics and example varieties read. Basis for the fields in cultivars.tsv.
+sawler2015	1	Peer-reviewed study	Sawler et al. 2015, The genetic structure of marijuana and hemp	https://doi.org/10.1371/journal.pone.0133292	Partial	2026-12-23	81 marijuana and 43 hemp samples.
+schwabe2019	1	Peer-reviewed study	Schwabe & McGlaughlin 2019, Genetic tools weed out misconceptions of strain reliability in Cannabis sativa	https://doi.org/10.1186/s42238-019-0001-1	Abstract	2026-12-23	30 strains from dispensaries in three states.
+leckie2024	1	Peer-reviewed study	Leckie et al. 2024, Loss of daylength sensitivity by splice site mutation in Cannabis pseudo-response regulator	https://doi.org/10.1111/tpj.16726	Abstract	2026-12-23	Authors work for Aurora Cannabis.
+nass2026	1	Official statistics	USDA NASS, National Hemp Report, released April 16, 2026	https://release.nass.usda.gov/reports/hempan26.txt	Partial	2026-12-23	2025 figures. State tables not read.
+canada_cultivars2026	1	Official list	Health Canada, List of approved cultivars for the 2026 growing season	https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/producing-selling-hemp/commercial-licence/list-approved-cultivars-cannabis-sativa.html	Full	2026-12-23	The count of 96 is ours, from the table.
+eu_hemp	2	Official summary	European Commission, Hemp	https://agriculture.ec.europa.eu/farming/crop-productions-and-plant-based-products/hemp_en	Full	2026-12-23	Area and output for 2015 and 2022.
+nasem2017	2	Expert review	National Academies 2017, The health effects of cannabis and cannabinoids: chapter highlights	https://nap.nationalacademies.org/resource/24625/Cannabis_chapter_highlights.pdf	Full	2026-12-23	Highlights only. The full report grades the evidence.
+marinol2017	1	Drug label	FDA label for Marinol (dronabinol), 2017	https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/018651s029lbl.pdf	Partial	2026-12-23	Indications and initial approval year read.
+mn_ocm2026	1	Official report	Minnesota Office of Cannabis Management 2026, Medical cannabis use patterns, August 2022 to September 2025	https://mn.gov/ocm/assets/OCMProductUseReport_tcm1202-766976.pdf	Partial	2026-12-23	Products, forms and qualifying conditions read.
+bedrocan_site	4	Company site	Bedrocan, products and history in Germany	https://bedrocan.com/bedrocan-cannabis-has-been-available-in-germany-for-almost-20-years/	Partial	2026-12-23	Product table read at bedrocan.com/cannabis-products/cannabis-flowers.
+manitoba_harvest	4	Company site	Manitoba Harvest, Our story	https://manitobaharvest.com/pages/our-story	Partial	2026-12-23	Names no hemp variety.
+hempit_site	4	Seed catalog	Hemp-it, Semences	https://www.hemp-it.coop/semences/	Partial	2026-12-23	French cooperative. Varieties listed by use.
+leafly_top2026	4	Sales ranking	Leafly, The best-selling weed strains of 2026	https://www.leafly.com/news/strains-products/best-selling-weed-strains	Partial	2026-12-23	Ranks strains by orders that include them, January 1 to December 4, 2026, in 24 adult-use markets. Leafly customers only.
+blackbear_menu	4	Store menu	Black Bear Owatonna, recreational and medical menus	https://blackbearowatonna.dispensary.shop/rec/menu	Partial	2026-12-23	Flower, prerolls and part of the vape list, December 2026.
+mnthc_menu	4	Store menu	MN THC Co. Lakeville menu	https://shop.mnthc.co/lakeville/?order=brand	Partial	2026-12-23	Flower, prerolls and vapes, December 2026. The flower page showed paid placements.
+northatlantic	4	Seed catalog	North Atlantic Seed Co., Best sellers	https://www.northatlanticseed.com/best-sellers/	Partial	2026-12-23	First page, in the order shown.
+humboldt_seed	4	Seed catalog	Humboldt Seed Company, Feminized seeds	https://humboldtseedcompany.com/feminized-seeds/	Partial	2026-12-23	Names and best-seller list. Several cultivar pages read.
+sensi_catalog	4	Seed catalog	Sensi Seeds, Feminized seeds	https://sensiseeds.com/en/feminized-seeds	Partial	2026-12-23	Names only.
+rqs_catalog	4	Seed catalog	Royal Queen Seeds, US catalog	https://www.royalqueenseeds.com/us/	Partial	2026-12-23	Names only.
+barneys_catalog	4	Seed catalog	Barney’s Farm, home page	https://www.barneysfarm.com/	Partial	2026-12-23	Best sellers read in summary.
+dna_catalog	4	Seed catalog	DNA Genetics, home page	https://dnagenetics.com/	Partial	2026-12-23	Founded in Amsterdam in 2004.
+phylos_thcv	4	Breeder site	Phylos, High-THCV varieties	https://seeds.phylos.bio/pages/thcv	Partial	2026-12-23	Names no parents and no year.
+oregoncbd_catalog	4	Breeder site	Oregon CBD, Seed catalog	https://oregoncbdseeds.com/catalog/	Partial	2026-12-23	CBD, CBG, CBDV and triploid lines with stated parents.
+seedfinder	4	Pedigree database	SeedFinder, home page	https://seedfinder.eu/en/	Partial	2026-12-23	Describes its fields. Entries are user-supplied.
+leafly_blue_dream	4	Seller strain page	Leafly, Blue Dream	https://www.leafly.com/strains/blue-dream	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_jack_herer	4	Seller strain page	Leafly, Jack Herer	https://www.leafly.com/strains/jack-herer	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_granddaddy_purple	4	Seller strain page	Leafly, Granddaddy Purple	https://www.leafly.com/strains/granddaddy-purple	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_trainwreck	4	Seller strain page	Leafly, Trainwreck	https://www.leafly.com/strains/trainwreck	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_green_crack	4	Seller strain page	Leafly, Green Crack	https://www.leafly.com/strains/green-crack	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_super_lemon_haze	4	Seller strain page	Leafly, Super Lemon Haze	https://www.leafly.com/strains/super-lemon-haze	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_white_widow	4	Seller strain page	Leafly, White Widow	https://www.leafly.com/strains/white-widow	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_blueberry	4	Seller strain page	Leafly, Blueberry	https://www.leafly.com/strains/blueberry	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_original_glue	4	Seller strain page	Leafly, Original Glue	https://www.leafly.com/strains/original-glue	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_super_silver_haze	4	Seller strain page	Leafly, Super Silver Haze	https://www.leafly.com/strains/super-silver-haze	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_tangie	4	Seller strain page	Leafly, Tangie	https://www.leafly.com/strains/tangie	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_ak_47	4	Seller strain page	Leafly, Ak 47	https://www.leafly.com/strains/ak-47	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_maui_wowie	4	Seller strain page	Leafly, Maui Wowie	https://www.leafly.com/strains/maui-wowie	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_acapulco_gold	4	Seller strain page	Leafly, Acapulco Gold	https://www.leafly.com/strains/acapulco-gold	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_hindu_kush	4	Seller strain page	Leafly, Hindu Kush	https://www.leafly.com/strains/hindu-kush	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_master_kush	4	Seller strain page	Leafly, Master Kush	https://www.leafly.com/strains/master-kush	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_triangle_kush	4	Seller strain page	Leafly, Triangle Kush	https://www.leafly.com/strains/triangle-kush	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_cannatonic	4	Seller strain page	Leafly, Cannatonic	https://www.leafly.com/strains/cannatonic	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_harlequin	4	Seller strain page	Leafly, Harlequin	https://www.leafly.com/strains/harlequin	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_zkittlez	4	Seller strain page	Leafly, Zkittlez	https://www.leafly.com/strains/zkittlez	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_runtz	4	Seller strain page	Leafly, Runtz	https://www.leafly.com/strains/runtz	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_gmo_cookies	4	Seller strain page	Leafly, Gmo Cookies	https://www.leafly.com/strains/gmo-cookies	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_mac	4	Seller strain page	Leafly, Mac	https://www.leafly.com/strains/mac	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_do_si_dos	4	Seller strain page	Leafly, Do Si Dos	https://www.leafly.com/strains/do-si-dos	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_animal_cookies	4	Seller strain page	Leafly, Animal Cookies	https://www.leafly.com/strains/animal-cookies	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_animal_mints	4	Seller strain page	Leafly, Animal Mints	https://www.leafly.com/strains/animal-mints	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_biscotti	4	Seller strain page	Leafly, Biscotti	https://www.leafly.com/strains/biscotti	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_ice_cream_cake	4	Seller strain page	Leafly, Ice Cream Cake	https://www.leafly.com/strains/ice-cream-cake	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_jealousy	4	Seller strain page	Leafly, Jealousy	https://www.leafly.com/strains/jealousy	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_permanent_marker	4	Seller strain page	Leafly, Permanent Marker	https://www.leafly.com/strains/permanent-marker	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_cap_junky	4	Seller strain page	Leafly, Cap Junky	https://www.leafly.com/strains/cap-junky	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_super_boof	4	Seller strain page	Leafly, Super Boof	https://www.leafly.com/strains/super-boof	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_mimosa	4	Seller strain page	Leafly, Mimosa	https://www.leafly.com/strains/mimosa	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_zoap	4	Seller strain page	Leafly, Zoap	https://www.leafly.com/strains/zoap	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_donny_burger	4	Seller strain page	Leafly, Donny Burger	https://www.leafly.com/strains/donny-burger	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_animal_face	4	Seller strain page	Leafly, Animal Face	https://www.leafly.com/strains/animal-face	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_white_truffle	4	Seller strain page	Leafly, White Truffle	https://www.leafly.com/strains/white-truffle	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_headband	4	Seller strain page	Leafly, Headband	https://www.leafly.com/strains/headband	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_wedding_cake	4	Seller strain page	Leafly, Wedding Cake	https://www.leafly.com/strains/wedding-cake	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_triangle_mints	4	Seller strain page	Leafly, Triangle Mints	https://www.leafly.com/strains/triangle-mints	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_kush_mints	4	Seller strain page	Leafly, Kush Mints	https://www.leafly.com/strains/kush-mints	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_purple_punch	4	Seller strain page	Leafly, Purple Punch	https://www.leafly.com/strains/purple-punch	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_pineapple_express	4	Seller strain page	Leafly, Pineapple Express	https://www.leafly.com/strains/pineapple-express	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_strawberry_cough	4	Seller strain page	Leafly, Strawberry Cough	https://www.leafly.com/strains/strawberry-cough	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_cereal_milk	4	Seller strain page	Leafly, Cereal Milk	https://www.leafly.com/strains/cereal-milk	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_uk_cheese	4	Seller strain page	Leafly, Uk Cheese	https://www.leafly.com/strains/uk-cheese	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_amnesia_haze	4	Seller strain page	Leafly, Amnesia Haze	https://www.leafly.com/strains/amnesia-haze	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_bubba_kush	4	Seller strain page	Leafly, Bubba Kush	https://www.leafly.com/strains/bubba-kush	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_face_off_og	4	Seller strain page	Leafly, Face Off Og	https://www.leafly.com/strains/face-off-og	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_alien_cookies	4	Seller strain page	Leafly, Alien Cookies	https://www.leafly.com/strains/alien-cookies	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_tropicana_cookies	4	Seller strain page	Leafly, Tropicana Cookies	https://www.leafly.com/strains/tropicana-cookies	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_lemon_skunk	4	Seller strain page	Leafly, Lemon Skunk	https://www.leafly.com/strains/lemon-skunk	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_big_bud	4	Seller strain page	Leafly, Big Bud	https://www.leafly.com/strains/big-bud	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_grape_ape	4	Seller strain page	Leafly, Grape Ape	https://www.leafly.com/strains/grape-ape	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_mendocino_purps	4	Seller strain page	Leafly, Mendocino Purps	https://www.leafly.com/strains/mendocino-purps	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_sour_tsunami	4	Seller strain page	Leafly, Sour Tsunami	https://www.leafly.com/strains/sour-tsunami	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_white_cbg	4	Seller strain page	Leafly, White Cbg	https://www.leafly.com/strains/white-cbg	Partial	2026-12-23	Description, pedigree box and averages.
+leafly_super_skunk	4	Seller strain page	Leafly, Super Skunk	https://www.leafly.com/strains/super-skunk	Partial	2026-12-23	Description, pedigree box and averages.
+x_nap	2	Not read	National Academies 2017, full report	https://nap.nationalacademies.org/read/24625/chapter/2	Unread	2026-12-23	Refuses automated reading. Open it in a browser.
+x_nbk	2	Not read	National Academies 2017 at NCBI Bookshelf	https://www.ncbi.nlm.nih.gov/books/NBK425767/	Unread	2026-12-23	Refuses automated reading. Open it in a browser.
+x_dutchpassion	2	Not read	Dutch Passion, company history	https://dutch-passion.com/en/about-dutch-passion	Unread	2026-12-23	Refuses automated reading. Open it in a browser. Wanted for the origin of feminized seed.
+x_greenhouse	4	Not read	Green House Seeds	https://www.greenhouseseeds.nl	Unread	2026-12-23	Shows only an age gate.
+x_serious	4	Not read	Serious Seeds	https://www.serious-seeds.com	Unread	2026-12-23	Address did not resolve. Wanted for AK-47.
+x_sensi_history	4	Not read	Sensi Seeds, company history	https://sensiseeds.com/en/blog/history-of-sensi-seeds/	Unread	2026-12-23	Page not found (404).
+x_projectcbd	2	Not read	Project CBD, the story of CBD	https://www.projectcbd.org/science/story-cbd	Unread	2026-12-23	Page not found (404). Wanted for Cannatonic and Harlequin.
+x_hgi	2	Not read	Hemp Genetics International, varieties	https://hempgenetics.com/varieties/	Unread	2026-12-23	Page not found (404). Wanted for X-59, CRS-1 and Katani.
+x_mdh	2	Not read	Minnesota Department of Health, medical cannabis	https://www.health.state.mn.us/people/cannabis/	Unread	2026-12-23	Refuses automated reading. Open it in a browser. The program has moved to the Office of Cannabis Management.
+x_iha	2	Not read	de Meijer 1995 at the International Hemp Association	http://www.internationalhempassociation.org/jiha/iha02205.html	Unread	2026-12-23	Certificate error. Use the MAPS copy.

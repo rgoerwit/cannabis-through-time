@@ -28,9 +28,13 @@ When searching for more, start from the gaps. `make research` counts entries by 
 | Growing methods | Agronomy papers, dated surveys, regulator reports |
 | Law and trade | The statute, treaty or decree itself, then an official summary |
 
+### Survey the shelf
+
+Once or twice a year, look at what is actually sold and add dated rows to [market-snapshot.tsv](../data/market-snapshot.tsv). Keep the old rows. Look at several store menus, at least one national sales ranking, US and European seed companies, and the official hemp variety lists. `make research` then reports names sold in two or more places that the poster lacks, and parents that several pedigrees share but nobody has charted. The [selection steps](architecture.md#named-plants) take it from there.
+
 ## 2. Register it
 
-Give every file, paper or page one row in [sources.tsv](../data/sources.tsv).
+Give every file, paper or page one row in [sources.tsv](../data/sources.tsv), including pages that would not open, with the reason. `make research` turns the table into a readable [bibliography](bibliography.md). Look there before searching for a source again.
 
 | Tier | What it covers | Can support a claim? |
 | --- | --- | --- |

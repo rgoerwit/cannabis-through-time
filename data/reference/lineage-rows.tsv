@@ -1,20 +1,30 @@
 panel	row	strand	sequence	caption
 P1	1	FROM CROP TO TYPE	Domestication → Types part → Hemp today	A crop with many uses splits. One branch is kept for stalk and seed.
-P1	2	OILSEED	Types part → FINOLA	Bred in Finland for seed, from northern Russian stock.
-P2	1	THE DRUG BRANCH	Types part → Ganja and charas → Tropical landraces	Ganja is the flower. Charas is the resin, rubbed or brushed from living plants.
-P2	2	UNDER INQUIRY	Ganja and charas → Indian Hemp Commission	British officials survey growing and use across India in 1893–94.
-P3	1	INTO SKUNK	Afghan hashish plants → Skunk #1	Western breeders first noticed these compact, pungent plants in the early 1970s.
-P3	2	INTO INDOOR LINES	Afghan hashish plants → Northern Lights	Short stature and early flowering suit small spaces.
-P4	1	OUT OF INDIA	Ganja and charas → Tropical landraces → Durban Poison	Tall, narrow-leaved, late-flowering plants adapt to Thailand, Africa, Colombia and Mexico.
-P5	1	SKUNK	Afghan hashish plants, Tropical landraces → Skunk #1	An Afghan × Colombian plant, then crossed with Acapulco Gold. These are ancestors, not two direct parents.
-P5	2	HAZE	Tropical landraces → Haze	Mexican, Colombian and Thai plants, by the usual story. Who bred it is disputed.
-P6	1	NORTHERN LIGHTS	Afghan hashish plants, Thai landrace → Northern Lights	Sellers list Afghan × Thai. The Seattle origin is told as rumor.
-P6	2	HAZE IN HOLLAND	Haze, NL #5 × Haze → Neville’s Haze	Haze is used twice, first with Northern Lights #5 and then again.
-P7	1	SOUR DIESEL	Chemdog, Skunk or DNL → Sour Diesel	Accounts agree on Chemdog. The pollen parent is Mass Super Skunk or DNL.
-P7	2	OG KUSH	Chemdog, Kush hybrid → OG Kush	One of several stories. Another makes it a self-pollinated Chemdog.
-P8	1	COOKIES	OG Kush, Durban line → Girl Scout Cookies	An OG Kush type crossed with a Durban hybrid.
-P8	2	SHERBERT	Girl Scout Cookies, Pink Panties → Sherbert	Credited to the breeder known as Mr. Sherbinski.
-P8	3	GELATO	Sherbert, Thin Mint GSC → Gelato	A cross back to a selected form of Cookies.
-P9	1	CBD	Cannatonic → ACDC	A selection from one plant line, listed at 13% CBD and 1% THC.
-P9	2	HEMP EXTRACT	Drug type, Hemp → Charlotte’s Web	Said to cross marijuana with hemp. Still to be checked.
-P9	3	AUTOFLOWERING	Mexican Rudy → Lowryder	Flowers by age. Its “ruderalis” background is still to be checked.
+P1	2	EUROPEAN FIBER	Italian hemp → Kompolti, Fibrimon → Félina	Fibrimon also has Russian and Turkish ancestors. Kompolti went into rope and fabric.
+P1	3	OILSEED	Types part → FINOLA	Bred in Finland from northern Russian stock.
+P2	1	THE DRUG BRANCH	Types part → Ganja and charas → Tropical landraces → Durban Poison	Tall, late plants adapt to the tropics.
+P2	2	UNDER INQUIRY	Ganja and charas → Indian Hemp Commission	Officials survey use across India, 1893–94.
+P2	3	INTO SKUNK	Tropical landraces → Colombian Gold, Acapulco Gold → Skunk #1	Few stores sell these now, but most hybrids go back to plants like them.
+P2	4	INTO HAZE	Tropical landraces → Thai landrace → Haze	With Colombian and Mexican plants, by the usual story.
+P3	1	INTO SKUNK	Afghan hashish plants → Skunk #1 → UK Cheese	Compact, pungent plants noticed by Western breeders in the 1970s.
+P3	2	INDOOR LINES	Afghan hashish plants, Thai landrace → Northern Lights	Short stature and early flowering suit small spaces.
+P3	3	KUSH	Afghan hashish plants → Hindu Kush → OG Kush	The name is certain. The descent is not.
+P4	1	HAZE IN HOLLAND	Skunk #1, Northern Lights, Haze → Super Silver Haze, Lemon Skunk → Super Lemon Haze	Three older plants meet in the Dutch seed trade.
+P4	2	JACK HERER	Haze, NL #5 × Shiva Skunk → Jack Herer	Credited to Sensi Seeds.
+P4	3	WHITE WIDOW	Brazilian, South Indian → White Widow	Two landraces. Leafly credits Green House Seeds.
+P5	1	BLUE DREAM	Thai landrace → Blueberry, Haze → Blue Dream	The most-ordered cultivar of 2026 is two steps from landraces.
+P5	2	PURPLE	Mendocino Purps → Granddaddy Purple, Larry OG → Purple Punch, Clementine → Mimosa	Purple plants from Mendocino County reach today’s seed catalogs.
+P5	3	PINEAPPLE	Trainwreck, Hawaiian → Pineapple Express	Second in national orders in 2026.
+P6	1	SOUR DIESEL	Chemdog, Skunk or DNL → Sour Diesel	Accounts agree on Chemdog and disagree on the pollen parent.
+P6	2	OG KUSH	Chemdog, Kush hybrid → OG Kush → Face Off OG, Girl Scout Cookies → Do-Si-Dos	One of several stories. Another makes OG Kush a selfed Chemdog.
+P6	3	GMO	Chemdog, Girl Scout Cookies → GMO Cookies	Chemdog meets its own descendants through Cookies.
+P7	1	COOKIES	OG Kush, Durban line → Girl Scout Cookies, Pink Panties → Sherbert	An OG Kush type crossed with a Durban hybrid.
+P7	2	GELATO AND RUNTZ	Sherbert, Thin Mint GSC → Gelato, Zkittlez → Runtz	A cross back to Cookies, then candy scent from Zkittlez.
+P7	3	BACK AGAIN	Sherbert, Gelato → Jealousy, Biscotti × Sherb → Permanent Marker	Relatives crossed with relatives narrow the family.
+P8	1	CAKES	Animal Cookies, SinMint → Animal Mints, Triangle Kush → Wedding Cake	Animal Cookies is itself a child of Girl Scout Cookies.
+P8	2	CAP JUNKY	Animal Mints, Bubba Kush → Kush Mints, Alien Cookies → Cap Junky	On both Minnesota menus, December 2026.
+P8	3	SUPER BOOF	Girl Scout Cookies, Tangie → Tropicana Cookies, Black Cherry Punch → Super Boof	Citrus comes from Tangie, a Skunk #1 cross.
+P9	1	CBD SELECTION	MK Ultra, G13 Haze → Cannatonic → ACDC	ACDC is listed at 13% CBD and 1% THC.
+P9	2	BRED FOR CBD	Sour Diesel, NYC Diesel → Sour Tsunami	Lawrence Ringo worked on it for over four years.
+P9	3	HEMP EXTRACT	Drug type, Hemp → Charlotte’s Web	Said to cross marijuana with hemp. Still to be checked.
+P9	4	AUTOFLOWERING	Mexican Rudy → Lowryder	Flowers by age. Its “ruderalis” side is unchecked.

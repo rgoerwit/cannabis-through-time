@@ -45,6 +45,22 @@ Each trait is a possible thread from the wild plant to the present one.
 
 For each one, ask who selected it, when, and whether a gene or a dated specimen shows it.
 
+## What to record for a cultivar
+
+Plant variety offices tell cannabis cultivars apart by a short list of traits, set out in the [UPOV test guideline TG/276](https://www.upov.int/edocs/tgdocs/en/tg276.pdf). `cultivars.tsv` uses the ones a general reader can follow.
+
+| Trait | Why it helps |
+| --- | --- |
+| Leaflet number and width | Narrow and broad leaves are the visible difference between tropical and Central Asian plants |
+| Time of flowering | Decides how far north a plant can ripen, and separates day-neutral lines |
+| Separate or combined sexes | Fiber breeders chose combined plants for an even crop. Flower growers want females only. |
+| Height | Tall for fiber, short for seed harvest and indoor rooms |
+| THC, CBD and CBG content | Sets the chemical type |
+
+To these add who bred it, when, its parents, how it is kept going (seed or cuttings) and what it is used for.
+
+Pedigrees deserve doubt. In [one study](https://doi.org/10.1371/journal.pone.0133292), 6 of 17 same-name pairs were closer to a different name. In [another](https://doi.org/10.1186/s42238-019-0001-1), most of 30 store strains had a sample that did not match. A DNA test or a breeding institute's record outranks any seller's page, and most cultivars have neither.
+
 ## How the plant is grown
 
 Record the purpose, place and period with any growing practice. Fiber, seed and flower crops are managed differently.
