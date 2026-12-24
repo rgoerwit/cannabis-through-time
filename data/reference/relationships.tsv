@@ -61,7 +61,7 @@ mendocino_purps	Mendocino Purps	granddaddy_purple	Granddaddy Purple	Descent	Disp
 skunk1	Skunk #1	granddaddy_purple	Granddaddy Purple	Descent	Disputed	Ancestor	2	Earlier ancestor	reported	Register only	Leafly says Estes popularized it. Others say Big Bud × Purple Urkle.	leafly_granddaddy_purple
 afghan_landraces	Afghan hashish plants	granddaddy_purple	Granddaddy Purple	Descent	Disputed	Ancestor	3	Earlier ancestor	reported	Register only	Leafly says Estes popularized it. Others say Big Bud × Purple Urkle.	leafly_granddaddy_purple
 blueberry	Blueberry	blue_dream	Blue Dream	Descent	Reported	Parent	1	Parent	reported	P5	No breeder or date on the page read.	leafly_blue_dream
-haze	Haze	blue_dream	Blue Dream	Descent	Reported	Parent	2	Parent	reported	Map route / P5	No breeder or date on the page read.	leafly_blue_dream
+haze	Haze	blue_dream	Blue Dream	Descent	Reported	Parent	2	Parent	reported	Map letter H / P5	No breeder or date on the page read.	leafly_blue_dream
 skunk1	Skunk #1	green_crack	Green Crack	Descent	Reported	Parent	1	Parent	reported	Register only	Also sold as Green Crush and Mango Crack.	leafly_green_crack
 trainwreck	Trainwreck	pineapple_express	Pineapple Express	Descent	Reported	Parent	1	Parent	reported	P5	Made famous by a 2008 film, which does not date the plant.	leafly_pineapple_express
 super_silver_haze	Super Silver Haze	super_lemon_haze	Super Lemon Haze	Descent	Reported	Parent	1	Parent	reported	P4	Leafly calls it a two-time Cannabis Cup winner without giving years.	leafly_super_lemon_haze
@@ -78,10 +78,10 @@ face_off_og	Face Off OG	dosidos	Do-Si-Dos	Descent	Reported	Parent	2	Parent	repor
 animal_mints	Animal Mints	wedding_cake	Wedding Cake	Descent	Disputed	Parent	1	Parent	reported	Map route / P8	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
 triangle_kush	Triangle Kush	wedding_cake	Wedding Cake	Descent	Disputed	Parent	2	Parent	reported	P8	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
 alien_cookies	Alien Cookies	mac	MAC	Descent	Reported	Parent	1	Parent	reported	Register only	The pedigree box leaves out the Colombian ancestor.	leafly_mac
-animal_mints	Animal Mints	kush_mints	Kush Mints	Descent	Reported	Parent	1	Parent	reported	P8	Leafly credits Mr. Nice Seeds. Check, since the parents come from Seed Junky’s line.	leafly_kush_mints
-bubba_kush	Bubba Kush	kush_mints	Kush Mints	Descent	Reported	Parent	2	Parent	reported	P8	Leafly credits Mr. Nice Seeds. Check, since the parents come from Seed Junky’s line.	leafly_kush_mints
+animal_mints	Animal Mints	kush_mints	Kush Mints	Descent	Reported	Parent	1	Parent	reported	P8	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds.	leafly_kush_mints,cse_seedjunky2020
+bubba_kush	Bubba Kush	kush_mints	Kush Mints	Descent	Reported	Parent	2	Parent	reported	P8	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds.	leafly_kush_mints,cse_seedjunky2020
 purple_punch	Purple Punch	mimosa	Mimosa	Descent	Reported	Parent	1	Parent	reported	P5	Symbiotic Genetics released a refined version.	leafly_mimosa
-gelato	Gelato	biscotti	Biscotti	Descent	Disputed	Parent	1	Parent	reported	Register only	Another account gives Motorbreath × Gelato 41.	leafly_biscotti
+gelato	Gelato	biscotti	Biscotti	Descent	Disputed	Parent	1	Parent	reported	Register only	Connected names Gelato #25. Another account specifies Gelato #41 and a different second parent.	leafly_biscotti,connected_biscotti,greenstate_biscotti2024
 zkittlez	Zkittlez	runtz	Runtz	Descent	Reported	Parent	1	Parent	reported	P7	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
 gelato	Gelato	runtz	Runtz	Descent	Reported	Parent	2	Parent	reported	Map route / P7	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
 tropicana_cookies	Tropicana Cookies	super_boof	Super Boof	Descent	Reported	Parent	1	Parent	reported	P8	Leafly credits the breeder and gives the year.	leafly_super_boof

@@ -7,10 +7,10 @@ neville_haze	Neville’s Haze			Netherlands							Flower	haze, ?:NL #5 × Haze	n
 chemdog	Chemdog			United States	Clone						Flower			Unknown	Parents unknown. The account comes from the grower through a seed seller.	alchimia_diesel
 sour_diesel	Sour Diesel			United States							Flower	chemdog, ?:Skunk or DNL		Disputed	Accounts agree on Chemdog and disagree about the pollen parent.	alchimia_diesel,leafly_sour
 og_kush	OG Kush			California							Flower	chemdog, ?:Kush hybrid	hindu_kush	Disputed	Chemdog appears in most accounts. The rest of the pedigree is contested.	alchimia_diesel,leafly_og
-gsc	Girl Scout Cookies	GSC	GSC	California							Flower	og_kush, durban_poison		Seller	Position in time is approximate.	leafly_gsc
-sherbert	Sherbert			California							Flower	gsc, ?:Pink Panties		Breeder	Position in time is approximate.	leafly_sherbert
-gelato	Gelato			Not stated							Flower	sherbert, gsc		Seller	Position in time is approximate.	leafly_gelato
-acdc	ACDC			United States					CBD 13%, THC 1%		Flower, Extract	cannatonic		Seller	Position in time is approximate.	leafly_acdc
+gsc	Girl Scout Cookies	GSC	GSC	California							Flower	og_kush, durban_poison		Seller	Retail circulation reported by 2012. Early breeder and cutting dates vary.	leafly_gsc,leafly_cookies_history
+sherbert	Sherbert			California							Flower	gsc, ?:Pink Panties		Breeder	Guzman recalls the 2012 cross and following club circulation.	leafly_sherbert,leafly_cookies_history
+gelato	Gelato			Not stated							Flower	sherbert, gsc		Seller	Guzman recalls the June 2014 tasting where the selections were chosen.	leafly_gelato,leafly_cookies_history
+acdc	ACDC			United States					CBD 13%, THC 1%		Flower, Extract	cannatonic		Seller	Named AC/DC plants were documented in 2013. Later clone identity remains uncertain.	leafly_acdc,oshaughnessy_cbd2013
 charlottes_web	Charlotte’s Web			Colorado					CBD 12%, THC 1%		Extract	?:Drug type, ?:Hemp		Disputed	The Stanleys say they crossed cannabis with hemp. Leafly reports that other growers dispute it. The company’s 2018 patent covers a later plant, CW2A, bred partly from feral Colorado hemp.	leafly_charlottes_web,leafly_cw2a,cw2a_patent,charlottesweb_site
 lowryder	Lowryder			Not stated	Seed		Day-neutral				Flower		?:Northern Lights #2, ?:William’s Wonder, ?:Mexican Rudy	Seller	A three-way cross by the breeder’s description. Mexican Rudy, also called Mexican Ruderalis, is itself of uncertain origin.	seedfinder_lowryder,cannaconnection_auto
 finola	FINOLA		FIN-314	Finland	Seed			5			Seed	?:VIR-313, ?:VIR-315	divergence	Record	A blend of two early Vavilov Institute strains, sown together in 1995 and then reproduced by seed.	callaway1996,finola_pbr,laverty2019,upov2025
@@ -48,23 +48,23 @@ blueberry_muffin	Blueberry Muffin			California	Seed				THC 20–28%		Flower	?:Ra
 dosidos	Do-Si-Dos			Not stated					THC 20%	Limonene	Flower	gsc, face_off_og		Seller	Dated by Leafly’s 2021 award.	leafly_do_si_dos
 wedding_cake	Wedding Cake			Not stated					THC 24%, CBG 1%	Caryophyllene	Flower	animal_mints, triangle_kush		Disputed	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
 mac	MAC		Miracle Alien Cookies	Not stated					THC 22%	Limonene	Flower	alien_cookies, ?:Starfighter × Colombian		Seller	The pedigree box leaves out the Colombian ancestor.	leafly_mac
-kush_mints	Kush Mints			Not stated					THC 28%, CBG 1%	Limonene	Flower	animal_mints, bubba_kush		Seller	Leafly’s credit. No second source read.	leafly_kush_mints
+kush_mints	Kush Mints			Not stated					THC 28%, CBG 1%	Limonene	Flower	animal_mints, bubba_kush		Seller	Seed Junky is credited in the 2020 licensing announcement. Leafly credits Mr. Nice Seeds.	leafly_kush_mints,cse_seedjunky2020
 mimosa	Mimosa			Not stated					THC 19%	Myrcene	Flower	purple_punch, ?:Clementine		Seller	Symbiotic Genetics released a refined version.	leafly_mimosa
-biscotti	Biscotti			Not stated					THC 20%	Caryophyllene	Flower	gelato, ?:Florida OG		Disputed	Another account gives Motorbreath × Gelato 41.	leafly_biscotti
+biscotti	Biscotti			Not stated					THC 20%	Caryophyllene	Flower	gelato, ?:South Florida OG		Disputed	Connected dates its South Florida OG × Gelato #25 line to 2016. Other accounts identify different parents.	leafly_biscotti,connected_biscotti,greenstate_biscotti2024
 runtz	Runtz			Not stated					THC 21%	Caryophyllene	Flower	zkittlez, gelato		Seller	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
 ice_cream_cake	Ice Cream Cake			Not stated					THC 22%	Caryophyllene	Flower	wedding_cake, gelato		Seller	No breeder or date. Kept off the chart: one survey source.	leafly_ice_cream_cake
 super_boof	Super Boof		Blockberry	California					THC 26%	Myrcene	Flower	tropicana_cookies, ?:Black Cherry Punch		Seller	Leafly credits the breeder and gives the year.	leafly_super_boof
 cereal_milk	Cereal Milk			Not stated					THC 25%, CBG 1%	Caryophyllene	Flower	?:Y Life, ?:Snowman		Seller	Y Life is given as Cookies × Cherry Pie.	leafly_cereal_milk
 white_cbg	White CBG			Not stated	Seed				CBG 10%, THC 0%	Caryophyllene	Flower, Extract			Unknown	Sold by its breeder. No parents given.	leafly_white_cbg,oregoncbd_catalog
-thcv_lines	High-THCV lines			Not stated	Seed						Flower, Extract			Unknown	A breeder’s claim. No year or named parents.	phylos_thcv
+thcv_lines	High-THCV lines			Not stated	Seed						Flower, Extract			Unknown	Organigram reported receiving high-THCV lines from Phylos in 2023. Individual introductions remain undated.	phylos_thcv,organigram_phylos2023
 jealousy	Jealousy			Not stated					THC 25%	Caryophyllene	Flower	sherbert, gelato		Seller	Dated by Leafly’s 2022 award.	leafly_jealousy
 animal_face	Animal Face			Not stated					THC 30%	Myrcene	Flower	face_off_og, animal_mints		Seller	Dated by a 2022 Emerald Cup win.	leafly_animal_face
 cap_junky	Cap Junky		Miracle Mints	Not stated	Clone						Flower	alien_cookies, kush_mints		Seller	Clones were on sale in 2021. No THC average on the page, so the type rests on the store menus.	leafly_cap_junky,blackbear_menu,mnthc_menu
 permanent_marker	Permanent Marker			Not stated					THC 25%	Myrcene	Flower	jealousy, ?:Biscotti × Sherb	biscotti	Seller	The pedigree box leaves out the Sherb step.	leafly_permanent_marker
 zoap	Zoap			California					THC 21%	Caryophyllene	Flower	?:Rainbow Sherbet, ?:Pink Guava		Disputed	The page gives a second, different history. Kept off the chart: one survey source.	leafly_zoap
-cannatonic	Cannatonic			Not stated					CBD 9%, THC 4%	Myrcene	Flower, Extract	?:MK Ultra, ?:G13 Haze		Seller	No breeder or date on the page read.	leafly_cannatonic
+cannatonic	Cannatonic			Not stated					CBD 9%, THC 4%	Myrcene	Flower, Extract	?:MK Ultra, ?:G13 Haze		Seller	Resin Seeds entered the cultivar at the 2008 Amsterdam Cup.	leafly_cannatonic,cup_amsterdam2008
 harlequin	Harlequin			Not stated					CBD 9%, THC 5%	Myrcene	Flower, Extract		colombian_gold, thai	Seller	Colombian Gold, Nepali, Thai and Swiss plants are named. The box shows two.	leafly_harlequin
-sour_tsunami	Sour Tsunami			California					CBD 13%, THC 1%	Myrcene	Flower, Extract	sour_diesel, ?:NYC Diesel		Seller	Leafly credits the breeder. No year.	leafly_sour_tsunami
+sour_tsunami	Sour Tsunami			California					CBD 13%, THC 1%	Myrcene	Flower, Extract	sour_diesel, ?:NYC Diesel		Seller	Ringo’s named plant was recorded at the 2010 Emerald Cup.	leafly_sour_tsunami,oshaughnessy_cbd2011
 alien_cookies	Alien Cookies			Not stated					THC 25%, CBG 1%	Limonene	Flower	gsc, ?:Alien Dawg		Seller	No date.	leafly_alien_cookies
 italian_hemp	Italian hemp	Italian		Northern Italy	Seed						Fiber			Unknown	A landrace, older than the date used to place it.	demeijer1995
 kentucky_hemp	Kentucky hemp			United States	Seed						Fiber		?:Chinese landraces	Record	The survey cites Dewey’s reports of 1913 and 1927. The first selection was Minnesota No. 8.	demeijer1995

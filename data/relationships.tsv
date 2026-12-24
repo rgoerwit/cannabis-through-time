@@ -78,10 +78,10 @@ face_off_og	dosidos	Descent	Reported	Parent	2	Parent	reported	Dated by Leafly’
 animal_mints	wedding_cake	Descent	Disputed	Parent	1	Parent	reported	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
 triangle_kush	wedding_cake	Descent	Disputed	Parent	2	Parent	reported	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
 alien_cookies	mac	Descent	Reported	Parent	1	Parent	reported	The pedigree box leaves out the Colombian ancestor.	leafly_mac
-animal_mints	kush_mints	Descent	Reported	Parent	1	Parent	reported	Leafly credits Mr. Nice Seeds. Check, since the parents come from Seed Junky’s line.	leafly_kush_mints
-bubba_kush	kush_mints	Descent	Reported	Parent	2	Parent	reported	Leafly credits Mr. Nice Seeds. Check, since the parents come from Seed Junky’s line.	leafly_kush_mints
+animal_mints	kush_mints	Descent	Reported	Parent	1	Parent	reported	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds.	leafly_kush_mints,cse_seedjunky2020
+bubba_kush	kush_mints	Descent	Reported	Parent	2	Parent	reported	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds.	leafly_kush_mints,cse_seedjunky2020
 purple_punch	mimosa	Descent	Reported	Parent	1	Parent	reported	Symbiotic Genetics released a refined version.	leafly_mimosa
-gelato	biscotti	Descent	Disputed	Parent	1	Parent	reported	Another account gives Motorbreath × Gelato 41.	leafly_biscotti
+gelato	biscotti	Descent	Disputed	Parent	1	Parent	reported	Connected names Gelato #25. Another account specifies Gelato #41 and a different second parent.	leafly_biscotti,connected_biscotti,greenstate_biscotti2024
 zkittlez	runtz	Descent	Reported	Parent	1	Parent	reported	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
 gelato	runtz	Descent	Reported	Parent	2	Parent	reported	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
 tropicana_cookies	super_boof	Descent	Reported	Parent	1	Parent	reported	Leafly credits the breeder and gives the year.	leafly_super_boof

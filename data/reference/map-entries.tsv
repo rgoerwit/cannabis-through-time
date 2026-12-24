@@ -35,10 +35,10 @@ cb1	1990 · T / Cannabinoid receptor cloned	Medicine & chemistry	1970–95	1920	
 dronabinol	1985 · D / Synthetic THC approved / For chemotherapy nausea	Medicine & chemistry	1970–95	2016	908	200	32	Related	verified
 anandamide	1992 · C / Anandamide found / The body’s own ligand	Medicine & chemistry	1970–95	2128	948	200	32	Related	verified
 bedrocan	2008 · R / Pharmacy cannabis / Dutch flower to Germany	Medicine & chemistry	1996–2015	2368	868	200	32	Cannabis	reported
-cannatonic	undated · R / P9 / Cannatonic / Type II · MK Ultra × G13 Haze	Medicine & chemistry	1996–2015	2368	908	200	32	Cultivar	reported
-harlequin	undated · R / Harlequin / Type II · From Colombian, Thai	Medicine & chemistry	1996–2015	2368	948	200	32	Cultivar	reported
-sour_tsunami	undated · R / P9 / Sour Tsunami / Type III · Lawrence Ringo	Medicine & chemistry	1996–2015	2640	868	200	32	Cultivar	reported
-acdc	undated · R / P9 / ACDC / Type III · Selected from Cannatonic	Medicine & chemistry	1996–2015	2640	908	200	32	Cultivar	reported
+cannatonic	by 2008 · R / P9 / Cannatonic / Type II · Resin Seeds	Medicine & chemistry	1996–2015	2368	908	200	32	Cultivar	reported
+harlequin	by 2010 · R / Harlequin / Type II · From Colombian, Thai	Medicine & chemistry	1996–2015	2368	948	200	32	Cultivar	reported
+sour_tsunami	by 2010 · R / P9 / Sour Tsunami / Type III · Lawrence Ringo	Medicine & chemistry	1996–2015	2640	868	200	32	Cultivar	reported
+acdc	by 2013 · R / P9 / ACDC / Type III · Selected from Cannatonic	Medicine & chemistry	1996–2015	2640	908	200	32	Cultivar	reported
 charlottes_web	c. 2013 · R / P9 / Charlotte’s Web / Type III · Stanley brothers	Medicine & chemistry	1996–2015	2640	948	200	32	Cultivar	reported
 cbd_trial	2017 · T / CBD epilepsy trial / Dravet syndrome	Medicine & chemistry	2016–26	2912	908	200	32	Cannabis	verified
 nasem	2017 · D / Nausea, pain, spasticity / US review finds modest help	Medicine & chemistry	2016–26	3056	868	200	32	Cannabis	verified
@@ -50,14 +50,13 @@ hindu_kush	P3 / Hindu Kush / traditional · R / I / Afghanistan, Pakistan	Breedi
 acapulco_gold	P2 / Acapulco Gold / by the 1970s · R / I / Mexico	Breeding & cultivars	1937–69	1576	1084	216	40	Cannabis	reported
 colombian_gold	P2 / Colombian Gold / by the 1970s · R / Colombia	Breeding & cultivars	1937–69	1576	1132	216	40	Cannabis	reported
 thai	P2 / Thai landrace / by the 1970s · R / Thailand	Breeding & cultivars	1937–69	1576	1180	216	40	Cannabis	reported
-haze	P4 / Haze / early 1970s · R / Haze brothers / From Thai, Colombian, Mexican	Breeding & cultivars	1970–95	1864	988	216	40	Cultivar	reported
-maui_wowie	Maui Wowie / undated · R / Unknown / I / Hawaiian × Unknown	Breeding & cultivars	1970–95	1864	1036	216	40	Cultivar	reported
+haze	P4 / Haze / early 1970s · R / Haze brothers / H to Blue Dream	Breeding & cultivars	1970–95	1864	988	216	40	Cultivar	reported
+maui_wowie	Maui Wowie / 1970s · R / Unknown / I / Hawaiian × Unknown	Breeding & cultivars	1970–95	1864	1036	216	40	Cultivar	reported
 skunk1	P4 / Skunk #1 / late 1970s · R / Sacred Seeds / I / From Afghan, Colombian, Mexican / 9	Breeding & cultivars	1970–95	1864	1084	216	40	Cultivar	reported
 blueberry	P5 / Blueberry / late 1970s · R / DJ Short / I / From Thai	Breeding & cultivars	1970–95	1864	1132	216	40	Cultivar	reported
-durban_poison	P2 / Durban Poison / undated · R / Unknown / I / From tropical	Breeding & cultivars	1970–95	1864	1180	216	40	Cultivar	reported
+durban_poison	P2 / Durban Poison / by 1985 · R / Unknown / I / From tropical	Breeding & cultivars	1970–95	1864	1180	216	40	Cultivar	reported
 northern_lights	P3 / Northern Lights / 1980s · R / Unknown / I / Afghan × Thai	Breeding & cultivars	1970–95	1864	1228	216	40	Cultivar	reported
 mendocino_purps	P5 / Mendocino Purps / undated · R / Parents not known	Breeding & cultivars	1970–95	1864	1276	216	40	Cultivar	reported
-trainwreck	P5 / Trainwreck / undated · R / I / From tropical, Afghan	Breeding & cultivars	1970–95	2112	988	216	40	Cultivar	reported
 chemdog	P6 / Chemdog / c. 1991 · R / Grown out by Chemdog / Parents not known	Breeding & cultivars	1970–95	2112	1036	216	40	Cultivar	reported
 uk_cheese	P3 / UK Cheese / early 1990s · R / Exodus / I / Selected from Skunk #1	Breeding & cultivars	1970–95	2112	1084	216	40	Cultivar	reported
 sour_diesel	P6 / Sour Diesel / early 1990s · R / Disputed / I / Chemdog × Skunk or DNL	Breeding & cultivars	1970–95	2112	1132	216	40	Cultivar	reported
@@ -67,41 +66,42 @@ og_kush	P6 / OG Kush / mid-1990s · R / Disputed / I / Chemdog × Kush hybrid	Br
 bubba_kush	P8 / Bubba Kush / after 1996 · R / I / From OG Kush	Breeding & cultivars	1996–2015	2368	1036	144	40	Cultivar	reported
 super_silver_haze	P4 / Super Silver Haze / by 1997 · R / Green House / I / From Haze, Skunk #1, N. Lights	Breeding & cultivars	1996–2015	2368	1084	144	40	Cultivar	reported
 face_off_og	P6 / Face Off OG / late 1990s · R / Archive Seeds / I / Selected from OG Kush	Breeding & cultivars	1996–2015	2368	1132	144	40	Cultivar	reported
-triangle_kush	P8 / Triangle Kush / undated · R / I / Parents not known	Breeding & cultivars	1996–2015	2368	1180	144	40	Cultivar	reported
-strawberry_cough	Strawberry Cough / undated · R / I / Haze × Strawberry Fields	Breeding & cultivars	1996–2015	2368	1228	144	40	Cultivar	reported
-granddaddy_purple	P5 / Granddaddy Purple / by 2003 · R / Ken Estes / I / Mendo Purps, Skunk, Afghan	Breeding & cultivars	1996–2015	2368	1276	144	40	Cultivar	reported
-blue_dream	P5 / Blue Dream / undated · R / I / Blueberry × Haze	Breeding & cultivars	1996–2015	2536	988	144	40	Cultivar	reported
-green_crack	Green Crack / undated · R / I / Skunk #1 × Unknown	Breeding & cultivars	1996–2015	2536	1036	144	40	Cultivar	reported
-pineapple_express	P5 / Pineapple Express / undated · R / I / Trainwreck × Hawaiian	Breeding & cultivars	1996–2015	2536	1084	144	40	Cultivar	reported
-gsc	P7 / Girl Scout Cookies / undated · R / Jigga / I / OG Kush × Durban Poison	Breeding & cultivars	1996–2015	2536	1132	144	40	Cultivar	reported
-super_lemon_haze	P4 / Super Lemon Haze / undated · R / Green House / I / SSH × Lemon Skunk	Breeding & cultivars	1996–2015	2536	1180	144	40	Cultivar	reported
-animal_cookies	P8 / Animal Cookies / undated · R / I / G to Animal Mints	Breeding & cultivars	1996–2015	2536	1228	144	40	Cultivar	reported
-tangie	P8 / Tangie / undated · R / I / Skunk #1 × California Orange	Breeding & cultivars	1996–2015	2536	1276	144	40	Cultivar	reported
-sherbert	P7 / Sherbert / undated · R / Mr. Sherbinski / I / GSC × Pink Panties	Breeding & cultivars	1996–2015	2704	1036	144	40	Cultivar	reported
-gelato	P7 / Gelato / undated · R / I / Sherbert × GSC	Breeding & cultivars	1996–2015	2704	1084	144	40	Cultivar	reported
-original_glue	Original Glue / by 2014 · R / GG Strains / I / Chem’s Sister and two others	Breeding & cultivars	1996–2015	2704	1132	144	40	Cultivar	reported
+granddaddy_purple	P5 / Granddaddy Purple / by 2003 · R / Ken Estes / I / Mendo Purps, Skunk, Afghan	Breeding & cultivars	1996–2015	2368	1180	144	40	Cultivar	reported
+pineapple_express	P5 / Pineapple Express / undated · R / I / Trainwreck × Hawaiian	Breeding & cultivars	1996–2015	2368	1228	144	40	Cultivar	reported
+trainwreck	P5 / Trainwreck / by 2007 · R / I / From tropical, Afghan	Breeding & cultivars	1996–2015	2368	1276	144	40	Cultivar	reported
+super_lemon_haze	P4 / Super Lemon Haze / by 2008 · R / Green House / I / SSH × Lemon Skunk	Breeding & cultivars	1996–2015	2536	988	144	40	Cultivar	reported
+blue_dream	P5 / Blue Dream / by 2009 · R / I / H from Haze	Breeding & cultivars	1996–2015	2536	1036	144	40	Cultivar	reported
+triangle_kush	P8 / Triangle Kush / by 2011 · R / I / Parents not known	Breeding & cultivars	1996–2015	2536	1084	144	40	Cultivar	reported
+green_crack	Green Crack / by 2012 · R / I / Skunk #1 × Unknown	Breeding & cultivars	1996–2015	2536	1132	144	40	Cultivar	reported
+gsc	P7 / Girl Scout Cookies / by 2012 · R / Jigga / I / OG Kush × Durban Poison	Breeding & cultivars	1996–2015	2536	1180	144	40	Cultivar	reported
+sherbert	P7 / Sherbert / c. 2012 · R / Mr. Sherbinski / I / GSC × Pink Panties	Breeding & cultivars	1996–2015	2536	1228	144	40	Cultivar	reported
+animal_cookies	P8 / Animal Cookies / by 2013 · R / I / G to Animal Mints	Breeding & cultivars	1996–2015	2536	1276	144	40	Cultivar	reported
+original_glue	Original Glue / by 2014 · R / GG Strains / I / Chem’s Sister and two others	Breeding & cultivars	1996–2015	2704	988	144	40	Cultivar	reported
+strawberry_cough	Strawberry Cough / by 2013 · R / I / Haze × Strawberry Fields	Breeding & cultivars	1996–2015	2704	1036	144	40	Cultivar	reported
+tangie	P8 / Tangie / by 2013 · R / I / Skunk #1 × California Orange	Breeding & cultivars	1996–2015	2704	1084	144	40	Cultivar	reported
+gelato	P7 / Gelato / c. 2014 · R / I / Sherbert × GSC	Breeding & cultivars	1996–2015	2704	1132	144	40	Cultivar	reported
 potency	Average THC triples / 1995–2014 · C / 4% to 12% in US seizures / 10	Breeding & cultivars	1996–2015	2704	1180	144	40	Cannabis	verified
 zkittlez	P7 / Zkittlez / by 2015 · R / Terp Hogz / I / Grape Ape × Grapefruit	Breeding & cultivars	1996–2015	2704	1228	144	40	Cultivar	reported
-animal_mints	P8 / Animal Mints / undated · R / I / G from Animal Cookies	Breeding & cultivars	2016–26	2888	988	144	40	Cultivar	reported
-gmo	P6 / GMO Cookies / undated · R / Mamiko Seeds / I / Chemdog × GSC	Breeding & cultivars	2016–26	2888	1036	144	40	Cultivar	reported
+animal_mints	P8 / Animal Mints / by 2019 · R / Seed Junky / I / G from Animal Cookies	Breeding & cultivars	2016–26	2888	988	144	40	Cultivar	reported
+biscotti	Biscotti / c. 2016 · R / Connected / I / Gelato × South Florida OG	Breeding & cultivars	2016–26	2888	1036	144	40	Cultivar	reported
 blueberry_muffin	Blueberry Muffin / by 2017 · R / Humboldt Seed / I / Razzleberry × P.P.D.	Breeding & cultivars	2016–26	2888	1084	144	40	Cultivar	reported
 dosidos	P6 / Do-Si-Dos / by 2021 · R / I / GSC × Face Off OG	Breeding & cultivars	2016–26	2888	1132	144	40	Cultivar	reported
-purple_punch	P5 / Purple Punch / undated · R / I / GDP × Larry OG	Breeding & cultivars	2016–26	2888	1180	144	40	Cultivar	reported
-tropicana_cookies	P8 / Tropicana Cookies / undated · R / Bloom Seed Co / I / GSC × Tangie	Breeding & cultivars	2016–26	2888	1228	144	40	Cultivar	reported
-biscotti	Biscotti / undated · R / Cookies / I / Gelato × Florida OG	Breeding & cultivars	2016–26	2888	1276	144	40	Cultivar	reported
-kush_mints	P8 / Kush Mints / undated · R / Mr. Nice Seeds / I / Animal Mints × Bubba Kush	Breeding & cultivars	2016–26	3064	988	144	40	Cultivar	reported
-mimosa	P5 / Mimosa / by 2018 · R / I / Purple Punch × Clementine	Breeding & cultivars	2016–26	3064	1036	144	40	Cultivar	reported
-wedding_cake	P8 / Wedding Cake / by 2019 · R / I / Animal Mints × Triangle Kush	Breeding & cultivars	2016–26	3064	1084	144	40	Cultivar	reported
-cereal_milk	Cereal Milk / undated · R / Cookies / I / Y Life × Snowman	Breeding & cultivars	2016–26	3064	1132	144	40	Cultivar	reported
-runtz	P7 / Runtz / by 2020 · R / Cookies Fam / I / Zkittlez × Gelato	Breeding & cultivars	2016–26	3064	1180	144	40	Cultivar	reported
-super_boof	P8 / Super Boof / 2019 · R / Blockhead / I / Tropicana × Black Cherry Punch	Breeding & cultivars	2016–26	3064	1228	144	40	Cultivar	reported
-white_cbg	White CBG / undated · R / Oregon CBD / IV / Parents not known	Breeding & cultivars	2016–26	3064	1276	144	40	Cultivar	reported
+gmo	P6 / GMO Cookies / by 2017 · R / Mamiko Seeds / I / Chemdog × GSC	Breeding & cultivars	2016–26	2888	1180	144	40	Cultivar	reported
+purple_punch	P5 / Purple Punch / by 2017 · R / I / GDP × Larry OG	Breeding & cultivars	2016–26	2888	1228	144	40	Cultivar	reported
+mimosa	P5 / Mimosa / by 2018 · R / I / Purple Punch × Clementine	Breeding & cultivars	2016–26	2888	1276	144	40	Cultivar	reported
+tropicana_cookies	P8 / Tropicana Cookies / by 2018 · R / Bloom Seed Co / I / GSC × Tangie	Breeding & cultivars	2016–26	3064	988	144	40	Cultivar	reported
+wedding_cake	P8 / Wedding Cake / by 2019 · R / I / Animal Mints × Triangle Kush	Breeding & cultivars	2016–26	3064	1036	144	40	Cultivar	reported
+kush_mints	P8 / Kush Mints / by 2019 · R / Seed Junky / I / Animal Mints × Bubba Kush	Breeding & cultivars	2016–26	3064	1084	144	40	Cultivar	reported
+runtz	P7 / Runtz / by 2020 · R / Cookies Fam / I / Zkittlez × Gelato	Breeding & cultivars	2016–26	3064	1132	144	40	Cultivar	reported
+super_boof	P8 / Super Boof / 2019 · R / Blockhead / I / Tropicana × Black Cherry Punch	Breeding & cultivars	2016–26	3064	1180	144	40	Cultivar	reported
+cereal_milk	Cereal Milk / by 2020 · R / Cookies / I / Y Life × Snowman	Breeding & cultivars	2016–26	3064	1228	144	40	Cultivar	reported
+white_cbg	White CBG / by 2020 · R / Oregon CBD / IV / Parents not known	Breeding & cultivars	2016–26	3064	1276	144	40	Cultivar	reported
 animal_face	Animal Face / by 2022 · R / Seed Junky / I / Face Off OG × Animal Mints	Breeding & cultivars	2016–26	3240	988	144	40	Cultivar	reported
 cap_junky	P8 / Cap Junky / by 2021 · R / Seed Junky +1 / I / Alien Cookies × Kush Mints	Breeding & cultivars	2016–26	3240	1036	144	40	Cultivar	reported
 jealousy	P7 / Jealousy / by 2022 · R / Seed Junky / I / Sherbert × Gelato	Breeding & cultivars	2016–26	3240	1084	144	40	Cultivar	reported
 mac	MAC / by 2021 · R / I / Alien Cookies × Starfighter mix	Breeding & cultivars	2016–26	3240	1132	144	40	Cultivar	reported
-thcv_lines	High-THCV lines / undated · R / Phylos / Parents not known	Breeding & cultivars	2016–26	3240	1180	144	40	Cultivar	reported
-permanent_marker	P7 / Permanent Marker / 2022 · R / Seed Junky / I / Jealousy × (Biscotti × Sherb)	Breeding & cultivars	2016–26	3240	1228	144	40	Cultivar	reported
+permanent_marker	P7 / Permanent Marker / 2022 · R / Seed Junky / I / Jealousy × (Biscotti × Sherb)	Breeding & cultivars	2016–26	3240	1180	144	40	Cultivar	reported
+thcv_lines	High-THCV lines / by 2023 · R / Phylos / Parents not known	Breeding & cultivars	2016–26	3240	1228	144	40	Cultivar	reported
 male_removal	by 1894 · D / Seedless ganja in Bengal / Recorded by the hemp inquiry	Growing methods	1800–1936	1312	1324	200	32	Cannabis	verified
 fiber_field	reported 1913 · D / Dew retting hemp / Separates fiber from stalk	Growing methods	1800–1936	1320	1364	200	32	Cannabis	verified
 sinsemilla	1995–2014 · C / Shift to sinsemilla / Seedless female flower	Growing methods	1996–2015	2416	1364	200	32	Cannabis	verified
