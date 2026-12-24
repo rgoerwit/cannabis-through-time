@@ -42,3 +42,6 @@ sour_diesel_pollen	sour_diesel	Pedigree	Which plant pollinated Chemdog to make S
 sour_diesel_pollen	sour_diesel	Pedigree	Which plant pollinated Chemdog to make Sour Diesel?	DNL			Open	Another rival account.	alchimia_diesel
 new_world_hemp	new_spain	Other	Where was hemp first grown in the Americas?	Mexico, before 1545			Open	Campos reports a settler’s own claim. No crop year is given.	campos2012
 new_world_hemp	new_spain	Other	Where was hemp first grown in the Americas?	Chile, in 1545			Open	A US government review says this was reported as the first crop.	ers_hemp2000
+autoflower_origin	auto_gene	Other	Where did the autoflowering trait come from?	From Cannabis ruderalis			Open	The usual account among growers and in gray literature.	toth2022,seedfinder_lowryder
+autoflower_origin	auto_gene	Other	Where did the autoflowering trait come from?	Origin unknown			Open	A 2022 study says in-depth genomic work does not support a ruderalis group and calls for more research.	toth2022
+autoflower_origin	auto_gene	Other	Where did the autoflowering trait come from?	More than one origin			Open	A 2024 study finds at least two independent genes, one of them in FINOLA.	dowling2024

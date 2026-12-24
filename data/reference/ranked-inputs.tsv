@@ -41,6 +41,7 @@ sherbert	Sherbert	1	gsc	Girl Scout Cookies	Descent	One parent	P7
 gelato	Gelato	1	sherbert	Sherbert	Descent	One parent	P7
 gelato	Gelato	2	gsc	Girl Scout Cookies	Descent	The Thin Mint form	P7
 acdc	ACDC	1	cannatonic	Cannatonic	Descent	Parent	Map route / P9
+lowryder	Lowryder	2	autoflower	Weedy hemp named	Naming	The name, in “Mexican Ruderalis”	Register only
 finola	FINOLA	1	divergence	Hemp and drug types part	Descent	A modern oilseed member of the hemp branch	P1
 hemp_types	CBD gene in fiber hemp	1	divergence	Hemp and drug types part	Descent	The fiber and seed branch of the crop	P1
 acapulco_gold	Acapulco Gold	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	P2
@@ -107,3 +108,4 @@ indoor	Indoor seizures rise	1	camp_raids	California raids outdoor crops	Influenc
 dutch_seed_trade	Dutch sell seed of US lines	1	skunk1	Skunk #1	Influence	Skunk becomes a founding Dutch seed line	Register only
 dutch_seed_trade	Dutch sell seed of US lines	2	haze	Haze	Influence	Haze becomes a founding Dutch seed line	Register only
 dutch_seed_trade	Dutch sell seed of US lines	3	northern_lights	Northern Lights	Influence	Northern Lights becomes a founding Dutch seed line	Register only
+ruderalis_seed	Seed sellers adopt “ruderalis”	1	autoflower	Weedy hemp named	Naming	The botanical name, applied to roadside hemp	Map route
