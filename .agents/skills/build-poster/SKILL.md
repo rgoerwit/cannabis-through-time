@@ -1,16 +1,12 @@
 ---
 name: build-poster
-description: Build, check, print or refresh the Cannabis Through Time poster from this checkout. Use for requests to make the PDF, set up the Mac build, verify the files, or regenerate the published artwork and reference tables after a chart edit.
+description: Build or inspect a Cannabis Through Time PDF, compare sheet sizes, check committed files or regenerate tracked print assets and exports.
 ---
 
 # Build the poster
 
-Run commands from the repository root.
+Run commands from the repository root. Use the [README](../../../README.md#build-details) for Python, fonts and [offline setup](../../../README.md#build-offline) when needed.
 
-1. Check the setup: Make, Python 3.9 or newer with `venv`, and the four fonts in [README build details](../../../README.md#build-details). On a Mac without Apple's Command Line Tools, guide the user through `xcode-select --install`.
-2. Run `make`. The first run creates `.venv/` and downloads packages from `requirements.txt`. If the sandbox blocks the download, explain the prompt or use the [offline steps](../../../README.md#build-offline).
-3. If the build stops, read the message. It names the row or card at fault. Fix the table instead of loosening the check.
-4. Look at `build/preview.png`, then inspect changed regions of the PDF at full size. Look for small or clipped text, routes that are hard to follow, and letters that do not match.
-5. For a print, give the absolute path to `build/cannabis-through-time.pdf` and the command `open build/cannabis-through-time.pdf`. Print at 100% on the matching sheet, 48 × 32 inches unless the user chose 32 × 24. Use `make sizes` to compare the two. Mention any draft entries, which show a small open circle.
-6. To update the checked-in files, run `make release` on a feature branch, then `make check`. Review the diff in `poster/` and `data/reference/`.
-7. For a tagged print edition, follow [the release steps](../../../CONTRIBUTING.md#print-releases). The build refuses a print edition with draft entries on the map.
+- **Check committed files.** Run `make check` for validation without rendering or poster fonts. On a fresh checkout it may install Python dependencies. For a read-only review, use `PYTHONDONTWRITEBYTECODE=1 make check PYTHON=/path/to/venv/bin/python` or run the check in a temporary copy. When auditing release freshness, also compare a clean build and complete reference export against the tracked files.
+- **Build a proof.** Run `make` for the default sheet, `make SIZE=32x24` for the smaller sheet or `make sizes` for both. Read any validation error and correct its source only if edits are in scope. Inspect the preview and important PDF regions at print size for clipping, legibility and ambiguous routes. Deliver the absolute PDF path, sheet size, 100% print scale and any draft warnings.
+- **Refresh tracked outputs.** When in scope, run `make release` at the default size, then `make check`. Review changes in `poster/`, `data/reference/` and `docs/bibliography.md`. For a tagged edition, follow [CONTRIBUTING](../../../CONTRIBUTING.md#print-releases) and resolve all displayed drafts. Ask before pushing or publishing.
