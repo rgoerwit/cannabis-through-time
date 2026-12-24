@@ -1,0 +1,8 @@
+label	row	first_year	last_year	start_edge	end_edge	lane
+Wild plant	0	-28000000	-10001	Dated	Loose	Origins
+Taming: one crop, many uses	0	-10000	-2000	Loose	Loose	Gene pools
+Fiber, rope and seed: East Asia, then Europe and its colonies	0	-1500	2026	Loose	Dated	Fiber
+Ritual, resin and remedies: Central and South Asia, then the Islamic world and Africa	1	-800	1937	Loose	Loose	Ritual
+Modern bans and treaties, easing unevenly	2	1922	2026	Loose	Dated	Law
+Bred in secret	1	1970	1996	Loose	Loose	Breeding
+Medical, then legal markets: named plants, measured and mixed	1	1998	2026	Loose	Dated	Medicine

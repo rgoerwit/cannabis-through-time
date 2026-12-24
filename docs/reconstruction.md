@@ -8,7 +8,8 @@ Use this guide to rebuild the poster's logic, or to brief an assistant that cann
 | --- | --- |
 | Before 10,000 BCE | Ancestry and wild dispersal |
 | 10,000 BCE–499 CE | Domestication, the split into types, ritual, early texts |
-| 500–1799 | Spread through trade and empire, first botanical names |
+| 500–1499 | Hemp crafts, farming books and medicine. Hashish becomes prominent from the 1200s |
+| 1500–1799 | Empires, European observers, first botanical names |
 | 1800–1936 | Landraces described, Western medicine, colonial inquiry, first bans |
 | 1937–69 | Prohibition and early chemistry |
 | 1970–95 | Hybrids, new growing methods, receptor science |
@@ -20,6 +21,10 @@ The bands from 1970 on fill about half the width. The 1937 line marks the start 
 Use the [uncertainty conventions](#how-to-show-uncertainty) for date bounds, estimates and conflicts.
 
 A short note at the upper left, from `before-chart.tsv`, covers plant history older than the split from hops.
+
+### Named periods
+
+The bars above the bands come from `periods.tsv`. They overlap because uses and regions did not change together. A broken end marks an approximate boundary. Scope each label to a use or region, and keep it short enough to print.
 
 ### Turning points
 
@@ -171,7 +176,7 @@ The drawing is 3,456 units wide at both sizes and is scaled to the paper. Becaus
 | Smallest text in this proof | 4.7 points | 6.5 points |
 | Lineage card height | 164 | 188 |
 
-Measurements run from the upper left. Content spans x = 54 to 3400. Time bands start at x = 304, and lanes start at y = 304. `rows` in `lanes.tsv` sets the rows in each lane. Card edges and routes sit on an 8-unit grid that leaves a clear channel between rows. Lineage cards are 1106 units wide, in three columns and three rows below the map. A card holds three strands with paired parents, plus one plain strand.
+Measurements run from the upper left. Content spans x = 54 to 3400. Time bands start at x = 304, and lanes start at y = 360, below the period bars. `rows` in `lanes.tsv` sets the rows in each lane. Card edges and routes sit on an 8-unit grid that leaves a clear channel between rows. Lineage cards are 1106 units wide, in three columns and three rows below the map. A card holds three strands with paired parents, plus one plain strand.
 
 ## Proof checks
 

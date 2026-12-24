@@ -45,6 +45,8 @@ CITABLE_TIERS = {'1', '2', '3'}
 BACKGROUND_TIER = '5'
 DECISIONS = {'Queue', 'Verify', 'Promoted', 'Register', 'Reject'}
 REVIEW_DECISIONS = {'Lineage', 'Archive'}
+PERIOD_ROWS = 3
+PERIOD_EDGES = {'Dated', 'Loose'}
 CLAIM_FIELDS = {'Date', 'Pedigree', 'Identity', 'Attribution', 'Chemistry', 'Other'}
 CLAIM_ASSESSMENTS = {'Open', 'Preferred', 'Set aside'}
 # Why a named plant earned its place. See docs/architecture.md, Decide what earns a place.
@@ -58,7 +60,7 @@ SELLER_SIGNALS = {'Store menu', 'Seed catalog'}
 SALE_SIGNALS = SELLER_SIGNALS | {'Orders'}
 SCORE_WEIGHTS = {'explains': 3, 'gap': 2, 'evidence': 2, 'prominence': 1}
 # Documentation that ships with the project. Everything else in docs/ is background.
-GUIDES = {'architecture.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'editorial-roadmap.md', 'macos-shell.md',
+GUIDES = {'architecture.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'editorial-roadmap.md', 'historical-texts.md', 'macos-shell.md',
           'reconstruction.md', 'research-intake.md'}
 
 
@@ -150,6 +152,7 @@ class Content:
         self.sources = keyed(table('sources'), 'id', 'sources.tsv')
         self.lanes = keyed(table('lanes'), 'lane_id', 'lanes.tsv')
         self.bands = table('time-bands')
+        self.periods = table('periods')
         self.entries = keyed(table('entries'), 'id', 'entries.tsv')
         self.layout = keyed(table('map-layout'), 'id', 'map-layout.tsv')
         self.relationships = table('relationships')
@@ -168,6 +171,7 @@ class Content:
         self._check_sources()
         self._check_types()
         self._check_bands()
+        self._check_periods()
         self._check_entries()
         self._check_relationships()
         self._check_connectors()
@@ -268,6 +272,25 @@ class Content:
             require(previous is None or first == previous + 1,
                     f"time band {band['label']}: must start the year after the previous band")
             previous = last
+
+    def _check_periods(self):
+        """Bars may overlap in time, but two bars in one row may not."""
+        spans = defaultdict(list)
+        for row in self.periods:
+            label = f"period {row['label']}"
+            require(row['label'], 'periods.tsv: missing label')
+            require(row['row'] in {str(n) for n in range(PERIOD_ROWS)}, f'{label}: row must be 0 to {PERIOD_ROWS-1}')
+            require(row['lane'] in self.lanes, f"{label}: unknown lane {row['lane']}")
+            require({row['start_edge'], row['end_edge']} <= PERIOD_EDGES, f'{label}: edges must be one of {sorted(PERIOD_EDGES)}')
+            try:
+                first, last = int(row['first_year']), int(row['last_year'])
+            except ValueError:
+                raise SystemExit(f'Data problem: {label}: years must be whole numbers, negative for BCE')
+            require(first < last, f'{label}: years are reversed')
+            self.band_index(first)
+            self.band_index(last)
+            require(all(last < low or first > high for low, high in spans[row['row']]), f"{label}: overlaps another bar in row {row['row']}")
+            spans[row['row']].append((first, last))
 
     def band_index(self, year):
         for index, band in enumerate(self.bands):

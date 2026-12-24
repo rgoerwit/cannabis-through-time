@@ -40,7 +40,7 @@ RELATED_FILL = '#E5E9EF'
 PARALLEL_COLOR, ROUTE_COLOR, HALO = '#80551F', '#426158', '#F6F5EA'
 
 # Time grid. Every card edge and route sits on an 8-point lattice.
-GRID_X, GRID_TOP, STEP, CARD_GAP = 304, 304, 8, 32
+GRID_X, GRID_TOP, STEP, CARD_GAP = 304, 360, 8, 32
 # Height of one row of cards, and of the card in it. lanes.tsv says how many rows a lane has.
 ROW_H, CARD_H, CARD_MIN, CARD_MAX, PANEL_H = {
     '48x32': (40, 32, 112, 200, 188),
@@ -396,10 +396,37 @@ def masthead(d):
     d.line(LEFT, 213, RIGHT, 213, INK, 2)
     for i, band in enumerate(CONTENT.bands):
         x, w = BOUNDS[i], BOUNDS[i+1]-BOUNDS[i]
-        d.rect(x, 263, w, 40, '#DCEBE3' if band['era'] == 'Modern' else '#E9E9DD')
-        d.text(x+14, 289, band['label'], 'strong', 20)
+        d.rect(x, GRID_TOP-41, w, 40, '#DCEBE3' if band['era'] == 'Modern' else '#E9E9DD')
+        d.text(x+14, GRID_TOP-15, band['label'], 'strong', 20)
         if i:
-            d.line(x, 263, x, 303, WHITE, 1.2)
+            d.line(x, GRID_TOP-41, x, GRID_TOP-1, WHITE, 1.2)
+    d.end()
+
+
+def year_x(year):
+    """Position of a year on the banded time axis."""
+    i = CONTENT.band_index(year)
+    first, last = (int(CONTENT.bands[i][key]) for key in ('first_year', 'last_year'))
+    return BOUNDS[i] + (year-first)/(last-first)*(BOUNDS[i+1]-BOUNDS[i])
+
+
+def periods(d):
+    """Named periods above the date bands. They overlap, and broken ends mark loose boundaries."""
+    d.group('Periods')
+    d.text(LEFT+4, 334, 'PERIODS OVERLAP', 'strong', 13, TEAL)
+    d.text(LEFT+4, 350, 'Broken ends are approximate.', 'body', 12, MUTED)
+    for row in CONTENT.periods:
+        y, color = 264+int(row['row'])*18, CONTENT.lanes[row['lane']]['stripe']
+        loose = [row[key] == 'Loose' for key in ('start_edge', 'end_edge')]
+        left = round(year_x(int(row['first_year'])) + 24*loose[0], 1)
+        right = round(year_x(int(row['last_year'])) - 24*loose[1], 1)
+        d.rect(left, y, round(right-left, 1), 15, color)
+        for offset, size in ((4, 8), (15, 4), (22, 2)):
+            if loose[0]:
+                d.rect(round(left-offset-size, 1), y, size, 15, color)
+            if loose[1]:
+                d.rect(round(right+offset, 1), y, size, 15, color)
+        d.text(round(left+9, 1), y+11.6, row['label'], 'strong', fit(row['label'], 'strong', 12.6, right-left-16, 9, 'period'), '#FFFFFF')
     d.end()
 
 
@@ -849,6 +876,7 @@ def draw():
     art = Artwork()
     masthead(art)
     before_chart(art)
+    periods(art)
     turning_points(art)
     grid(art)
     routes = network(art)

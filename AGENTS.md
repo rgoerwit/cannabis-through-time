@@ -9,6 +9,7 @@ Keep material uncertainty visible in the data and wherever a claim appears on th
 ## Skills
 
 - [add-research](.agents/skills/add-research/SKILL.md) for source intake, fact-checking, market evidence and research priorities.
+- [search-old-texts](.agents/skills/search-old-texts/SKILL.md) for finding cannabis in historical writing in any language.
 - [update-poster](.agents/skills/update-poster/SKILL.md) for changing printed content, placement or links.
 - [build-poster](.agents/skills/build-poster/SKILL.md) for building, inspecting or refreshing print files.
 

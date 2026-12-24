@@ -47,3 +47,13 @@ autoflower_origin	auto_gene	Other	Where did the autoflowering trait come from?	O
 autoflower_origin	auto_gene	Other	Where did the autoflowering trait come from?	More than one origin			Open	A 2024 study finds at least two independent genes, one of them in FINOLA.	dowling2024
 anandakanda_meaning	anandakanda_ganja	Other	What does gañjā mean in the Ānandakanda?	The unpollinated female product			Open	Wujastyk 2002, resting chiefly on Dash 1999.	wujastyk2002
 anandakanda_meaning	anandakanda_ganja	Other	What does gañjā mean in the Ānandakanda?	Simply one of the plant’s names			Open	The Sanskrit lists gañjā beside bhaṅgī and says the fruiting form intoxicates. Another edition could differ. Sauthoff’s 2024 chapter was not opened.	anandakanda_text
+mafen_part	shennong	Identity	Which part of hemp was mafen?	The male plant			Open	Tao Hongjing, about 500, as quoted in 659.	xinxiu659
+mafen_part	shennong	Identity	Which part of hemp was mafen?	The fruit, not the flower			Open	Su Jing, 659.	xinxiu659
+mafen_part	shennong	Identity	Which part of hemp was mafen?	Unresolved, possibly flowering tops			Open	Brand and Zhao review the evidence without settling it.	brand_zhao2017
+khagendra_date	khagendra_bhangi	Date	When was the Khagendramanidarpana written?	Reign of Harihara I, perhaps soon after 1346	1336	1357	Open	The edition’s own argument.	khagendra
+khagendra_date	khagendra_bhangi	Date	When was the Khagendramanidarpana written?	About 1360	1360	1360	Open	Narasimhachar, as reported in the edition.	khagendra
+khagendra_date	khagendra_bhangi	Date	When was the Khagendramanidarpana written?	About 1380	1380	1380	Open	Venkatasubbiah, as reported in the edition.	khagendra
+spirits_author	mengshen_spirits	Attribution	Who wrote the recipe for seeing spirits?	Meng Shen			Open	The book goes under his name.	zhenglei24
+spirits_author	mengshen_spirits	Attribution	Who wrote the recipe for seeing spirits?	Zhang Ding			Open	He enlarged the book, so the line could be his.	zhenglei24
+villis_issuer	charlemagne_hemp	Attribution	Who issued the Capitulare de villis?	Charlemagne			Open	The usual view.	capitularia_villis
+villis_issuer	charlemagne_hemp	Attribution	Who issued the Capitulare de villis?	Louis the Pious, in Aquitaine			Open	Proposed in a 1912 study, known here only through a later summary.	capitularia_villis

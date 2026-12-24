@@ -82,6 +82,7 @@ Use one row per distinct answer. Keep `claim_id`, `subject_id`, `field` and `que
 | `before-chart.tsv` | `label`; `date_label`; `status`; `evidence_note`; `sources` |
 | `lanes.tsv` | `lane_id`; `printed_name`; `description`; `rows` of cards; `stripe` and `fill` colors |
 | `time-bands.tsv` | `label`; `first_year`; `last_year`; `width_pt`, in drawing units; `era` (Earlier or Modern, which sets the shading) |
+| `periods.tsv` | `label`; `row`, 0 to 2; `first_year`; `last_year`; `start_edge` and `end_edge` (Dated or Loose, which prints a broken end); `lane`, which sets the color |
 
 ## Generated tables
 

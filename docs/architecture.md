@@ -126,6 +126,7 @@ See the [editorial roadmap](editorial-roadmap.md) for the layout trials and rese
 | Change the chemical types or the "Before the chart" note | `chemical-types.tsv`, `before-chart.tsv` |
 | Rename, recolor or resize a lane | `lanes.tsv` |
 | Change time bands | `time-bands.tsv`. Years must join up and widths must total 3,096 units at either sheet size. |
+| Change the named period bars | `periods.tsv`. Bars in one row may not overlap. |
 | Record research | `sources.tsv`, `candidates.tsv`, `evidence-review.tsv` |
 | Change the sheet size | `DEFAULT_SIZE` in `src/content.py`, then `make release` |
 | Advance the coverage date | `COVERAGE` in `src/poster.py`, after rechecking entries about the present |
