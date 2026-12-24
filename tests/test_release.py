@@ -1,0 +1,62 @@
+"""Exercise the font-free checker against valid but stale working trees."""
+from os import environ
+from pathlib import Path
+from shutil import copytree
+from subprocess import run
+import sys
+from tempfile import TemporaryDirectory
+from unittest import TestCase
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class ReleaseCheckTests(TestCase):
+    def setUp(self):
+        directory = TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.checkout = Path(directory.name)
+        for name in ('data', 'docs', 'poster', 'scripts', 'src'):
+            copytree(ROOT / name, self.checkout / name)
+        (self.checkout / 'requirements.txt').write_bytes((ROOT / 'requirements.txt').read_bytes())
+
+    def replace(self, name, before, after):
+        path = self.checkout / name
+        original = path.read_text(encoding='utf-8')
+        self.assertIn(before, original)
+        path.write_text(original.replace(before, after, 1), encoding='utf-8')
+
+    def check_release(self):
+        return run([sys.executable, 'scripts/check_poster.py'], cwd=self.checkout, capture_output=True, text=True,
+                   env=dict(environ, POSTER_FONT_DIR='/no-poster-fonts', POSTER_SIZE=''))
+
+    def assert_rejected(self, problem):
+        result = self.check_release()
+        self.assertNotEqual(result.returncode, 0, result.stdout)
+        self.assertIn(problem, result.stderr)
+
+    def test_layout_edit_stales_artwork(self):
+        self.replace('data/map-layout.tsv', 'Hemp and drug split', 'The split')
+        self.assert_rejected('Release inputs changed: data/map-layout.tsv')
+
+    def test_caption_edit_stales_artwork(self):
+        self.replace('data/lineage-rows.tsv', 'A crop with many uses splits.', 'A crop diverges.')
+        self.assert_rejected('Release inputs changed: data/lineage-rows.tsv')
+
+    def test_coverage_edit_stales_artwork(self):
+        self.replace('src/poster.py', "COVERAGE = '", "COVERAGE = 'Updated ")
+        self.assert_rejected('Release inputs changed: src/poster.py')
+
+    def test_tampered_preview_is_rejected(self):
+        with (self.checkout / 'poster/preview.png').open('ab') as preview:
+            preview.write(b'changed')
+        self.assert_rejected('Release outputs changed: poster/preview.png')
+
+    def test_obsolete_reference_is_rejected(self):
+        (self.checkout / 'data/reference/close-up-rows.tsv').touch()
+        self.assert_rejected("unexpected ['close-up-rows.tsv']")
+
+    def test_research_only_edit_keeps_artwork_current(self):
+        self.replace('data/candidates.tsv', 'Which study tests the camp-follower idea', 'What evidence tests the camp-follower idea')
+        result = self.check_release()
+        self.assertEqual(result.returncode, 0, result.stderr)

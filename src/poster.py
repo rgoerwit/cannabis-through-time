@@ -128,8 +128,9 @@ def fit(text, font, size, max_width, smallest, label):
 class Artwork:
     """Mirror every mark to a PDF page and an SVG file."""
 
-    def __init__(self):
+    def __init__(self, source_ref='main'):
         self.lines_used, self.boxes_used = set(), set()  # The key prints what was drawn.
+        self.source_ref = source_ref
         OUTPUT.mkdir(parents=True, exist_ok=True)
         self.pdf = canvas.Canvas(str(OUTPUT / f'{STEM}.pdf'), pagesize=PAGE_POINTS, pageCompression=1, invariant=1)
         self.pdf.scale(SCALE, SCALE)
@@ -205,11 +206,15 @@ class Artwork:
         tag = (f'<text x="{x}" y="{y}" fill="{color}" font-family="{family}, sans-serif" font-size="{size}" '
                f'font-weight="{weight}" text-anchor="{anchor}">{escape(text)}</text>')
         if href:
+            href = self.source_href(href)
             w = width(text, font, size)
             x0 = x - (w if align == 'right' else w/2 if align == 'center' else 0)
             self.link((x0-2, H-y-4, x0+w+2, H-y+size), href)
             tag = f'<a xlink:href="{escape(href, quote=True)}">{tag}</a>'
         self.svg.append(tag)
+
+    def source_href(self, href):
+        return href.replace(f'{REPOSITORY_URL}/blob/main/', f'{REPOSITORY_URL}/blob/{self.source_ref}/', 1)
 
     def link(self, box, href):
         if href.startswith('#'):
@@ -670,7 +675,7 @@ def pedigree_text(d, entry, x, y, w):
         d.draft(right-4, y+9, 3.4)
         right -= 12
     name = print_title(entry)
-    d.text(x+9, y+14, name, 'strong', fit(name, 'strong', 13.6, right-x-11, 10, label))
+    d.text(x+9, y+14, name, 'strong', fit(name, 'strong', 13.6, right-x-11, 10, label), href=source_url(row))
     date = f"{row['date_label']} · {row['evidence_code']}"
     size = fit(date, 'strong', 8.8, inner, 7.4, label)
     d.text(x+9, y+24.5, date, 'strong', size, stripe)
@@ -730,7 +735,7 @@ def map_entries(d):
             note = layout.get('print_note', '')
         second = bool(jumps or note)
         size = fit(name, 'strong', (14.6 if second else 15.4)*k, inner, 10.4*k, label)
-        d.text(x+9, y+(22.5 if second else 26)*k, name, 'strong', size)
+        d.text(x+9, y+(22.5 if second else 26)*k, name, 'strong', size, href=source_url(row))
         if jumps:
             texts = [text for text, _, _ in jumps]
             size = fit('   '.join(texts), 'strong', 9.6*k, inner-13*len(texts), 6.6*k, f'{label} letters')
@@ -815,7 +820,7 @@ def draw_strand(d, panel, x, y, stride, row):
                 d.relationship(points, mark(link), 1.8, 6)
                 if link['status'] == 'draft':
                     d.draft(ax+aw+8, ay, 3)
-                href = source_url(link)
+                href = d.source_href(source_url(link))
                 top, bottom = min(ay, end)-4, max(ay, end)+4
                 d.link((ax+aw, H-bottom, bx, H-top), href)
                 d.svg.append(f'<a xlink:href="{escape(href, quote=True)}"><rect x="{ax+aw}" y="{top}" '
@@ -901,17 +906,15 @@ def lineage_cards(d):
 def footer(d):
     d.group('Sources and scope')
     d.line(LEFT, FOOT, RIGHT, FOOT, INK, 1.5)
-    d.text(55, FOOT+27, 'Every box and line has a source. Each time band has its own scale, and recent bands get more room per year. In the PDF, click a name, number or line to follow it.', 'body', 16, MUTED)
+    d.text(55, FOOT+27, 'Time scales vary by band. Click map titles for sources, and letters, tabs or turning-point numbers to jump. In lineage cards, names and sourced lines are linked.', 'body', 16, MUTED)
     d.text(55, FOOT+55, 'This poster records history and botany. It is not medical, legal or growing advice. Laws differ by place and change often.', 'body', 16, MUTED)
     d.text(3399, FOOT+27, 'Source register', 'strong', 16, TEAL, 'right', f'{REPOSITORY_URL}/blob/main/data/sources.tsv')
     d.text(3399, FOOT+55, 'How this poster was researched', 'strong', 16, TEAL, 'right', f'{REPOSITORY_URL}/blob/main/docs/research-intake.md')
     d.end()
-    # Exclude the version label itself so an unchanged chart can reproduce the release.
-    fingerprint = sha256('\n'.join(d.svg).encode('utf-8')).hexdigest()
-    print(f'Artwork SHA-256: {fingerprint}')
-    if PRINT_RELEASE_TAG and fingerprint == PRINT_RELEASE_ARTWORK_SHA256:
-        if CONTENT.drafts():
-            raise SystemExit(f'A print edition cannot contain drafts: {", ".join(CONTENT.drafts())}')
+
+
+def version_stamp(d, fingerprint, printed):
+    if printed:
         edition, label = f'Print edition {PRINT_RELEASE_TAG}', 'Original PDF'
     else:
         edition, label = f'Working proof {fingerprint[:12]}', 'Project'
@@ -928,8 +931,8 @@ def footer(d):
     d.end()
 
 
-def draw():
-    art = Artwork()
+def draw_artwork(source_ref='main'):
+    art = Artwork(source_ref)
     masthead(art)
     before_chart(art)
     turning_points(art)
@@ -940,6 +943,21 @@ def draw():
     lineage_cards(art)
     key(art)
     footer(art)
+    return art, routes
+
+
+def draw():
+    art, routes = draw_artwork()
+    # The version label and tag-specific URLs are derived from the artwork identity.
+    fingerprint = sha256('\n'.join([*art.svg, COVERAGE]).encode('utf-8')).hexdigest()
+    print(f'Artwork SHA-256: {fingerprint}')
+    printed = bool(PRINT_RELEASE_TAG and fingerprint == PRINT_RELEASE_ARTWORK_SHA256)
+    if printed:
+        drafts = CONTENT.drafts()
+        if drafts:
+            raise SystemExit(f'A print edition cannot contain drafts: {", ".join(drafts)}')
+        art, routes = draw_artwork(PRINT_RELEASE_TAG)
+    version_stamp(art, fingerprint, printed)
     art.finish()
     print(f'Drew {len(CARDS)} map entries and {routes} routes.')
 
