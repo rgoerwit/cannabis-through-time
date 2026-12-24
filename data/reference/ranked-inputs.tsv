@@ -9,7 +9,7 @@ small_cronquist	One species, two subspecies	1	lamarck	C. indica proposed	Naming	
 small_cronquist	One species, two subspecies	2	linnaeus	Cannabis sativa named	Naming	Sativa kept as the species and a subspecies	Register only
 genome_map	THC and CBD genes mapped	1	inheritance	THC and CBD inheritance	Influence	The mapped genes determine the types seen in crosses	Map route
 label_test	“Sativa” and “Indica” tested	1	lamarck	C. indica proposed	Naming	“Indica” becomes a retail label	Register only
-label_test	“Sativa” and “Indica” tested	2	strain_names	Strain names tested	Parallel	Store words and genetics part ways	Register only
+label_test	“Sativa” and “Indica” tested	2	strain_names	Same strain name, different plants	Parallel	Store words and genetics part ways	Register only
 pangenome	Cannabis pangenome	1	genome_map	THC and CBD genes mapped	Influence	Later genomes widen the picture	Register only
 cb1	Cannabinoid receptor cloned	1	thc	THC structure published	Influence	Receptor identified by its response to cannabinoids	Map route
 anandamide	Anandamide found	1	cb1	Cannabinoid receptor cloned	Influence	The receptor becomes the test for a natural partner	Map route
@@ -43,7 +43,7 @@ gelato	Gelato	2	gsc	Girl Scout Cookies	Descent	The Thin Mint form	P7
 acdc	ACDC	1	cannatonic	Cannatonic	Descent	Parent	Map route / P9
 lowryder	Lowryder	2	autoflower	Weedy hemp named	Naming	The name, in “Mexican Ruderalis”	Register only
 finola	FINOLA	1	divergence	Hemp and drug types part	Descent	A modern oilseed member of the hemp branch	P1
-hemp_types	CBD gene in fiber hemp	1	divergence	Hemp and drug types part	Descent	The fiber and seed branch of the crop	P1
+hemp_types	Hemp can carry the THC gene	1	divergence	Hemp and drug types part	Descent	The fiber and seed branch of the crop	P1
 acapulco_gold	Acapulco Gold	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	P2
 colombian_gold	Colombian Gold	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	P2
 thai	Thai landrace	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	P2

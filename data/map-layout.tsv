@@ -43,19 +43,19 @@ sherbert
 gelato						
 charlottes_web	2	1			Featured in a 2013 CNN story	
 lowryder	0	0.3			Early autoflower: blooms by age	
-hemp_types	1	0.3		Some hemp carries THC gene	A minority of plants in 62 varieties	
+hemp_types	1	0.3		Hemp can carry the THC gene	Up to 35% of plants in some varieties	
 us_hemp_amended	1	0.95		US hemp limit tightened	Total THC now counts, including THCA	US hemp amended
 dronabinol	1	0.6		Synthetic THC approved	US drug for chemotherapy nausea	
 nasem	0	0.6		Medical evidence weighed	Modest benefit: pain, nausea, spasticity	
-mn_patients	2	1		Patients mostly inhale	76% of Minnesota medical purchases	
+mn_patients	2	1		Patients mostly inhale	76% of Minnesota buys; pain is top reason	
 acdc	1	1			Mostly CBD · From Cannatonic?	
 cannatonic	1	0			Early CBD-rich plant · Type II	
 harlequin	2	0			CBD beside THC · Type II	
 sour_tsunami	0	1			Four years of breeding for CBD · Type III	
 hemp_hearts	1	0.1			Hulled seed · Canada, US	
 eu_hemp_area	0	0.5			33,020 ha, up 60% since 2015	
-us_hemp_crop	1	1		Fiber leads US hemp acres	Then flower, grain and planting seed	
-strain_names	1	0		Same name, different plant	Most of 30 store strains had a mismatch	
+us_hemp_crop	1	1		Fiber leads US hemp acres	Fiber 21,693 acres, flower 16,880	
+strain_names	1	0		Same name, different plant	DNA misfits in most of 30 store strains	
 auto_gene	0	1		An autoflowering gene found	Bloom no longer waits for long nights	
 italian_hemp	0				Carmagnola and other landraces	
 kentucky_hemp	2				Bred from Chinese hemp, now extinct	

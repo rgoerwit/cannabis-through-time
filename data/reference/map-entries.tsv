@@ -15,7 +15,7 @@ small_cronquist	1976 · D / One species, two subspecies / Its 0.3% THC line late
 ruderalis_seed	1984 · R / “Ruderalis” enters seed lists / Name put on Hungarian roadside hemp	Names & genomes	1970–95	2072	524	200	32	Cannabis	reported
 inheritance	2003 · T / THC or CBD is inherited / Crosses show a simple 1:2:1 pattern	Names & genomes	1996–2015	2416	564	200	32	Cannabis	verified
 genome_map	2019 · G / THC and CBD genes mapped / Separate genes, inherited together	Names & genomes	2016–26	2888	524	200	32	Cannabis	verified
-strain_names	2019 · G / Same name, different plant / Most of 30 store strains had a mismatch	Names & genomes	2016–26	2888	564	200	32	Cannabis	verified
+strain_names	2019 · G / Same name, different plant / DNA misfits in most of 30 store strains	Names & genomes	2016–26	2888	564	200	32	Cannabis	verified
 pangenome	2025 · G / 193 genomes compared / Diverse plants, little variety in THC genes / 12	Names & genomes	2016–26	3120	564	200	32	Cannabis	verified
 label_test	2021 · G / “Sativa” vs “Indica” labels / Little overall genetic difference	Names & genomes	2016–26	3176	604	200	32	Cannabis	verified
 early_seeds	c. 8000 BCE · F / Seeds at settlements / Japan, then China	Fiber, seed & food	10,000 BCE–499 CE	568	684	200	32	Cannabis	verified
@@ -34,9 +34,9 @@ felina	1960s · D / P1 / Félina / French hemp, still sold for seed	Fiber, seed 
 soviet_hemp_collection	1970–95 · D / Soviet hemp fields shrink / A major seed bank’s funds are cut	Fiber, seed & food	1970–95	2016	644	200	32	Cannabis	verified
 finola	1995 · D / P1 / FINOLA / Day-neutral oilseed from Russian strains	Fiber, seed & food	1970–95	2128	724	200	32	Cultivar	verified
 hemp_hearts	since 1998 · R / Hemp hearts as food / Hulled seed · Canada, US	Fiber, seed & food	1996–2015	2392	684	200	32	Cannabis	reported
-hemp_types	2020 · G / P1 / Some hemp carries THC gene / A minority of plants in 62 varieties	Fiber, seed & food	2016–26	2944	684	200	32	Cannabis	verified
+hemp_types	2020 · G / P1 / Hemp can carry the THC gene / Up to 35% of plants in some varieties	Fiber, seed & food	2016–26	2944	684	200	32	Cannabis	verified
 eu_hemp_area	2022 · D / European fiber hemp / 33,020 ha, up 60% since 2015	Fiber, seed & food	2016–26	3032	644	200	32	Cannabis	verified
-us_hemp_crop	2025 · D / Fiber leads US hemp acres / Then flower, grain and planting seed	Fiber, seed & food	2016–26	3176	684	200	32	Cannabis	verified
+us_hemp_crop	2025 · D / Fiber leads US hemp acres / Fiber 21,693 acres, flower 16,880	Fiber, seed & food	2016–26	3176	684	200	32	Cannabis	verified
 tunnug	c. 800 BCE · C / Tunnug-1 burial / Cannabis traces in hair, seeds in the mound	Ritual & social use	10,000 BCE–499 CE	568	764	200	32	Cannabis	verified
 yanghai	c. 700 BCE · C / Yanghai tomb / A large cannabis store with THC	Ritual & social use	10,000 BCE–499 CE	584	804	200	32	Cannabis	verified
 jirzankal	c. 500 BCE · C / Jirzankal braziers / Ritual smoking · Pamirs	Ritual & social use	10,000 BCE–499 CE	616	844	200	32	Cannabis	verified
@@ -69,7 +69,7 @@ acdc	by 2013 · R / P9 / ACDC / Mostly CBD · From Cannatonic?	Medicine & chemis
 charlottes_web	c. 2013 · R / P9 / Charlotte’s Web / Featured in a 2013 CNN story	Medicine & chemistry	1996–2015	2640	964	200	32	Cultivar	reported
 cbd_trial	2017 · T / CBD trial cuts seizures / In Dravet syndrome, a rare epilepsy	Medicine & chemistry	2016–26	2912	924	200	32	Cannabis	verified
 nasem	2017 · D / Medical evidence weighed / Modest benefit: pain, nausea, spasticity	Medicine & chemistry	2016–26	3056	884	200	32	Cannabis	verified
-mn_patients	2022–25 · D / Patients mostly inhale / 76% of Minnesota medical purchases	Medicine & chemistry	2016–26	3176	964	200	32	Cannabis	verified
+mn_patients	2022–25 · D / Patients mostly inhale / 76% of Minnesota buys; pain is top reason	Medicine & chemistry	2016–26	3176	964	200	32	Cannabis	verified
 south_asian	P2 / Ganja and charas plants / by 1839 · D / I / Type I · India and Nepal	Breeding & cultivars	1800–1936	1328	1100	208	40	Cannabis	verified
 tropical_landraces	P2 / Tropical landraces / past centuries · D / I / Type I · Thailand to Mexico	Breeding & cultivars	1800–1936	1328	1148	208	40	Cannabis	verified
 afghan_landraces	P3 / Afghan hashish plants / described 1929 · D / Short, early. Reach the West in the 1970s	Breeding & cultivars	1800–1936	1328	1196	208	40	Cannabis	verified
