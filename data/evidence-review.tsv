@@ -1,9 +1,9 @@
 claim	assessment	reasoning	sources
 Ren et al. 2021 used 104 accessions	Corrected	background1 says 104. The abstract says 110.	ren2021,background1
 Domestication happened 12,000 years ago	Qualified	That is a genomic estimate with a 95% interval of 6,458 to 15,728 years. Print it as approximate.	ren2021
-Cannabis was domesticated once, in East Asia	Debated	Ren et al. support a single origin. background2 reports sampling objections credited to McPartland, with no citation. Find it.	ren2021,background2
+Cannabis was domesticated once, in East Asia	Debated	Ren et al. support a single origin. McPartland’s critique has been read: it questions the sampling, the plant groups and the single mutation rate. See claim-variants.tsv.	ren2021,mcpartland2021,background2,background3
 Clarke and Merlin 2013 located the origin on the Tibetan Plateau	Corrected	background2 credits the 2013 book. The pollen synthesis is McPartland, Hegman and Long 2019.	mcpartland2019,background2
-O’Shaughnessy’s experiments date to 1839	Corrected	His text dates cases to November 1838. Publication dates vary by account.	oshaughnessy,background1
+O’Shaughnessy’s experiments date to 1839	Corrected	His text dates cases to November 1838. Publication dates vary by account.	oshaughnessy,background1,background3
 The Indian Hemp Drugs Commission found no harm	Narrowed	It found little harm in moderate use. It also said excess can harm and that the drugs do sometimes produce insanity.	ihdc1894,background1
 The Pazyryk burials date to the 5th century BCE	Conflict	background1 says 5th century and background2 says 3rd. Later work is reported to favor the 4th–3rd. Check before use.	background1,background2
 Jirzankal is the earliest direct evidence of psychoactive use	Superseded	Yanghai (2008) and Tunnug-1 (2026) report older material. The studies test different things, so avoid “first.”	ren2019,russo2008,gothenburg2026
@@ -29,3 +29,12 @@ Biscotti was bred by Cookies	Qualified	Connected dates its South Florida OG × G
 2004 dates the original Mendocino Purps clone	Qualified	The retrospective date concerns source material obtained for BC Bud Depot’s seed derivative. The original clone and its debated role in Granddaddy Purple remain undated.	weedmaps_mendo_history,leafly_mendocino_purps
 2008 gives the exact origin of Girl Scout Cookies	Qualified	2008 is a recollection about acquiring the Forum Cut. Other accounts disagree about early circulation. Print the 2012 documentation bound and retain the 2013 contest as a fixed milestone.	leafly_cookies_history,cup_amsterdam2013
 Mr. Nice Seeds bred the Kush Mints line used by Seed Junky	Qualified	Leafly credits Mr. Nice Seeds. The 2020 Liberty licensing announcement names Kush Mints among Seed Junky's creations, and 2019 industry coverage identifies Kush Mints #11 in the contemporary breeding pool. Credit Seed Junky for the charted line.	leafly_kush_mints,laweekly_strains2019,cse_seedjunky2020
+The 2025 US amendment caps total THC at 0.4 mg per container	Corrected	background3 merges two limits. The plant limit is 0.3% total THC. The 0.4 mg limit applies to each container of a final product.	usc_1639o,crs2026,background3
+Yanghai and Jirzankal show that growers understood seedless flower and potency	Too broad	background3 infers this from missing seeds and male parts. The Yanghai study leaves the purpose open.	russo2008,ren2019,background3
+Cannabis smoking is an African innovation	Debated	Duvall argues it. Two Ethiopian pipe bowls dated c. 1320 support early pipe smoking, but the date and the origin of pipes are disputed. Burning cannabis in braziers is older and Asian.	duvall2023,merlin2003,philips1983,ren2019,background3
+The Ebers Papyrus, Homer’s nepenthes, Hua Tuo’s anesthetic and qaneh bosem are cannabis	Unconfirmed	background3 lists all four and marks some as disputed. None was checked in an original text, so none is charted.	background3
+Queen Victoria was prescribed cannabis for menstrual pain	Unconfirmed	background3 repeats it without a record from the period.	background3
+The 2025 US hemp change takes effect in November 2026	Corrected	background3 gives November. Parts were postponed from 12 November to 11 December 2026.	crs2026,background3
+The 1961 treaty ends all traditional cannabis use within 25 years	Narrowed	The 25-year limit applied to countries that reserved the right to allow such uses. Medical and scientific use and hemp for fiber or seed stay allowed.	single_convention1961,background3
+Cannabis spread in Africa mostly after 1500	Qualified	background3 pairs this with African pipe smoking. Cannabis arrived by about 1000 and the Ethiopian pipe bowls are dated c. 1320, so both begin earlier.	duvall2019,vandermerwe1975,merlin2003,background3
+The Atharvaveda lists cannabis among five sacred plants	Debated	The text names bhaṅga. Sauthoff disputes the early reading and points to later Sanskrit sources that are secure.	sauthoff_ayurveda,background3

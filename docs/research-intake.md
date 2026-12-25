@@ -90,6 +90,8 @@ A verified claim still has to earn its space. Apply the [inclusion tests](archit
 
 The first two background files were registered as tier 5. They share an outline, carry no reference list and differ on several dates. They are useful for leads on origins, taxonomy and prohibition history. Much of their pharmacology is off topic. The errors found so far are in the evidence review.
 
+A third file, a PDF with references, was added later. Read [Corrections to the background PDF](background-corrections.md) before using anything in it.
+
 They say little or nothing about Africa, women's and household uses, food and building materials in detail, present-day growing methods, or the size of the current industry. Those are the best places to look next.
 
 The starter entries were checked mainly at abstract level. That is enough for a short label and too little for a detailed caption. Extra findings that have no row yet are in [starter-research-notes.md](starter-research-notes.md).
