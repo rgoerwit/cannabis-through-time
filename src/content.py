@@ -60,7 +60,7 @@ SELLER_SIGNALS = {'Store menu', 'Seed catalog'}
 SALE_SIGNALS = SELLER_SIGNALS | {'Orders'}
 SCORE_WEIGHTS = {'explains': 3, 'gap': 2, 'evidence': 2, 'prominence': 1}
 # Documentation that ships with the project. Everything else in docs/ is background.
-GUIDES = {'architecture.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'editorial-roadmap.md', 'historical-texts.md', 'macos-shell.md',
+GUIDES = {'architecture.md', 'background-corrections.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'editorial-roadmap.md', 'historical-texts.md', 'macos-shell.md',
           'reconstruction.md', 'research-intake.md'}
 
 

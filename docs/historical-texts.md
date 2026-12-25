@@ -41,7 +41,7 @@ What the texts opened so far show:
 - **Greek, Syriac, Arabic, Persian and Hebrew tradition:** the same remedies recur from Galen onward. Seed eases wind and dries semen. Juice or oil treats earache. The entries read from before about 1200 do not mention a high. Ibn al-Bayṭār, before 1248, is the first one found that joins the old remedies to hashish.
 - **China:** seed, root, leaf and flower have separate uses. Authorities disagree about which part *mafen* was.
 - **India:** Vaṅgasena (1050–1100) is usually called the first certain medical reference. An earlier verse on *indrāśana* may be cannabis and needs a Sanskrit specialist.
-- **Ethiopia:** no secure cannabis remedy has been found. Check any plant called *əṣä faris* for datura.
+- **Ethiopia:** no secure cannabis remedy has been found. Check any plant called *əṣä faris* for datura. Two pipe bowls from Lalibela Cave, dated c. 1320, are the main sign of early use there. The dating is disputed.
 
 Record the use as history. A remedy's age does not show that it worked.
 

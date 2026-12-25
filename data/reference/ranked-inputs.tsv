@@ -4,6 +4,7 @@ divergence	Hemp and drug types part	1	domestication	East Asian domestication	Des
 chinese_landraces	Ancestral pool survives	1	domestication	East Asian domestication	Descent	Living descendants of the basal pool	Register only
 jirzankal	Jirzankal braziers	1	tunnug	Tunnug-1 burial	Parallel	Psychoactive cannabis in burial rites	Map route
 jirzankal	Jirzankal braziers	2	yanghai	Yanghai tomb cache	Parallel	Psychoactive cannabis placed with the dead	Register only
+jirzankal	Jirzankal braziers	3	herodotus_hemp	Herodotus on hemp	Parallel	Hemp burned on hot stones after a burial	Register only
 lamarck	C. indica proposed	1	linnaeus	Cannabis sativa named	Naming	Lamarck splits a second species from Linnaeus’s one	Map route
 small_cronquist	One species, two subspecies	1	lamarck	C. indica proposed	Naming	Indica kept as a subspecies	Map route
 small_cronquist	One species, two subspecies	2	linnaeus	Cannabis sativa named	Naming	Sativa kept as the species and a subspecies	Register only
@@ -109,4 +110,6 @@ indoor	Indoor seizures rise	1	camp_raids	California raids outdoor crops	Influenc
 dutch_seed_trade	Dutch sell seed of US lines	1	skunk1	Skunk #1	Influence	Skunk becomes a founding Dutch seed line	Register only
 dutch_seed_trade	Dutch sell seed of US lines	2	haze	Haze	Influence	Haze becomes a founding Dutch seed line	Register only
 dutch_seed_trade	Dutch sell seed of US lines	3	northern_lights	Northern Lights	Influence	Northern Lights becomes a founding Dutch seed line	Register only
+africa_atlantic	Drug cannabis goes west	1	african_pipes	Africans smoke cannabis in pipes	Influence	Smoking cannabis travels west with enslaved Africans	Map route
 ruderalis_seed	Seed sellers adopt “ruderalis”	1	autoflower	Weedy hemp named	Naming	The botanical name, applied to roadside hemp	Map route
+us_schedule_three	US eases medical cannabis	1	us_schedule_one	US puts cannabis in Schedule I	Influence	The 2026 rule moves some marijuana out of the 1970 class	Register only

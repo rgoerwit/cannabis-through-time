@@ -18,7 +18,8 @@ genome_map	2019 · G / THC and CBD genes mapped / Separate genes, inherited toge
 strain_names	2019 · G / Same name, different plant / DNA misfits in most of 30 store strains	Names & genomes	2016–26	2888	564	200	32	Cannabis	verified
 pangenome	2025 · G / 193 genomes compared / Diverse plants, little variety in THC genes / 12	Names & genomes	2016–26	3120	564	200	32	Cannabis	verified
 label_test	2021 · G / “Sativa” vs “Indica” labels / Little overall genetic difference	Names & genomes	2016–26	3176	604	200	32	Cannabis	verified
-early_seeds	c. 8000 BCE · F / Seeds at settlements / Japan, then China	Fiber, seed & food	10,000 BCE–499 CE	568	684	200	32	Cannabis	verified
+early_seeds	c. 8000 BCE · F / Seeds at settlements / Japan, then China	Fiber, seed & food	10,000 BCE–499 CE	568	644	200	32	Cannabis	verified
+herodotus_hemp	c. 440 BCE · D / Herodotus on hemp / Thracian cloth, Scythian smoke baths	Fiber, seed & food	10,000 BCE–499 CE	608	684	200	32	Cannabis	verified
 five_grains	Han-era account · D / China’s Five Grains / One Han-era list includes hempseed	Fiber, seed & food	10,000 BCE–499 CE	616	724	200	32	Cannabis	verified
 hemp_sackcloth	560s · D / Hemp sackcloth for a nurse / He sells his clothes to give to the poor	Fiber, seed & food	500–1499	864	644	200	32	Cannabis	verified
 slone_retting	7th–8th c. · F / Hemp in a Polish lake / Soaking frees fiber. Some still survives	Fiber, seed & food	500–1499	864	684	200	32	Cannabis	verified
@@ -38,10 +39,10 @@ hemp_types	2020 · G / P1 / Hemp can carry the THC gene / Up to 35% of plants in
 eu_hemp_area	2022 · D / European fiber hemp / 33,020 ha, up 60% since 2015	Fiber, seed & food	2016–26	3032	644	200	32	Cannabis	verified
 us_hemp_crop	2025 · D / Fiber leads US hemp acres / Fiber 21,693 acres, flower 16,880	Fiber, seed & food	2016–26	3176	684	200	32	Cannabis	verified
 tunnug	c. 800 BCE · C / Tunnug-1 burial / Cannabis traces in hair, seeds in the mound	Ritual & social use	10,000 BCE–499 CE	568	764	200	32	Cannabis	verified
-yanghai	c. 700 BCE · C / Yanghai tomb / A large cannabis store with THC	Ritual & social use	10,000 BCE–499 CE	584	804	200	32	Cannabis	verified
-jirzankal	c. 500 BCE · C / Jirzankal braziers / Ritual smoking · Pamirs	Ritual & social use	10,000 BCE–499 CE	616	844	200	32	Cannabis	verified
+arad_altar	c. 750–715 BCE · C / Cannabis on an altar / Judah; frankincense on a second altar	Ritual & social use	10,000 BCE–499 CE	584	804	200	32	Cannabis	verified
+jirzankal	c. 500 BCE · C / Jirzankal braziers / Burned in braziers at burials · Pamirs	Ritual & social use	10,000 BCE–499 CE	616	844	200	32	Cannabis	verified
 awa_hemp	807 · D / Hemp for an emperor’s rite / Cloth sent from Awa, Japan	Ritual & social use	500–1499	864	764	200	32	Cannabis	verified
-africa	by c. 1000 CE · D / Cannabis reaches Africa / From Asia, over 1,000 years ago	Ritual & social use	500–1499	864	804	200	32	Cannabis	verified
+african_pipes	c. 1320 · C / Africans smoke it in pipes / Arrived by 1000. Ethiopian water pipes	Ritual & social use	500–1499	864	804	200	32	Cannabis	verified
 weed_wine_debate	early 1400s · D / Weed and Wine argue it out / Turkic debate tale. Honey ends the fight	Ritual & social use	500–1499	864	844	200	32	Cannabis	verified
 nanak_bhang	c. 1500 · D / Guru Nanak on bhang / Awe of God is his cannabis	Ritual & social use	1500–1799	1104	764	184	32	Cannabis	verified
 hempseed_divination	1714 · D / Hempseed love charm / Folk rite in an English poem	Ritual & social use	1500–1799	1104	844	184	32	Cannabis	verified
@@ -152,9 +153,12 @@ ihdc	1893–94 · D / Indian Hemp Commission / Found little harm in moderate use
 mexico_ban	1920 · D / Mexico’s national ban / For largely domestic reasons / 6	Law & trade	1800–1936	1336	1460	200	32	Cannabis	verified
 geneva	1925 · D / Cannabis enters drug treaty / Egypt raises hashish at Geneva	Law & trade	1800–1936	1336	1500	200	32	Cannabis	verified
 tax_act	1937 · D / US Marihuana Tax Act / $1 an ounce if registered, $100 if not / 7	Law & trade	1937–69	1584	1460	200	32	Cannabis	verified
+wartime_hemp	peak 1943–44 · D / War brings US hemp back / Jute and abaca imports are cut off	Law & trade	1937–69	1600	1420	200	32	Cannabis	verified
+single_convention	1961 · D / UN treaty limits cannabis / Medical or science use only; hemp exempt	Law & trade	1937–69	1616	1500	200	32	Cannabis	verified
+us_schedule_one	1970 · D / US puts it in Schedule I / Strictest drug list, with heroin and LSD	Law & trade	1970–95	1864	1420	200	32	Cannabis	verified
 camp_raids	from 1983 · D / California crop raids / Crews target outdoor plants	Law & trade	1970–95	1880	1460	200	32	Cannabis	verified
-paraquat_scare	1978 · D / Poisoned pot scare / US-backed spraying in Mexico	Law & trade	1970–95	1888	1420	200	32	Cannabis	verified
 dutch_seed_trade	early 1980s · R / Dutch sell seed of US lines / Skunk, Haze, Northern Lights	Law & trade	1970–95	1944	1500	200	32	Cannabis	reported
+paraquat_scare	1978 · D / Poisoned pot scare / US-backed spraying in Mexico	Law & trade	1970–95	2096	1420	200	32	Cannabis	verified
 green_merchant	1989 · D / Raids on grow suppliers / Seed and equipment sellers targeted	Law & trade	1970–95	2128	1460	200	32	Cannabis	verified
 california_prop215	1996 · D / California medical use / AIDS campaigners win a statewide vote	Law & trade	1996–2015	2368	1420	200	32	Cannabis	verified
 uruguay	2013 · D / Uruguay legalizes adult use / World first: grow, join a club or buy	Law & trade	1996–2015	2592	1460	200	32	Cannabis	verified
@@ -162,4 +166,5 @@ us_law	2018 · D / US law redefines hemp / Up to 0.3% delta-9 THC. THCA not name
 vaping_products_2019	2019 · D / Vape oil lung injuries / Tied to an additive, vitamin E acetate	Law & trade	2016–26	2888	1460	200	32	Cannabis	verified
 canada	2018 · D / Canada legalizes adult use / October 2018. Edibles a year later	Law & trade	2016–26	2912	1500	200	32	Cannabis	verified
 us_hemp_amended	2025–26 · D / US hemp limit tightened / Total THC now counts, including THCA / 13	Law & trade	2016–26	3160	1460	200	32	Cannabis	verified
+us_schedule_three	April 2026 · D / US eases medical cannabis / Moved off the strictest list. Rest stays	Law & trade	2016–26	3176	1420	200	32	Cannabis	verified
 germany	2024 · D / Germany eases its law / Adults may possess and grow limited amounts	Law & trade	2016–26	3176	1500	200	32	Cannabis	verified
