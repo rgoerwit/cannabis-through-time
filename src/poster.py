@@ -23,8 +23,8 @@ SUBTITLE = 'How the plant evolved, was domesticated and became part of human lif
 COVERAGE = 'Coverage through December 2026'
 # The release tag belongs to this exact rendering of the chart. Leave both empty
 # until the first print release. See CONTRIBUTING.md.
-PRINT_RELEASE_TAG = 'print-2026-12-24'
-PRINT_RELEASE_ARTWORK_SHA256 = 'b0234c34f1374a3681f58a59c9af50b5e7f0cbd7a951ea5e339a9523b02b0c38'
+PRINT_RELEASE_TAG = 'print-2026-12-24-r2'
+PRINT_RELEASE_ARTWORK_SHA256 = '986a50e73ca975b123e8b67039af48ff6d6df2fd613765669a85dabf68c5fa45'
 
 OUTPUT = Path(environ.get('POSTER_OUTPUT_DIR', ROOT / 'build'))
 # Both sheets are drawn 3,456 units wide and scaled to the paper. The smaller sheet is

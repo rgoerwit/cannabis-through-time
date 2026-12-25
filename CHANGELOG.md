@@ -2,6 +2,14 @@
 
 Add one section for each tagged release, newest first, with one to three short bullets about changes a reader can see. See [print releases](CONTRIBUTING.md#print-releases).
 
+## print-2026-12-24-r2
+
+Second print edition, 48 × 32 inches.
+
+- Adds the cannabis altar at Arad, Herodotus on hemp, and early African pipe smoking, with an arrow to its later spread west.
+- Adds wartime US hemp, the 1961 UN treaty, US Schedule I in 1970 and the April 2026 move of medical cannabis off that list.
+- Moves the Yanghai tomb to the reference list and folds cannabis reaching Africa into the pipes card.
+
 ## print-2026-12-24
 
 First print edition, 48 × 32 inches.
