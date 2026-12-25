@@ -18,7 +18,7 @@ acapulco_gold	Acapulco Gold	Mexican		Mexico	Seed				THC 18%, CBG 1%	Caryophyllen
 colombian_gold	Colombian Gold	Colombian		Colombia	Seed						Flower		tropical_landraces	Seller	Named in accounts of Skunk #1. Its own history was not found.	sensi_skunk,cannaconnection_skunk
 thai	Thai landrace	Thai		Thailand	Seed						Flower		tropical_landraces	Seller	Named in several pedigrees. No single source line is documented.	weedmaps_haze,leafly_blueberry
 hindu_kush	Hindu Kush			Afghanistan and Pakistan	Seed				THC 19%, CBG 1%	Limonene	Resin, Flower		afghan_landraces	Seller	Leafly lists OG Kush and Purple Kush as offspring. The name also travels without the plant.	leafly_hindu_kush
-maui_wowie	Maui Wowie		Maui Waui	Hawaii					THC 19%	Myrcene	Flower	?:Hawaiian, ?:Unknown		Seller	The second parent is unknown and the page gives no date.	leafly_maui_wowie
+maui_wowie	Maui Wowie		Maui Waui	Hawaii					THC 19%	Myrcene	Flower	hawaiian, ?:Unknown		Disputed	Leafly says Hawaiian × unknown. Weedmaps names a Jamaican landrace and says the exact genetics are lost.	leafly_maui_wowie,weedmaps_maui
 blueberry	Blueberry			United States					THC 17%, CBG 1%	Myrcene	Flower		thai	Disputed	The description says Purple Thai × Thai. The pedigree box says Afghani and Thai.	leafly_blueberry
 big_bud	Big Bud			United States and Netherlands					THC 14%	Pinene	Flower		northern_lights, skunk1, afghan_landraces	Seller	The description names three ancestors and the box two. Kept off the chart: one survey source.	leafly_big_bud
 mendocino_purps	Mendocino Purps	Mendo Purps		California	Clone						Flower			Unknown	No parents given. BC Bud Depot later made a seed line.	leafly_mendocino_purps
@@ -34,7 +34,7 @@ strawberry_cough	Strawberry Cough			Not stated					THC 19%, CBG 1%	Myrcene	Flowe
 granddaddy_purple	Granddaddy Purple	GDP	GDP, Grand Daddy Purp	Not stated					THC 17%	Myrcene	Flower		mendocino_purps, skunk1, afghan_landraces	Disputed	Leafly says Estes popularized it. Others say Big Bud × Purple Urkle.	leafly_granddaddy_purple
 blue_dream	Blue Dream			Not stated					THC 21%	Myrcene	Flower	blueberry, haze		Seller	No breeder or date on the page read.	leafly_blue_dream
 green_crack	Green Crack		Green Crush, Mango Crack	Not stated					THC 17%, CBG 1%	Myrcene	Flower	skunk1, ?:Unknown		Seller	Also sold as Green Crush and Mango Crack.	leafly_green_crack
-pineapple_express	Pineapple Express			Not stated					THC 20%, CBG 1%	Myrcene	Flower	trainwreck, ?:Hawaiian		Seller	Made famous by a 2008 film, which does not date the plant.	leafly_pineapple_express
+pineapple_express	Pineapple Express			Not stated					THC 20%, CBG 1%	Myrcene	Flower	trainwreck, hawaiian		Seller	Made famous by a 2008 film, which does not date the plant.	leafly_pineapple_express
 super_lemon_haze	Super Lemon Haze		SLH	Netherlands					THC 19%, CBG 1%	Terpinolene	Flower	super_silver_haze, ?:Lemon Skunk		Seller	Leafly calls it a two-time Cannabis Cup winner without giving years.	leafly_super_lemon_haze
 animal_cookies	Animal Cookies	Animal Cookies		Not stated					THC 19%	Caryophyllene	Flower	gsc, ?:Fire OG		Seller	No breeder or date.	leafly_animal_cookies
 tangie	Tangie			Not stated					THC 17%, CBG 1%	Myrcene	Flower	skunk1, ?:California Orange		Seller	Described as a remake of a 1990s favorite. DNA Genetics sells it.	leafly_tangie,dna_catalog
@@ -84,3 +84,6 @@ white_truffle	White Truffle			Michigan					THC 24%	Caryophyllene	Flower	?:Gorill
 south_asian	South Asian ganja and charas plants	South Asian		India and Nepal	Seed						Flower, Resin		divergence	Genotype	The custom is older than the text. Landraces collected in the 1970s–1990s had THC to CBD ratios of 7 or more.	oshaughnessy,mcpartland_small2020
 tropical_landraces	Tropical landraces	tropical		Southeast Asia, Africa and the Americas	Seed						Flower		south_asian	Genotype	Arrival dates differ by region and are not settled here.	mcpartland2018,mcpartland_small2020
 afghan_landraces	Afghan hashish plants	Afghan		Afghanistan and neighbors	Seed						Resin			Unknown	Vavilov and Bukinich described them. The plants are older. THC to CBD ratios fell below 7.	mcpartland_small2020,mcpartland2018
+apple_fritter	Apple Fritter			Not stated					THC 24%	Caryophyllene	Flower	animal_cookies, ?:Sour Apple		Seller	Credited to Lumpy’s Flowers. Leafly calls the cross reported. No date.	leafly_apple_fritter
+lemon_cherry_gelato	Lemon Cherry Gelato		LCG	Not stated					THC 20%	Caryophyllene	Flower	gsc, sherbert		Disputed	Credited to Backpackboyz. Leafly says it may be Gelato bagseed or a type of Runtz, and that samples under the name vary.	leafly_lemon_cherry_gelato
+hawaiian	Hawaiian plants	Hawaiian		Hawaii	Seed						Flower		tropical_landraces	Disputed	Named in seller pedigrees. No single source line is documented.	king_cannabible2001,leafly_hawaiian

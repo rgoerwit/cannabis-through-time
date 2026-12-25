@@ -38,9 +38,9 @@ og_kush	OG Kush	1	chemdog	Chemdog	Descent	Possible parent	Map route / P6
 og_kush	OG Kush	2	hindu_kush	Hindu Kush	Descent	Earlier ancestor	Map route / P3
 gsc	Girl Scout Cookies	1	og_kush	OG Kush	Descent	An OG Kush type	Map route / P7
 gsc	Girl Scout Cookies	2	durban_poison	Durban Poison	Descent	A Durban hybrid called F1 Durban	Map route / P7
-sherbert	Sherbert	1	gsc	Girl Scout Cookies	Descent	One parent	P7
-gelato	Gelato	1	sherbert	Sherbert	Descent	One parent	P7
-gelato	Gelato	2	gsc	Girl Scout Cookies	Descent	The Thin Mint form	Map route / P7
+sherbert	Sherbert	1	gsc	Girl Scout Cookies	Descent	One parent	Map route / P7
+gelato	Gelato	1	sherbert	Sherbert	Descent	One parent	Map route / P7
+gelato	Gelato	2	gsc	Girl Scout Cookies	Descent	The Thin Mint form	P7
 acdc	ACDC	1	cannatonic	Cannatonic	Descent	Parent	Map route / P9
 lowryder	Lowryder	1	northern_lights	Northern Lights	Descent	Northern Lights #2, one of three reported parents	Map route / P9
 lowryder	Lowryder	2	autoflower	Weedy hemp named	Naming	The name, in “Mexican Ruderalis”	Map letter A
@@ -49,7 +49,9 @@ hemp_types	Hemp can carry the THC gene	1	divergence	Hemp and drug types part	Des
 acapulco_gold	Acapulco Gold	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	Map route / P2
 colombian_gold	Colombian Gold	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	Map route / P2
 thai	Thai landrace	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	Map route / P2
+hawaiian	Hawaiian plants	1	tropical_landraces	Tropical landraces	Descent	Imported tropical seed	Map route
 hindu_kush	Hindu Kush	1	afghan_landraces	Afghan hashish plants	Descent	Earlier ancestor	Map route / P3
+maui_wowie	Maui Wowie	1	hawaiian	Hawaiian plants	Descent	One reported parent	Map route
 blueberry	Blueberry	1	thai	Thai landrace	Descent	Earlier ancestor	Map route / P5
 trainwreck	Trainwreck	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	Register only
 trainwreck	Trainwreck	2	afghan_landraces	Afghan hashish plants	Descent	Earlier ancestor	Register only
@@ -68,6 +70,7 @@ blue_dream	Blue Dream	1	blueberry	Blueberry	Descent	Parent	Map route / P5
 blue_dream	Blue Dream	2	haze	Haze	Descent	Parent	Map route / P5
 green_crack	Green Crack	1	skunk1	Skunk #1	Descent	Parent	Map route
 pineapple_express	Pineapple Express	1	trainwreck	Trainwreck	Descent	Parent	Map route / P5
+pineapple_express	Pineapple Express	2	hawaiian	Hawaiian plants	Descent	Parent	Map route / P5
 super_lemon_haze	Super Lemon Haze	1	super_silver_haze	Super Silver Haze	Descent	Parent	Map route / P4
 animal_cookies	Animal Cookies	1	gsc	Girl Scout Cookies	Descent	Parent	Map route
 tangie	Tangie	1	skunk1	Skunk #1	Descent	Parent	Map route
@@ -76,7 +79,7 @@ gmo	GMO Cookies	2	gsc	Girl Scout Cookies	Descent	Parent	P6
 animal_mints	Animal Mints	1	animal_cookies	Animal Cookies	Descent	Parent	Map route / P8
 tropicana_cookies	Tropicana Cookies	1	gsc	Girl Scout Cookies	Descent	Parent	Map route / P8
 tropicana_cookies	Tropicana Cookies	2	tangie	Tangie	Descent	Parent	Map route / P8
-purple_punch	Purple Punch	1	granddaddy_purple	Granddaddy Purple	Descent	Parent	Map route / P5
+purple_punch	Purple Punch	1	granddaddy_purple	Granddaddy Purple	Descent	Parent	P5
 dosidos	Do-Si-Dos	1	gsc	Girl Scout Cookies	Descent	Parent	P6
 dosidos	Do-Si-Dos	2	face_off_og	Face Off OG	Descent	Parent	P6
 wedding_cake	Wedding Cake	1	animal_mints	Animal Mints	Descent	Parent	Map route / P8
@@ -84,7 +87,7 @@ wedding_cake	Wedding Cake	2	triangle_kush	Triangle Kush	Descent	Parent	P8
 mac	MAC	1	alien_cookies	Alien Cookies	Descent	Parent	Register only
 kush_mints	Kush Mints	1	animal_mints	Animal Mints	Descent	Parent	Map route / P8
 kush_mints	Kush Mints	2	bubba_kush	Bubba Kush	Descent	Parent	P8
-mimosa	Mimosa	1	purple_punch	Purple Punch	Descent	Parent	Map route / P5
+mimosa	Mimosa	1	purple_punch	Purple Punch	Descent	Parent	P5
 biscotti	Biscotti	1	gelato	Gelato	Descent	Parent	Register only
 runtz	Runtz	1	zkittlez	Zkittlez	Descent	Parent	Map route / P7
 runtz	Runtz	2	gelato	Gelato	Descent	Parent	Map route / P7

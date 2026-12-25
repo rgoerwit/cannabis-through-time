@@ -45,11 +45,8 @@ chemdog	sour_diesel	Route
 durban_poison	gsc	Route
 trainwreck	pineapple_express	Route
 gsc	animal_cookies	Route
-gsc	gelato	Route
 gsc	tropicana_cookies	Route
 tangie	tropicana_cookies	Route
-granddaddy_purple	purple_punch	Route
-purple_punch	mimosa	Route
 animal_cookies	animal_mints	Route
 animal_mints	wedding_cake	Route
 animal_mints	kush_mints	Route
@@ -67,3 +64,8 @@ acapulco_gold	haze	Route
 northern_lights	lowryder	Route
 autoflower	lowryder	Letter A
 lowryder	autoflower_hemp	Route
+gsc	sherbert	Route
+sherbert	gelato	Route
+tropical_landraces	hawaiian	Route
+hawaiian	maui_wowie	Route
+hawaiian	pineapple_express	Route

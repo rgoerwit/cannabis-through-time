@@ -40,7 +40,8 @@ Follow these steps in order.
 3. **Trace back.** Record the two parents, then their parents, until you reach a landrace or an honest "unknown." Record what kind of evidence stands behind each step.
 4. **Fill the gaps.** `make research` lists parents that several pedigrees name but the poster lacks, and names sold in several places that are not charted. A missing ancestor shared by two families is worth more than another new cross.
 5. **Check the plant, not just the name.** Look for what changed: leaf and habit, flowering, sex, resin, chemistry, use. The [botany guide](botany-guide.md#what-to-record-for-a-cultivar) lists the traits. If a new cross repeats its parents in all of these, the roster is enough.
-6. **Choose a place.** Compare it with its neighbors, then use `Map`, `Card` or `Register`. Plants that miss the cut stay in `cultivars.tsv` for next time.
+6. **Score it.** Run `make scores` to see whether it sells, whether breeders build on it, or both. [Market scoring](market-scoring.md) explains the points and the exceptions.
+7. **Choose a place.** Compare it with its neighbors, then use `Map`, `Card` or `Register`. Plants that miss the cut stay in `cultivars.tsv` for next time.
 
 ### Regional strains and landraces
 
