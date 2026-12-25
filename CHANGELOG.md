@@ -2,6 +2,14 @@
 
 Add one section for each tagged release, newest first, with one to three short bullets about changes a reader can see. See [print releases](CONTRIBUTING.md#print-releases).
 
+## print-2026-12-24-r3
+
+Third print edition, 48 × 32 inches.
+
+- Connects every plant in the breeding lane with arrows, colored by the plant they leave, and chooses plants by what sells and what breeders build on.
+- Adds Lowryder’s parents, autoflower hemp, Sherbert, Maui Wowie and Hawaiian plants. Some other cultivars move to the lineage cards or off the poster.
+- Rewords the vomiting syndrome, THC receptor, brain molecule and intoxication cards.
+
 ## print-2026-12-24-r2
 
 Second print edition, 48 × 32 inches.
