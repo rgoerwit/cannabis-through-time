@@ -168,6 +168,7 @@ Every source found so far, with its address and what was read. This page is gene
 
 | Source | ID | Read | Uses | Notes |
 | --- | --- | --- | --- | --- |
+| [Beverage Digest 2026, Hemp THC federal ban now in effect](<https://www.beverage-digest.com/articles/1512-hemp-thc-federal-ban-now-in-effect>) | `beveragedigest2026` | Partial, 2026-12-24 | 1 | Free preview only, dated 22 December 2026. Says the federal limits took effect on 11 December. |
 | [CMS expert guide, Cannabis law and legislation in Germany](<https://cms.law/en/int/expert-guides/cms-expert-guide-to-a-legal-roadmap-to-cannabis/germany>) | `cms_germany` | Partial, 2026-12-23 | 1 | Law-firm guide. Replace with the Federal Law Gazette text. |
 | [Emily Hobelmann, Lost Coast Outpost, LoCO On the Pot: Weed Strains (2014)](<https://lostcoastoutpost.com/2014/jul/20/loco-pot/>) | `lostcoast_trainwreck2014` | Partial, 2026-12-24 | 1 | The writer recalls Trainwreck by name on arriving in Humboldt County in 1995. |
 | [Fred Gardner, Project CBD coverage, O’Shaughnessy’s (Summer 2010)](<https://beyondthc.com/wp-content/uploads/2013/08/CBD-2010.pdf#page=2>) | `oshaughnessy_cbd2010` | Partial, 2026-12-24 | 1 | Pages 41–42 name Harlequin and report the CBD result for a contemporary specimen. |
