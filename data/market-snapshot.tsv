@@ -1,161 +1,230 @@
-observed_on	source	signal	name	cultivar_id	match	rank	form	detail
-2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	1	All forms	
-2026-12	leafly_top2026	Orders	Pineapple Express	pineapple_express	Same name	2	All forms	
-2026-12	leafly_top2026	Orders	Granddaddy Purple	granddaddy_purple	Same name	3	All forms	
-2026-12	leafly_top2026	Orders	Sour Diesel	sour_diesel	Same name	4	All forms	
-2026-12	leafly_top2026	Orders	Strawberry Cough	strawberry_cough	Same name	5	All forms	
-2026-12	leafly_top2026	Orders	Wedding Cake	wedding_cake	Same name	6	All forms	
-2026-12	leafly_top2026	Orders	Maui Wowie	maui_wowie	Same name	7	All forms	
-2026-12	leafly_top2026	Orders	Gelato	gelato	Same name	8	All forms	
-2026-12	blackbear_menu	Store menu	Lemon Fresh				Flower	
-2026-12	blackbear_menu	Store menu	Gummibears				Flower	
-2026-12	blackbear_menu	Store menu	MAC Stomper	mac	Descendant		Flower	
-2026-12	blackbear_menu	Store menu	Forbidden Blueprint				Flower	
-2026-12	blackbear_menu	Store menu	Gorilla Zkittlez	zkittlez	Descendant		Flower	
-2026-12	blackbear_menu	Store menu	Super Boof	super_boof	Same name		Flower	
-2026-12	blackbear_menu	Store menu	Fat Bomb				Flower	
-2026-12	blackbear_menu	Store menu	Gastronaut				Flower	
-2026-12	blackbear_menu	Store menu	Cap Junky	cap_junky	Same name		Flower	
-2026-12	blackbear_menu	Store menu	Hippie Crasher				Flower	
-2026-12	blackbear_menu	Store menu	Candy Blues				Flower	
-2026-12	blackbear_menu	Store menu	Brownie Scout				Flower	
-2026-12	blackbear_menu	Store menu	Animal Scout				Flower	
-2026-12	blackbear_menu	Store menu	Runtz S1	runtz	Same name		Flower	
-2026-12	blackbear_menu	Store menu	Evercrisp				Flower	
-2026-12	blackbear_menu	Store menu	Beaver Cookies				Flower	
-2026-12	blackbear_menu	Store menu	Chem n’ Cookies				Flower	
-2026-12	blackbear_menu	Store menu	Franken Pine				Flower	
-2026-12	blackbear_menu	Store menu	Jack’s Delight				Flower	
-2026-12	blackbear_menu	Store menu	Afternoon Delight #4				Flower	
-2026-12	blackbear_menu	Store menu	Durban Z	durban_poison	Descendant		Flower	
-2026-12	blackbear_menu	Store menu	Bananaconda				Flower	
-2026-12	blackbear_menu	Store menu	GMO Punch	gmo	Descendant		Flower	
-2026-12	blackbear_menu	Store menu	Acai Sherbert				Flower	
-2026-12	blackbear_menu	Store menu	Garlic Death				Flower	
-2026-12	blackbear_menu	Store menu	Velvet Glove				Flower	
-2026-12	blackbear_menu	Store menu	Animal Face	animal_face	Same name		Flower	
-2026-12	blackbear_menu	Store menu	Sunset Sherbet				Preroll	
-2026-12	blackbear_menu	Store menu	Sunset Tea				Preroll	
-2026-12	blackbear_menu	Store menu	Blue Zushi				Preroll	
-2026-12	blackbear_menu	Store menu	Mike’s Strawberry Lemonade				Preroll	
-2026-12	blackbear_menu	Store menu	Grape Canyon Zkittlez	zkittlez	Descendant		Preroll	
-2026-12	blackbear_menu	Store menu	Gogurtz				Preroll	
-2026-12	blackbear_menu	Store menu	Super Sour Diesel	sour_diesel	Same name		Vape	
-2026-12	blackbear_menu	Store menu	Skywalker OG				Vape	
-2026-12	blackbear_menu	Store menu	OG Kush	og_kush	Same name		Vape	
-2026-12	blackbear_menu	Store menu	Grand Daddy Purple	granddaddy_purple	Same name		Vape	
-2026-12	blackbear_menu	Store menu	Maui Wowie	maui_wowie	Same name		Vape	
-2026-12	mnthc_menu	Store menu	Grape Canyon Zkittlez	zkittlez	Descendant		Flower	
-2026-12	mnthc_menu	Store menu	Soap				Flower	
-2026-12	mnthc_menu	Store menu	Guava				Flower	
-2026-12	mnthc_menu	Store menu	Cap Junky	cap_junky	Same name		Flower	
-2026-12	mnthc_menu	Store menu	Grape Cream Cake				Flower	
-2026-12	mnthc_menu	Store menu	Donny Burger	donny_burger	Same name		Flower	
-2026-12	mnthc_menu	Store menu	Bubble Bath				Flower	
-2026-12	mnthc_menu	Store menu	Zoap	zoap	Same name		Flower	
-2026-12	mnthc_menu	Store menu	Fight Club				Flower	
-2026-12	mnthc_menu	Store menu	Gods Breath				Flower	
-2026-12	mnthc_menu	Store menu	Bangkok Purple				Flower	
-2026-12	mnthc_menu	Store menu	MAC Stomper	mac	Descendant		Flower	
-2026-12	mnthc_menu	Store menu	Blue Limeade				Flower	
-2026-12	mnthc_menu	Store menu	Blue Nrdz				Flower	
-2026-12	mnthc_menu	Store menu	Lemon Meringue				Flower	
-2026-12	mnthc_menu	Store menu	Blue Dream	blue_dream	Same name		Preroll	
-2026-12	mnthc_menu	Store menu	Hyperion				Preroll	
-2026-12	mnthc_menu	Store menu	Garlic Jam				Preroll	
-2026-12	mnthc_menu	Store menu	Blueberry Octane				Preroll	
-2026-12	mnthc_menu	Store menu	Cherry Kush				Preroll	
-2026-12	mnthc_menu	Store menu	Government Oranges				Preroll	
-2026-12	mnthc_menu	Store menu	Purple Octane				Preroll	
-2026-12	mnthc_menu	Store menu	Northern Lights	northern_lights	Same name		Vape	
-2026-12	mnthc_menu	Store menu	Jack Herer	jack_herer	Same name		Vape	
-2026-12	mnthc_menu	Store menu	Super Lemon Haze	super_lemon_haze	Same name		Vape	
-2026-12	mnthc_menu	Store menu	Green Crack	green_crack	Same name		Vape	
-2026-12	mnthc_menu	Store menu	Super Sour Diesel	sour_diesel	Same name		Vape	
-2026-12	mnthc_menu	Store menu	Grand Daddy Purple	granddaddy_purple	Same name		Vape	
-2026-12	mnthc_menu	Store menu	Train Wreck	trainwreck	Same name		Vape	
-2026-12	northatlantic	Seed catalog	Purple Lemonade Auto			1	Seed	
-2026-12	northatlantic	Seed catalog	Gorilla Cookies Auto			2	Seed	
-2026-12	northatlantic	Seed catalog	Acapulco Gold	acapulco_gold	Same name	3	Seed	
-2026-12	northatlantic	Seed catalog	Mandarin Cookies V2			4	Seed	
-2026-12	northatlantic	Seed catalog	PhenoHunters			5	Seed	
-2026-12	northatlantic	Seed catalog	Blue Dream Auto			6	Seed	Autoflowering listing. Parentage was not verified.
-2026-12	northatlantic	Seed catalog	Blackberry Auto			7	Seed	
-2026-12	northatlantic	Seed catalog	Runtz Muffin	runtz	Descendant	8	Seed	
-2026-12	northatlantic	Seed catalog	Dos Si Dos 33	dosidos	Descendant	9	Seed	Barney’s Farm documents a cross with Gelato #33 (barneys_dosidos33).
-2026-12	northatlantic	Seed catalog	Blueberry Muffin	blueberry_muffin	Same name	10	Seed	
-2026-12	northatlantic	Seed catalog	Dos Si Dos Auto			11	Seed	Autoflowering listing. Parentage was not verified.
-2026-12	northatlantic	Seed catalog	Wedding Cake Auto			12	Seed	Autoflowering listing. Parentage was not verified.
-2026-12	humboldt_seed	Seed catalog	Blueberry Cupcake				Seed	
-2026-12	humboldt_seed	Seed catalog	Blueberry Muffin	blueberry_muffin	Same name		Seed	
-2026-12	humboldt_seed	Seed catalog	Blueberry Pancakes				Seed	
-2026-12	humboldt_seed	Seed catalog	Gazzurple				Seed	
-2026-12	humboldt_seed	Seed catalog	Hella Jelly				Seed	
-2026-12	humboldt_seed	Seed catalog	Jelly Donutz				Seed	
-2026-12	humboldt_seed	Seed catalog	Stoopid Seeds				Seed	
-2026-12	humboldt_seed	Seed catalog	California Sour Diesel	sour_diesel	Same name		Seed	
-2026-12	humboldt_seed	Seed catalog	Trainwreck	trainwreck	Same name		Seed	
-2026-12	sensi_catalog	Seed catalog	Jack Herer	jack_herer	Same name		Seed	
-2026-12	sensi_catalog	Seed catalog	Super Skunk	super_skunk	Same name		Seed	
-2026-12	sensi_catalog	Seed catalog	Skunk #1	skunk1	Same name		Seed	
-2026-12	sensi_catalog	Seed catalog	Northern Lights	northern_lights	Same name		Seed	
-2026-12	sensi_catalog	Seed catalog	Silver Haze				Seed	
-2026-12	sensi_catalog	Seed catalog	Big Bud	big_bud	Same name		Seed	
-2026-12	sensi_catalog	Seed catalog	Shiva Skunk				Seed	
-2026-12	sensi_catalog	Seed catalog	Master Kush	master_kush	Same name		Seed	
-2026-12	sensi_catalog	Seed catalog	White Widow	white_widow	Same name		Seed	
-2026-12	rqs_catalog	Seed catalog	Green Gelato Auto	gelato	Descendant		Seed	
-2026-12	rqs_catalog	Seed catalog	Royal Gorilla	original_glue	Same name		Seed	
-2026-12	rqs_catalog	Seed catalog	Cookies Gelato Auto	gelato	Descendant		Seed	
-2026-12	rqs_catalog	Seed catalog	Pineapple Kush				Seed	
-2026-12	rqs_catalog	Seed catalog	Royal Skywalker				Seed	
-2026-12	rqs_catalog	Seed catalog	Cherry Pie Auto				Seed	
-2026-12	rqs_catalog	Seed catalog	Gelato	gelato	Same name		Seed	
-2026-12	rqs_catalog	Seed catalog	Runtz	runtz	Same name		Seed	
-2026-12	rqs_catalog	Seed catalog	Northern Lights	northern_lights	Same name		Seed	
-2026-12	rqs_catalog	Seed catalog	OG Kush	og_kush	Same name		Seed	
-2026-12	rqs_catalog	Seed catalog	White Widow	white_widow	Same name		Seed	
-2026-12	rqs_catalog	Seed catalog	Skunk #1	skunk1	Same name		Seed	
-2026-12	barneys_catalog	Seed catalog	Mimosa x Orange Punch	mimosa	Descendant		Seed	
-2026-12	barneys_catalog	Seed catalog	Gorilla Z				Seed	
-2026-12	barneys_catalog	Seed catalog	Dos Si Dos 33	dosidos	Descendant		Seed	Barney’s Farm documents a cross with Gelato #33 (barneys_dosidos33).
-2026-12	barneys_catalog	Seed catalog	LSD				Seed	
-2026-12	barneys_catalog	Seed catalog	Runtz x Layer Cake	runtz	Descendant		Seed	
-2026-12	barneys_catalog	Seed catalog	Banana Runtz F1	runtz	Descendant		Seed	
-2026-12	barneys_catalog	Seed catalog	Durban Poison F1	durban_poison	Same name		Seed	
-2026-12	dna_catalog	Seed catalog	White Widow	white_widow	Same name		Seed	
-2026-12	dna_catalog	Seed catalog	Blue Dream	blue_dream	Same name		Seed	
-2026-12	dna_catalog	Seed catalog	Green Crack	green_crack	Same name		Seed	
-2026-12	dna_catalog	Seed catalog	GG4	original_glue	Same name		Seed	
-2026-12	dna_catalog	Seed catalog	Skywalker Kush				Seed	
-2026-12	dna_catalog	Seed catalog	Chocolope				Seed	
-2026-12	dna_catalog	Seed catalog	Purple Chocolope				Seed	
-2026-12	dna_catalog	Seed catalog	Tangie	tangie	Same name		Seed	
-2026-12	hempit_site	Seed catalog	MUKA 76				Hemp seed	
-2026-12	hempit_site	Seed catalog	NASHINOÏDE 15				Hemp seed	
-2026-12	hempit_site	Seed catalog	SANTHICA 70				Hemp seed	
-2026-12	hempit_site	Seed catalog	USO 31				Hemp seed	
-2026-12	hempit_site	Seed catalog	Félina 32	felina	Same name		Hemp seed	
-2026-12	hempit_site	Seed catalog	MONA 16				Hemp seed	
-2026-12	hempit_site	Seed catalog	OSTARA 9				Hemp seed	
-2026-12	hempit_site	Seed catalog	FUTURA 83				Hemp seed	
-2026-12	hempit_site	Seed catalog	ORION 33				Hemp seed	
-2026-12	hempit_site	Seed catalog	DIOÏCA 88				Hemp seed	
-2026-12	hempit_site	Seed catalog	DJUMBO 20				Hemp seed	
-2026-12	canada_cultivars2026	Official list	Finola	finola	Same name		Hemp seed	
-2026-12	northatlantic	Seed catalog	Mimosa x Orange Punch	mimosa	Descendant		Seed	
-2026-12	northatlantic	Seed catalog	Gorilla Z				Seed	
-2026-12	leafly_wedding_cake	Award	Wedding Cake	wedding_cake	Same name		Flower	Leafly 2019
-2026-12	leafly_runtz	Award	Runtz	runtz	Same name		Flower	Leafly 2020
-2026-12	leafly_do_si_dos	Award	Do-Si-Dos	dosidos	Same name		Flower	Leafly 2021
-2026-12	leafly_jealousy	Award	Jealousy	jealousy	Same name		Flower	Leafly 2022
-2026-12	leafly_permanent_marker	Award	Permanent Marker	permanent_marker	Same name		Flower	Leafly 2023
-2026-12	leafly_super_boof	Award	Super Boof	super_boof	Same name		Flower	Leafly 2024
-2026-12	leafly_super_silver_haze	Award	Super Silver Haze	super_silver_haze	Same name		Flower	Cannabis Cup 1997–99
-2026-12	leafly_super_lemon_haze	Award	Super Lemon Haze	super_lemon_haze	Same name		Flower	Cannabis Cup, twice
-2026-12	leafly_blueberry	Award	Blueberry	blueberry	Same name		Flower	Cannabis Cup 2000
-2026-12	leafly_original_glue	Award	Original Glue	original_glue	Same name		Flower	Cannabis Cups 2014
-2026-12	leafly_animal_face	Award	Animal Face	animal_face	Same name		Flower	Emerald Cup 2022
-2021	cup_mac_2021	Award	Miracle Alien Cookies	mac	Same name	1	Flower	Northern California People’s Choice, Hybrid Flower
-2018	cup_mimosa_2018	Award	Mimosa	mimosa	Same name	2	Flower	Midwest Cannabis Cup, Best Sativa
-2015	cup_zkittlez_2015	Award	Zkittlez	zkittlez	Same name	1	Flower	Michigan Medical Cannabis Cup, Best Indica Flower
+observed_on	source	signal	name	cultivar_id	match	market	rank	form	detail
+2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	US	1	All forms	
+2026-12	leafly_top2026	Orders	Pineapple Express	pineapple_express	Same name	US	2	All forms	
+2026-12	leafly_top2026	Orders	Granddaddy Purple	granddaddy_purple	Same name	US	3	All forms	
+2026-12	leafly_top2026	Orders	Sour Diesel	sour_diesel	Same name	US	4	All forms	
+2026-12	leafly_top2026	Orders	Strawberry Cough	strawberry_cough	Same name	US	5	All forms	
+2026-12	leafly_top2026	Orders	Wedding Cake	wedding_cake	Same name	US	6	All forms	
+2026-12	leafly_top2026	Orders	Maui Wowie	maui_wowie	Same name	US	7	All forms	
+2026-12	leafly_top2026	Orders	Gelato	gelato	Same name	US	8	All forms	
+2026-12	blackbear_menu	Store menu	Lemon Fresh			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Gummibears			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	MAC Stomper	mac	Descendant	Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Forbidden Blueprint			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Gorilla Zkittlez	zkittlez	Descendant	Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Super Boof	super_boof	Same name	Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Fat Bomb			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Gastronaut			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Cap Junky	cap_junky	Same name	Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Hippie Crasher			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Candy Blues			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Brownie Scout			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Animal Scout			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Runtz S1	runtz	Same name	Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Evercrisp			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Beaver Cookies			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Chem n’ Cookies			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Franken Pine			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Jack’s Delight			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Afternoon Delight #4			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Durban Z	durban_poison	Descendant	Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Bananaconda			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	GMO Punch	gmo	Descendant	Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Acai Sherbert			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Garlic Death			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Velvet Glove			Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Animal Face	animal_face	Same name	Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Sunset Sherbet			Minnesota		Preroll	
+2026-12	blackbear_menu	Store menu	Sunset Tea			Minnesota		Preroll	
+2026-12	blackbear_menu	Store menu	Blue Zushi			Minnesota		Preroll	
+2026-12	blackbear_menu	Store menu	Mike’s Strawberry Lemonade			Minnesota		Preroll	
+2026-12	blackbear_menu	Store menu	Grape Canyon Zkittlez	zkittlez	Descendant	Minnesota		Preroll	
+2026-12	blackbear_menu	Store menu	Gogurtz			Minnesota		Preroll	
+2026-12	blackbear_menu	Store menu	Super Sour Diesel	sour_diesel	Same name	Minnesota		Vape	
+2026-12	blackbear_menu	Store menu	Skywalker OG			Minnesota		Vape	
+2026-12	blackbear_menu	Store menu	OG Kush	og_kush	Same name	Minnesota		Vape	
+2026-12	blackbear_menu	Store menu	Grand Daddy Purple	granddaddy_purple	Same name	Minnesota		Vape	
+2026-12	blackbear_menu	Store menu	Maui Wowie	maui_wowie	Same name	Minnesota		Vape	
+2026-12	mnthc_menu	Store menu	Grape Canyon Zkittlez	zkittlez	Descendant	Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Soap			Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Guava			Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Cap Junky	cap_junky	Same name	Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Grape Cream Cake			Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Donny Burger	donny_burger	Same name	Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Bubble Bath			Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Zoap	zoap	Same name	Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Fight Club			Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Gods Breath			Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Bangkok Purple			Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	MAC Stomper	mac	Descendant	Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Blue Limeade			Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Blue Nrdz			Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Lemon Meringue			Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Blue Dream	blue_dream	Same name	Minnesota		Preroll	
+2026-12	mnthc_menu	Store menu	Hyperion			Minnesota		Preroll	
+2026-12	mnthc_menu	Store menu	Garlic Jam			Minnesota		Preroll	
+2026-12	mnthc_menu	Store menu	Blueberry Octane			Minnesota		Preroll	
+2026-12	mnthc_menu	Store menu	Cherry Kush			Minnesota		Preroll	
+2026-12	mnthc_menu	Store menu	Government Oranges			Minnesota		Preroll	
+2026-12	mnthc_menu	Store menu	Purple Octane			Minnesota		Preroll	
+2026-12	mnthc_menu	Store menu	Northern Lights	northern_lights	Same name	Minnesota		Vape	
+2026-12	mnthc_menu	Store menu	Jack Herer	jack_herer	Same name	Minnesota		Vape	
+2026-12	mnthc_menu	Store menu	Super Lemon Haze	super_lemon_haze	Same name	Minnesota		Vape	
+2026-12	mnthc_menu	Store menu	Green Crack	green_crack	Same name	Minnesota		Vape	
+2026-12	mnthc_menu	Store menu	Super Sour Diesel	sour_diesel	Same name	Minnesota		Vape	
+2026-12	mnthc_menu	Store menu	Grand Daddy Purple	granddaddy_purple	Same name	Minnesota		Vape	
+2026-12	mnthc_menu	Store menu	Train Wreck	trainwreck	Same name	Minnesota		Vape	
+2026-12	northatlantic	Seed catalog	Purple Lemonade Auto				1	Seed	
+2026-12	northatlantic	Seed catalog	Gorilla Cookies Auto				2	Seed	
+2026-12	northatlantic	Seed catalog	Acapulco Gold	acapulco_gold	Same name		3	Seed	
+2026-12	northatlantic	Seed catalog	Mandarin Cookies V2				4	Seed	
+2026-12	northatlantic	Seed catalog	PhenoHunters				5	Seed	
+2026-12	northatlantic	Seed catalog	Blue Dream Auto				6	Seed	Autoflowering listing. Parentage was not verified.
+2026-12	northatlantic	Seed catalog	Blackberry Auto				7	Seed	
+2026-12	northatlantic	Seed catalog	Runtz Muffin	runtz	Descendant		8	Seed	
+2026-12	northatlantic	Seed catalog	Dos Si Dos 33	dosidos	Descendant		9	Seed	Barney’s Farm documents a cross with Gelato #33 (barneys_dosidos33).
+2026-12	northatlantic	Seed catalog	Blueberry Muffin	blueberry_muffin	Same name		10	Seed	
+2026-12	northatlantic	Seed catalog	Dos Si Dos Auto				11	Seed	Autoflowering listing. Parentage was not verified.
+2026-12	northatlantic	Seed catalog	Wedding Cake Auto				12	Seed	Autoflowering listing. Parentage was not verified.
+2026-12	humboldt_seed	Seed catalog	Blueberry Cupcake					Seed	
+2026-12	humboldt_seed	Seed catalog	Blueberry Muffin	blueberry_muffin	Same name			Seed	
+2026-12	humboldt_seed	Seed catalog	Blueberry Pancakes					Seed	
+2026-12	humboldt_seed	Seed catalog	Gazzurple					Seed	
+2026-12	humboldt_seed	Seed catalog	Hella Jelly					Seed	
+2026-12	humboldt_seed	Seed catalog	Jelly Donutz					Seed	
+2026-12	humboldt_seed	Seed catalog	Stoopid Seeds					Seed	
+2026-12	humboldt_seed	Seed catalog	California Sour Diesel	sour_diesel	Same name			Seed	
+2026-12	humboldt_seed	Seed catalog	Trainwreck	trainwreck	Same name			Seed	
+2026-12	sensi_catalog	Seed catalog	Jack Herer	jack_herer	Same name			Seed	
+2026-12	sensi_catalog	Seed catalog	Super Skunk	super_skunk	Same name			Seed	
+2026-12	sensi_catalog	Seed catalog	Skunk #1	skunk1	Same name			Seed	
+2026-12	sensi_catalog	Seed catalog	Northern Lights	northern_lights	Same name			Seed	
+2026-12	sensi_catalog	Seed catalog	Silver Haze					Seed	
+2026-12	sensi_catalog	Seed catalog	Big Bud	big_bud	Same name			Seed	
+2026-12	sensi_catalog	Seed catalog	Shiva Skunk					Seed	
+2026-12	sensi_catalog	Seed catalog	Master Kush	master_kush	Same name			Seed	
+2026-12	sensi_catalog	Seed catalog	White Widow	white_widow	Same name			Seed	
+2026-12	rqs_catalog	Seed catalog	Green Gelato Auto	gelato	Descendant			Seed	
+2026-12	rqs_catalog	Seed catalog	Royal Gorilla	original_glue	Same name			Seed	
+2026-12	rqs_catalog	Seed catalog	Cookies Gelato Auto	gelato	Descendant			Seed	
+2026-12	rqs_catalog	Seed catalog	Pineapple Kush					Seed	
+2026-12	rqs_catalog	Seed catalog	Royal Skywalker					Seed	
+2026-12	rqs_catalog	Seed catalog	Cherry Pie Auto					Seed	
+2026-12	rqs_catalog	Seed catalog	Gelato	gelato	Same name			Seed	
+2026-12	rqs_catalog	Seed catalog	Runtz	runtz	Same name			Seed	
+2026-12	rqs_catalog	Seed catalog	Northern Lights	northern_lights	Same name			Seed	
+2026-12	rqs_catalog	Seed catalog	OG Kush	og_kush	Same name			Seed	
+2026-12	rqs_catalog	Seed catalog	White Widow	white_widow	Same name			Seed	
+2026-12	rqs_catalog	Seed catalog	Skunk #1	skunk1	Same name			Seed	
+2026-12	barneys_catalog	Seed catalog	Mimosa x Orange Punch	mimosa	Descendant			Seed	
+2026-12	barneys_catalog	Seed catalog	Gorilla Z					Seed	
+2026-12	barneys_catalog	Seed catalog	Dos Si Dos 33	dosidos	Descendant			Seed	Barney’s Farm documents a cross with Gelato #33 (barneys_dosidos33).
+2026-12	barneys_catalog	Seed catalog	LSD					Seed	
+2026-12	barneys_catalog	Seed catalog	Runtz x Layer Cake	runtz	Descendant			Seed	
+2026-12	barneys_catalog	Seed catalog	Banana Runtz F1	runtz	Descendant			Seed	
+2026-12	barneys_catalog	Seed catalog	Durban Poison F1	durban_poison	Same name			Seed	
+2026-12	dna_catalog	Seed catalog	White Widow	white_widow	Same name			Seed	
+2026-12	dna_catalog	Seed catalog	Blue Dream	blue_dream	Same name			Seed	
+2026-12	dna_catalog	Seed catalog	Green Crack	green_crack	Same name			Seed	
+2026-12	dna_catalog	Seed catalog	GG4	original_glue	Same name			Seed	
+2026-12	dna_catalog	Seed catalog	Skywalker Kush					Seed	
+2026-12	dna_catalog	Seed catalog	Chocolope					Seed	
+2026-12	dna_catalog	Seed catalog	Purple Chocolope					Seed	
+2026-12	dna_catalog	Seed catalog	Tangie	tangie	Same name			Seed	
+2026-12	hempit_site	Seed catalog	MUKA 76					Hemp seed	
+2026-12	hempit_site	Seed catalog	NASHINOÏDE 15					Hemp seed	
+2026-12	hempit_site	Seed catalog	SANTHICA 70					Hemp seed	
+2026-12	hempit_site	Seed catalog	USO 31					Hemp seed	
+2026-12	hempit_site	Seed catalog	Félina 32	felina	Same name			Hemp seed	
+2026-12	hempit_site	Seed catalog	MONA 16					Hemp seed	
+2026-12	hempit_site	Seed catalog	OSTARA 9					Hemp seed	
+2026-12	hempit_site	Seed catalog	FUTURA 83					Hemp seed	
+2026-12	hempit_site	Seed catalog	ORION 33					Hemp seed	
+2026-12	hempit_site	Seed catalog	DIOÏCA 88					Hemp seed	
+2026-12	hempit_site	Seed catalog	DJUMBO 20					Hemp seed	
+2026-12	canada_cultivars2026	Official list	Finola	finola	Same name			Hemp seed	
+2026-12	northatlantic	Seed catalog	Mimosa x Orange Punch	mimosa	Descendant			Seed	
+2026-12	northatlantic	Seed catalog	Gorilla Z					Seed	
+2026-12	leafly_wedding_cake	Award	Wedding Cake	wedding_cake	Same name			Flower	Leafly 2019
+2026-12	leafly_runtz	Award	Runtz	runtz	Same name			Flower	Leafly 2020
+2026-12	leafly_do_si_dos	Award	Do-Si-Dos	dosidos	Same name			Flower	Leafly 2021
+2026-12	leafly_jealousy	Award	Jealousy	jealousy	Same name			Flower	Leafly 2022
+2026-12	leafly_permanent_marker	Award	Permanent Marker	permanent_marker	Same name			Flower	Leafly 2023
+2026-12	leafly_super_boof	Award	Super Boof	super_boof	Same name			Flower	Leafly 2024
+2026-12	leafly_super_silver_haze	Award	Super Silver Haze	super_silver_haze	Same name			Flower	Cannabis Cup 1997–99
+2026-12	leafly_super_lemon_haze	Award	Super Lemon Haze	super_lemon_haze	Same name			Flower	Cannabis Cup, twice
+2026-12	leafly_blueberry	Award	Blueberry	blueberry	Same name			Flower	Cannabis Cup 2000
+2026-12	leafly_original_glue	Award	Original Glue	original_glue	Same name			Flower	Cannabis Cups 2014
+2026-12	leafly_animal_face	Award	Animal Face	animal_face	Same name			Flower	Emerald Cup 2022
+2021	cup_mac_2021	Award	Miracle Alien Cookies	mac	Same name		1	Flower	Northern California People’s Choice, Hybrid Flower
+2018	cup_mimosa_2018	Award	Mimosa	mimosa	Same name		2	Flower	Midwest Cannabis Cup, Best Sativa
+2015	cup_zkittlez_2015	Award	Zkittlez	zkittlez	Same name		1	Flower	Michigan Medical Cannabis Cup, Best Indica Flower
+2025-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	US	1	All forms	Leafly’s 2025 list, as reprinted in 2026
+2025-12	leafly_top2026	Orders	Granddaddy Purple	granddaddy_purple	Same name	US	2	All forms	Leafly’s 2025 list, as reprinted in 2026
+2025-12	leafly_top2026	Orders	Wedding Cake	wedding_cake	Same name	US	3	All forms	Leafly’s 2025 list, as reprinted in 2026
+2025-12	leafly_top2026	Orders	Sour Diesel	sour_diesel	Same name	US	4	All forms	Leafly’s 2025 list, as reprinted in 2026
+2025-12	leafly_top2026	Orders	Pineapple Express	pineapple_express	Same name	US	5	All forms	Leafly’s 2025 list, as reprinted in 2026
+2025-12	leafly_top2026	Orders	Gelato	gelato	Same name	US	6	All forms	Leafly’s 2025 list, as reprinted in 2026
+2025-12	leafly_top2026	Orders	Apple Fritter	apple_fritter	Same name	US	7	All forms	Leafly’s 2025 list, as reprinted in 2026
+2025-12	leafly_top2026	Orders	Strawberry Cough	strawberry_cough	Same name	US	8	All forms	Leafly’s 2025 list, as reprinted in 2026
+2026-12	leafly_top2026	Orders	Aurora Borealis			Alaska	1	All forms	
+2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	Arizona	1	All forms	
+2026-12	leafly_top2026	Orders	Granddaddy Purple	granddaddy_purple	Same name	Arizona	2	All forms	
+2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	California	1	All forms	
+2026-12	leafly_top2026	Orders	Pineapple Express	pineapple_express	Same name	California	2	All forms	
+2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	Colorado	1	All forms	
+2026-12	leafly_top2026	Orders	Sour Diesel	sour_diesel	Same name	Colorado	2	All forms	
+2026-12	leafly_top2026	Orders	Guava	gelato	Descendant	Connecticut	1	All forms	Leafly calls Guava a Gelato phenotype.
+2026-12	leafly_top2026	Orders	Kushberry			Delaware	1	All forms	
+2026-12	leafly_top2026	Orders	Pineapple Express	pineapple_express	Same name	Illinois	1	All forms	
+2026-12	leafly_top2026	Orders	GMO	gmo	Same name	Maine	1	All forms	
+2026-12	leafly_top2026	Orders	Sour Diesel	sour_diesel	Same name	Maryland	1	All forms	
+2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	Massachusetts	1	All forms	
+2026-12	leafly_top2026	Orders	Granddaddy Purple	granddaddy_purple	Same name	Massachusetts	2	All forms	
+2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	Michigan	1	All forms	
+2026-12	leafly_top2026	Orders	Runtz	runtz	Same name	Michigan	2	All forms	
+2026-12	leafly_top2026	Orders	Gelato	gelato	Same name	Missouri	1	All forms	
+2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	Montana	1	All forms	
+2026-12	leafly_top2026	Orders	Sour Diesel	sour_diesel	Same name	Montana	2	All forms	
+2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	Nevada	1	All forms	
+2026-12	leafly_top2026	Orders	Super Boof	super_boof	Same name	Nevada	2	All forms	
+2026-12	leafly_top2026	Orders	Happy Hour			New Jersey	1	All forms	
+2026-12	leafly_top2026	Orders	GMO	gmo	Same name	New Mexico	1	All forms	
+2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	New York	1	All forms	
+2026-12	leafly_top2026	Orders	Sour Diesel	sour_diesel	Same name	New York	2	All forms	
+2026-12	leafly_top2026	Orders	Tangie	tangie	Same name	Ohio	1	All forms	
+2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	Oregon	1	All forms	
+2026-12	leafly_top2026	Orders	Durban Poison	durban_poison	Same name	Oregon	2	All forms	
+2026-12	leafly_top2026	Orders	Haze	haze	Same name	Rhode Island	1	All forms	
+2026-12	leafly_top2026	Orders	I-95			Vermont	1	All forms	
+2026-12	leafly_top2026	Orders	King Louis			Virginia	1	All forms	
+2026-12	leafly_top2026	Orders	Blue Dream	blue_dream	Same name	Washington	1	All forms	
+2026-12	leafly_top2026	Orders	Wedding Cake	wedding_cake	Same name	Washington	2	All forms	
+2026-12	leafly_top2026	Orders	Trainwreck	trainwreck	Same name	Washington, D.C.	1	All forms	
+2026-01	herald_states2026	Sales	Blue Dream	blue_dream	Same name	Alaska	1	All forms	
+2026-01	herald_states2026	Sales	Permanent Marker	permanent_marker	Same name	Arizona	1	All forms	
+2026-01	herald_states2026	Sales	Blue Dream	blue_dream	Same name	California	1	All forms	
+2026-01	herald_states2026	Sales	MAC	mac	Same name	Colorado	1	All forms	
+2026-01	herald_states2026	Sales	Animal Face	animal_face	Same name	Connecticut	1	All forms	
+2026-01	herald_states2026	Sales	Runtz	runtz	Same name	Delaware	1	All forms	
+2026-01	herald_states2026	Sales	Pineapple Express	pineapple_express	Same name	Illinois	1	All forms	
+2026-01	herald_states2026	Sales	Brownie Scout			Maine	1	All forms	
+2026-01	herald_states2026	Sales	Snoop Dogg OG			Maryland	1	All forms	
+2026-01	herald_states2026	Sales	Strawberry			Massachusetts	1	All forms	
+2026-01	herald_states2026	Sales	Runtz	runtz	Same name	Michigan	1	All forms	
+2026-01	herald_states2026	Sales	Cap Junky	cap_junky	Same name	Missouri	1	All forms	
+2026-01	herald_states2026	Sales	Runtz	runtz	Same name	Montana	1	All forms	
+2026-01	herald_states2026	Sales	Kush Cake			Nevada	1	All forms	
+2026-01	herald_states2026	Sales	Lemon Cherry Gelato	lemon_cherry_gelato	Same name	New Jersey	1	All forms	
+2026-01	herald_states2026	Sales	Sour Diesel	sour_diesel	Same name	New Mexico	1	All forms	
+2026-01	herald_states2026	Sales	Blue Dream	blue_dream	Same name	New York	1	All forms	
+2026-01	herald_states2026	Sales	Bananas			Ohio	1	All forms	
+2026-01	herald_states2026	Sales	Runtz	runtz	Same name	Oregon	1	All forms	
+2026-01	herald_states2026	Sales	Wedding Cake	wedding_cake	Same name	Rhode Island	1	All forms	
+2026-01	herald_states2026	Sales	Runtz	runtz	Same name	Vermont	1	All forms	
+2026-01	herald_states2026	Sales	Wedding Cake	wedding_cake	Same name	Washington	1	All forms	
+2019	headset2020	Sales	Blue Dream	blue_dream	Same name	US and Canada	1	All forms	
+2019	headset2020	Sales	Wedding Cake	wedding_cake	Same name	US and Canada	2	All forms	
+2019	headset2020	Sales	Purple Punch	purple_punch	Same name	US and Canada	3	All forms	
+2019	headset2020	Sales	Sour Diesel	sour_diesel	Same name	US and Canada	6	All forms	
+2019	headset2020	Sales	Gorilla Glue #4	original_glue	Same name	US and Canada	13	All forms	

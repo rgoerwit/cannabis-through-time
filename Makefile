@@ -7,7 +7,7 @@ CLAUDE ?= claude
 SIZE ?=
 export POSTER_SIZE := $(SIZE)
 
-.PHONY: help poster sizes check test release research codex claude
+.PHONY: help poster sizes check test release research scores codex claude
 
 # Use a project-local environment unless the caller provides an interpreter.
 ifndef PYTHON
@@ -30,6 +30,7 @@ help:
 	               'make test      Run regression tests without poster fonts' \
 	               'make release   Refresh the checked-in poster and reference TSVs' \
 	               'make research  List unregistered background files and rank the candidate queue' \
+	               'make scores    Score which cultivars sell and which ones breeders use' \
 	               'make codex     Open this checkout in the macOS Codex app' \
 	               'make claude    Start Claude Code in this checkout'
 
@@ -56,6 +57,9 @@ release: $(POSTER_DEPS)
 research:
 	@"$(BOOTSTRAP_PYTHON)" scripts/bibliography.py
 	@"$(BOOTSTRAP_PYTHON)" scripts/research_queue.py
+
+scores:
+	@"$(BOOTSTRAP_PYTHON)" scripts/market_scores.py
 
 codex:
 	"$(CODEX)" app "$$(pwd -P)"

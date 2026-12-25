@@ -29,9 +29,9 @@ chemdog	Chemdog	sour_diesel	Sour Diesel	Descent	Reported	Parent	1	Seed parent	re
 chemdog	Chemdog	og_kush	OG Kush	Descent	Disputed	Parent	1	Possible parent	reported	Map route / P6	One of several accounts.	alchimia_diesel,leafly_og
 og_kush	OG Kush	gsc	Girl Scout Cookies	Descent	Reported	Parent	1	An OG Kush type	reported	Map route / P7	Listing credits the breeder but no document.	leafly_gsc
 durban_poison	Durban Poison	gsc	Girl Scout Cookies	Descent	Disputed	Parent	2	A Durban hybrid called F1 Durban	reported	Map route / P7	Jigga identified Durb as Durban Poison. Sherbinski disputes that identification.	leafly_gsc,leafly_cookies_history
-gsc	Girl Scout Cookies	sherbert	Sherbert	Descent	Reported	Parent	1	One parent	reported	P7	The other is Pink Panties.	leafly_sherbert
-sherbert	Sherbert	gelato	Gelato	Descent	Reported	Parent	1	One parent	reported	P7	Listed without a named informant.	leafly_gelato
-gsc	Girl Scout Cookies	gelato	Gelato	Descent	Reported	Parent	2	The Thin Mint form	reported	Map route / P7	The page’s own pedigree box omits this parent.	leafly_gelato
+gsc	Girl Scout Cookies	sherbert	Sherbert	Descent	Reported	Parent	1	One parent	reported	Map route / P7	The other is Pink Panties.	leafly_sherbert
+sherbert	Sherbert	gelato	Gelato	Descent	Reported	Parent	1	One parent	reported	Map route / P7	Listed without a named informant.	leafly_gelato
+gsc	Girl Scout Cookies	gelato	Gelato	Descent	Reported	Parent	2	The Thin Mint form	reported	P7	The page’s own pedigree box omits this parent.	leafly_gelato
 mexico_ban	Mexico’s national ban	tax_act	US Marihuana Tax Act	Influence			1	Mexican ideas about madness and violence feed US fears	verified	Map route	Campos’s judgment. It concerns ideas that crossed the border, and does not say the 1920 decree caused the 1937 act.	campos2012,time2019
 us_law	US hemp set by delta-9 THC	us_hemp_amended	US hemp definition amended	Influence			1	The amendment rewrites the 2018 definition	verified	Map route	The amending section strikes and replaces the 2018 text.	usc_1639o,crs2026
 thai	Thai landrace	haze	Haze	Descent	Disputed	Ancestor	1	Earlier ancestor	reported	Map route / P2	The source calls the origin stories unconfirmed. Some accounts credit David Watson instead.	weedmaps_haze
@@ -72,7 +72,7 @@ gsc	Girl Scout Cookies	gmo	GMO Cookies	Descent	Reported	Parent	2	Parent	reported
 animal_cookies	Animal Cookies	animal_mints	Animal Mints	Descent	Reported	Parent	1	Parent	reported	Map route / P8	No breeder or date.	leafly_animal_mints
 gsc	Girl Scout Cookies	tropicana_cookies	Tropicana Cookies	Descent	Reported	Parent	1	Parent	reported	Map route / P8	Credited to Harry Palms of Bloom Seed Co.	leafly_tropicana_cookies
 tangie	Tangie	tropicana_cookies	Tropicana Cookies	Descent	Reported	Parent	2	Parent	reported	Map route / P8	Credited to Harry Palms of Bloom Seed Co.	leafly_tropicana_cookies
-granddaddy_purple	Granddaddy Purple	purple_punch	Purple Punch	Descent	Reported	Parent	1	Parent	reported	Map route / P5	No breeder or date.	leafly_purple_punch
+granddaddy_purple	Granddaddy Purple	purple_punch	Purple Punch	Descent	Reported	Parent	1	Parent	reported	P5	No breeder or date.	leafly_purple_punch
 gsc	Girl Scout Cookies	dosidos	Do-Si-Dos	Descent	Reported	Parent	1	Parent	reported	P6	Dated by Leafly’s 2021 award.	leafly_do_si_dos
 face_off_og	Face Off OG	dosidos	Do-Si-Dos	Descent	Reported	Parent	2	Parent	reported	P6	Dated by Leafly’s 2021 award.	leafly_do_si_dos
 animal_mints	Animal Mints	wedding_cake	Wedding Cake	Descent	Disputed	Parent	1	Parent	reported	Map route / P8	The description says Triangle Kush and the pedigree box says Triangle Mints.	leafly_wedding_cake
@@ -80,7 +80,7 @@ triangle_kush	Triangle Kush	wedding_cake	Wedding Cake	Descent	Disputed	Parent	2	
 alien_cookies	Alien Cookies	mac	MAC	Descent	Reported	Parent	1	Parent	reported	Register only	The pedigree box leaves out the Colombian ancestor.	leafly_mac
 animal_mints	Animal Mints	kush_mints	Kush Mints	Descent	Reported	Parent	1	Parent	reported	Map route / P8	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds. LA Weekly groups Animal Mints among Kush Mints crosses without giving its parents. The phrase does not establish the reverse pedigree.	leafly_kush_mints,cse_seedjunky2020,laweekly_strains2019
 bubba_kush	Bubba Kush	kush_mints	Kush Mints	Descent	Reported	Parent	2	Parent	reported	P8	Leafly lists this parent. A 2020 licensing announcement credits Seed Junky with the line; Leafly credits Mr. Nice Seeds.	leafly_kush_mints,cse_seedjunky2020
-purple_punch	Purple Punch	mimosa	Mimosa	Descent	Reported	Parent	1	Parent	reported	Map route / P5	Symbiotic Genetics released a refined version.	leafly_mimosa
+purple_punch	Purple Punch	mimosa	Mimosa	Descent	Reported	Parent	1	Parent	reported	P5	Symbiotic Genetics released a refined version.	leafly_mimosa
 gelato	Gelato	biscotti	Biscotti	Descent	Disputed	Parent	1	Parent	reported	Register only	Connected names Gelato #25. Another account specifies Gelato #41 and a different second parent.	leafly_biscotti,connected_biscotti,greenstate_biscotti2024
 zkittlez	Zkittlez	runtz	Runtz	Descent	Reported	Parent	1	Parent	reported	Map route / P7	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
 gelato	Gelato	runtz	Runtz	Descent	Reported	Parent	2	Parent	reported	Map route / P7	Dated by Leafly’s 2020 award. The pedigree box shows Gelato only.	leafly_runtz
@@ -115,3 +115,6 @@ herodotus_hemp	Herodotus on hemp	jirzankal	Jirzankal braziers	Parallel			3	Hemp 
 us_schedule_one	US puts cannabis in Schedule I	us_schedule_three	US eases medical cannabis	Influence			1	The 2026 rule moves some marijuana out of the 1970 class	verified	Register only	The rule amends the schedules the 1970 act created.	csa1970,fr_schedule3_2026
 northern_lights	Northern Lights	lowryder	Lowryder	Descent	Reported	Ancestor	1	Northern Lights #2, one of three reported parents	reported	Map route / P9	The breeder names three plants in a three-way cross, so the third, William’s Wonder, stays in the text. Sources give no single order of crosses.	jointdoctor2024,seedfinder_lowryder
 lowryder	Lowryder	autoflower_hemp	Autoflower hemp goes on sale	Influence			1	Opened a commercial market for autoflowering seed	reported	Map route	The breeder’s own claim of influence, and trade accounts that call Lowryder first. No source opened traces the hemp cultivars to Lowryder.	jointdoctor2024,greenhousegrower_auto
+tropical_landraces	Tropical landraces	hawaiian	Hawaiian plants	Descent	Disputed	Ancestor	1	Imported tropical seed	reported	Map route	Clarke says such varieties ripened in Hawaii. That the named line came from them is an inference.	king_cannabible2001
+hawaiian	Hawaiian plants	maui_wowie	Maui Wowie	Descent	Disputed	Parent	1	One reported parent	reported	Map route	Leafly names it. Weedmaps names a Jamaican parent instead.	leafly_maui_wowie,weedmaps_maui
+hawaiian	Hawaiian plants	pineapple_express	Pineapple Express	Descent	Reported	Parent	2	Parent	reported	Map route / P5	Leafly and Barney’s Farm both name Hawaiian and Trainwreck.	leafly_pineapple_express,barneys_pineapple_catalog

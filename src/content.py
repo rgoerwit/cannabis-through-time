@@ -55,12 +55,14 @@ REASONS = {'Leading', 'Ancestor', 'Trait', 'Use'}
 PEDIGREE_BASES = {'Genotype', 'Record', 'Breeder', 'Seller', 'Disputed', 'Unknown'}
 BASIS_STRENGTHS = {'Genotype': {'Strong'}, 'Record': {'Strong'}, 'Breeder': {'Reported', 'Disputed'},
                    'Seller': {'Reported', 'Disputed'}, 'Disputed': {'Reported', 'Disputed'}, 'Unknown': set()}
-SIGNALS = {'Orders', 'Award', 'Store menu', 'Seed catalog', 'Official list'}
+SIGNALS = {'Orders', 'Sales', 'Award', 'Store menu', 'Seed catalog', 'Official list'}
 SELLER_SIGNALS = {'Store menu', 'Seed catalog'}
-SALE_SIGNALS = SELLER_SIGNALS | {'Orders'}
+RANKED_SIGNALS = {'Orders', 'Sales'}
+SALE_SIGNALS = SELLER_SIGNALS | RANKED_SIGNALS
+WINDOW_YEARS = 2  # Older market rows stay on record but show no sale dot and earn no points.
 SCORE_WEIGHTS = {'explains': 3, 'gap': 2, 'evidence': 2, 'prominence': 1}
 # Documentation that ships with the project. Everything else in docs/ is background.
-GUIDES = {'architecture.md', 'background-corrections.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'editorial-roadmap.md', 'historical-texts.md', 'macos-shell.md',
+GUIDES = {'architecture.md', 'background-corrections.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'editorial-roadmap.md', 'historical-texts.md', 'macos-shell.md', 'market-scoring.md',
           'reconstruction.md', 'research-intake.md'}
 
 
@@ -127,6 +129,17 @@ def named_plants(value):
 def mark(link):
     """The printed line for a relationship. Descent is drawn by strength, the rest by type."""
     return link['strength'] if link['type'] == 'Descent' else link['type']
+
+
+def months(value):
+    year, _, month = value.partition('-')
+    return int(year)*12 + int(month or 12)
+
+
+def current(market):
+    """Survey rows within the window, counted back from the newest row."""
+    newest = max(months(row['observed_on']) for row in market)
+    return [row for row in market if newest-months(row['observed_on']) < WINDOW_YEARS*12]
 
 
 def score(candidate):
@@ -471,6 +484,8 @@ class Content:
             self._cited({'sources': row['source']}, label)
             require(row['observed_on'] and row['name'], f'{label}: needs a date and a name')
             require(row['signal'] in SIGNALS, f'{label}: signal must be one of {sorted(SIGNALS)}')
+            require(row['signal'] not in RANKED_SIGNALS or (row['market'] and row['rank'].isdigit()),
+                    f'{label}: Orders and Sales rows need a market and a rank')
             require(not row['cultivar_id'] or row['cultivar_id'] in self.cultivars, f'{label}: unknown cultivar_id')
             require(row['match'] in ({'Same name', 'Descendant'} if row['cultivar_id'] else {''}),
                     f'{label}: match is Same name or Descendant, and needs a cultivar_id')
@@ -505,8 +520,8 @@ class Content:
                         f'{label}: relationships.tsv has {source}, but the roster does not')
 
     def on_sale(self):
-        """Roster plants found under their own name in a store, seed catalog or sales ranking."""
-        return {row['cultivar_id'] for row in self.market
+        """Roster plants found under their own name in a recent store, seed catalog or sales ranking."""
+        return {row['cultivar_id'] for row in current(self.market)
                 if row['match'] == 'Same name' and row['signal'] in SALE_SIGNALS}
 
     def descendants(self, key):
@@ -529,7 +544,7 @@ class Content:
         for row in self.market:
             if row['match'] != 'Same name':
                 continue
-            if row['signal'] in {'Orders', 'Award'}:
+            if row['signal'] in RANKED_SIGNALS | {'Award'}:
                 ranked.add(row['cultivar_id'])
             elif row['signal'] in SELLER_SIGNALS:
                 sellers[row['cultivar_id']].add(row['source'])

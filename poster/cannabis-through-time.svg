@@ -256,6 +256,10 @@
 <path d="M 1289.00 584.00 L 1296.00 584.00 L 1296.00 600.00 L 1072.00 600.00 L 1072.00 616.00 L 1101.00 616.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1289.00 584.00 L 1296.00 584.00 L 1296.00 600.00 L 1072.00 600.00 L 1072.00 616.00 L 1101.00 616.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
 </g>
+<g id="edge-gsc-sherbert">
+<path d="M 2681.00 1224.00 L 2688.00 1224.00 L 2688.00 1240.00 L 2520.00 1240.00 L 2520.00 1264.00 L 2533.00 1264.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2681.00 1224.00 L 2688.00 1224.00 L 2688.00 1240.00 L 2520.00 1240.00 L 2520.00 1264.00 L 2533.00 1264.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+</g>
 <g id="edge-domestication-divergence">
 <path d="M 769.00 496.00 L 776.00 496.00 L 776.00 480.00 L 600.00 480.00 L 600.00 456.00 L 613.00 456.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 769.00 496.00 L 776.00 496.00 L 776.00 480.00 L 600.00 480.00 L 600.00 456.00 L 613.00 456.00" fill="none" stroke="#426158" stroke-width="3.19" stroke-linecap="round" stroke-linejoin="round"/>
@@ -266,23 +270,31 @@
 </g>
 <g id="edge-gsc-animal_cookies">
 <path d="M 2681.00 1216.00 L 2701.00 1216.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2681.00 1216.00 L 2701.00 1216.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2681.00 1216.00 L 2701.00 1216.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+</g>
+<g id="edge-og_kush-gsc">
+<path d="M 2513.00 1208.00 L 2533.00 1208.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2513.00 1208.00 L 2533.00 1208.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+</g>
+<g id="edge-sherbert-gelato">
+<path d="M 2681.00 1264.00 L 2701.00 1264.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2681.00 1264.00 L 2701.00 1264.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-super_silver_haze-super_lemon_haze">
 <path d="M 2513.00 1072.00 L 2533.00 1072.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2513.00 1072.00 L 2533.00 1072.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2513.00 1072.00 L 2533.00 1072.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-trainwreck-pineapple_express">
-<path d="M 2513.00 1312.00 L 2533.00 1312.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2513.00 1312.00 L 2533.00 1312.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2513.00 1304.00 L 2533.00 1304.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2513.00 1304.00 L 2533.00 1304.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-animal_cookies-animal_mints">
 <path d="M 2849.00 1216.00 L 2877.00 1216.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2849.00 1216.00 L 2877.00 1216.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2849.00 1216.00 L 2877.00 1216.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-gelato-jealousy">
 <path d="M 2849.00 1264.00 L 2877.00 1264.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2849.00 1264.00 L 2877.00 1264.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2849.00 1264.00 L 2877.00 1264.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-kush_mints-cap_junky">
 <path d="M 3209.00 1168.00 L 3237.00 1168.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -290,7 +302,7 @@
 </g>
 <g id="edge-zkittlez-runtz">
 <path d="M 2849.00 1304.00 L 2877.00 1304.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2849.00 1304.00 L 2877.00 1304.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2849.00 1304.00 L 2877.00 1304.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-animal_mints-wedding_cake">
 <path d="M 3025.00 1216.00 L 3061.00 1216.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -300,10 +312,6 @@
 <path d="M 3025.00 1264.00 L 3061.00 1264.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 3025.00 1264.00 L 3061.00 1264.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
-<g id="edge-purple_punch-mimosa">
-<path d="M 3025.00 1072.00 L 3061.00 1072.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 3025.00 1072.00 L 3061.00 1072.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
-</g>
 <g id="edge-tropicana_cookies-super_boof">
 <path d="M 3025.00 1120.00 L 3061.00 1120.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 3025.00 1120.00 L 3061.00 1120.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
@@ -312,25 +320,21 @@
 <path d="M 2217.00 904.00 L 2224.00 904.00 L 2224.00 960.00 L 2112.00 960.00 L 2112.00 976.00 L 2125.00 976.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 2217.00 904.00 L 2224.00 904.00 L 2224.00 960.00 L 2112.00 960.00 L 2112.00 976.00 L 2125.00 976.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
 </g>
-<g id="edge-gsc-gelato">
-<path d="M 2681.00 1224.00 L 2688.00 1224.00 L 2688.00 1264.00 L 2701.00 1264.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2681.00 1224.00 L 2688.00 1224.00 L 2688.00 1264.00 L 2701.00 1264.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
-</g>
-<g id="edge-og_kush-gsc">
-<path d="M 2513.00 1264.00 L 2520.00 1264.00 L 2520.00 1224.00 L 2533.00 1224.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2513.00 1264.00 L 2520.00 1264.00 L 2520.00 1224.00 L 2533.00 1224.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
-</g>
 <g id="edge-skunk1-uk_cheese">
 <path d="M 2041.00 1168.00 L 2077.00 1168.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1168.00 L 2077.00 1168.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2041.00 1168.00 L 2077.00 1168.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-gelato-runtz">
 <path d="M 2849.00 1264.00 L 2856.00 1264.00 L 2856.00 1320.00 L 2877.00 1320.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2849.00 1264.00 L 2856.00 1264.00 L 2856.00 1320.00 L 2877.00 1320.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2849.00 1264.00 L 2856.00 1264.00 L 2856.00 1320.00 L 2877.00 1320.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-animal_mints-kush_mints">
 <path d="M 3025.00 1208.00 L 3040.00 1208.00 L 3040.00 1168.00 L 3061.00 1168.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 3025.00 1208.00 L 3040.00 1208.00 L 3040.00 1168.00 L 3061.00 1168.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+</g>
+<g id="edge-hawaiian-maui_wowie">
+<path d="M 1801.00 1312.00 L 1861.00 1312.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1801.00 1312.00 L 1861.00 1312.00" fill="none" stroke="#7A3E6B" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
 </g>
 <g id="edge-thai-haze">
 <path d="M 1801.00 1064.00 L 1861.00 1064.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -346,11 +350,11 @@
 </g>
 <g id="edge-chemdog-sour_diesel">
 <path d="M 2041.00 1264.00 L 2064.00 1264.00 L 2064.00 1312.00 L 2077.00 1312.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1264.00 L 2064.00 1264.00 L 2064.00 1312.00 L 2077.00 1312.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2041.00 1264.00 L 2064.00 1264.00 L 2064.00 1312.00 L 2077.00 1312.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-haze-jack_herer">
 <path d="M 2041.00 1072.00 L 2064.00 1072.00 L 2064.00 1120.00 L 2077.00 1120.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1072.00 L 2064.00 1072.00 L 2064.00 1120.00 L 2077.00 1120.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2041.00 1072.00 L 2064.00 1072.00 L 2064.00 1120.00 L 2077.00 1120.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-cannatonic-acdc">
 <path d="M 2569.00 936.00 L 2637.00 936.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -424,9 +428,13 @@
 <path d="M 1817.00 896.00 L 2013.00 896.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1817.00 896.00 L 2013.00 896.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
 </g>
+<g id="edge-tropical_landraces-hawaiian">
+<path d="M 1521.00 1176.00 L 1608.00 1176.00 L 1608.00 1312.00 L 1629.00 1312.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1521.00 1176.00 L 1608.00 1176.00 L 1608.00 1312.00 L 1629.00 1312.00" fill="none" stroke="#426158" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
+</g>
 <g id="edge-gsc-tropicana_cookies">
 <path d="M 2681.00 1208.00 L 2688.00 1208.00 L 2688.00 1112.00 L 2877.00 1112.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2681.00 1208.00 L 2688.00 1208.00 L 2688.00 1112.00 L 2877.00 1112.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2681.00 1208.00 L 2688.00 1208.00 L 2688.00 1112.00 L 2877.00 1112.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-african_pipes-africa_atlantic">
 <path d="M 1065.00 816.00 L 1333.00 816.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -436,85 +444,85 @@
 <path d="M 1065.00 1352.00 L 1333.00 1352.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1065.00 1352.00 L 1333.00 1352.00" fill="none" stroke="#80551F" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
 </g>
-<g id="edge-chemdog-og_kush">
-<path d="M 2041.00 1256.00 L 2365.00 1256.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1256.00 L 2365.00 1256.00" fill="none" stroke="#6B6416" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
-</g>
 <g id="edge-haze-super_silver_haze">
 <path d="M 2041.00 1064.00 L 2365.00 1064.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1064.00 L 2365.00 1064.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2041.00 1064.00 L 2365.00 1064.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-skunk1-green_crack">
 <path d="M 2041.00 1168.00 L 2056.00 1168.00 L 2056.00 1192.00 L 2352.00 1192.00 L 2352.00 1168.00 L 2365.00 1168.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1168.00 L 2056.00 1168.00 L 2056.00 1192.00 L 2352.00 1192.00 L 2352.00 1168.00 L 2365.00 1168.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2041.00 1168.00 L 2056.00 1168.00 L 2056.00 1192.00 L 2352.00 1192.00 L 2352.00 1168.00 L 2365.00 1168.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-inheritance-genome_map">
 <path d="M 2617.00 576.00 L 2872.00 576.00 L 2872.00 536.00 L 2885.00 536.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 2617.00 576.00 L 2872.00 576.00 L 2872.00 536.00 L 2885.00 536.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
 </g>
+<g id="edge-chemdog-og_kush">
+<path d="M 2041.00 1256.00 L 2352.00 1256.00 L 2352.00 1224.00 L 2365.00 1224.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2041.00 1256.00 L 2352.00 1256.00 L 2352.00 1224.00 L 2365.00 1224.00" fill="none" stroke="#7A3E6B" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
+</g>
 <g id="edge-northern_lights-super_silver_haze">
 <path d="M 2041.00 1120.00 L 2056.00 1120.00 L 2056.00 1144.00 L 2344.00 1144.00 L 2344.00 1080.00 L 2365.00 1080.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1120.00 L 2056.00 1120.00 L 2056.00 1144.00 L 2344.00 1144.00 L 2344.00 1080.00 L 2365.00 1080.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2041.00 1120.00 L 2056.00 1120.00 L 2056.00 1144.00 L 2344.00 1144.00 L 2344.00 1080.00 L 2365.00 1080.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-skunk1-granddaddy_purple">
 <path d="M 2041.00 1176.00 L 2048.00 1176.00 L 2048.00 1200.00 L 2344.00 1200.00 L 2344.00 1152.00 L 2352.00 1152.00 L 2352.00 1120.00 L 2365.00 1120.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1176.00 L 2048.00 1176.00 L 2048.00 1200.00 L 2344.00 1200.00 L 2344.00 1152.00 L 2352.00 1152.00 L 2352.00 1120.00 L 2365.00 1120.00" fill="none" stroke="#9A4A2A" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
-</g>
-<g id="edge-granddaddy_purple-purple_punch">
-<path d="M 2513.00 1120.00 L 2680.00 1120.00 L 2680.00 1096.00 L 2864.00 1096.00 L 2864.00 1072.00 L 2877.00 1072.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2513.00 1120.00 L 2680.00 1120.00 L 2680.00 1096.00 L 2864.00 1096.00 L 2864.00 1072.00 L 2877.00 1072.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2041.00 1176.00 L 2048.00 1176.00 L 2048.00 1200.00 L 2344.00 1200.00 L 2344.00 1152.00 L 2352.00 1152.00 L 2352.00 1120.00 L 2365.00 1120.00" fill="none" stroke="#7A3E6B" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
 </g>
 <g id="edge-lowryder-autoflower_hemp">
 <path d="M 2569.00 1360.00 L 2632.00 1360.00 L 2632.00 1336.00 L 2872.00 1336.00 L 2872.00 1392.00 L 2885.00 1392.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 2569.00 1360.00 L 2632.00 1360.00 L 2632.00 1336.00 L 2872.00 1336.00 L 2872.00 1392.00 L 2885.00 1392.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
 </g>
 <g id="edge-tropical_landraces-durban_poison">
-<path d="M 1521.00 1168.00 L 1608.00 1168.00 L 1608.00 1216.00 L 1861.00 1216.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1521.00 1168.00 L 1608.00 1168.00 L 1608.00 1216.00 L 1861.00 1216.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 1521.00 1168.00 L 1608.00 1168.00 L 1608.00 1144.00 L 1824.00 1144.00 L 1824.00 1216.00 L 1861.00 1216.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1521.00 1168.00 L 1608.00 1168.00 L 1608.00 1144.00 L 1824.00 1144.00 L 1824.00 1216.00 L 1861.00 1216.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-afghan_landraces-skunk1">
 <path d="M 1521.00 1264.00 L 1600.00 1264.00 L 1600.00 1192.00 L 1848.00 1192.00 L 1848.00 1176.00 L 1861.00 1176.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1521.00 1264.00 L 1600.00 1264.00 L 1600.00 1192.00 L 1848.00 1192.00 L 1848.00 1176.00 L 1861.00 1176.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-afghan_landraces-northern_lights">
-<path d="M 1521.00 1256.00 L 1592.00 1256.00 L 1592.00 1144.00 L 1848.00 1144.00 L 1848.00 1128.00 L 1861.00 1128.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1521.00 1256.00 L 1592.00 1256.00 L 1592.00 1144.00 L 1848.00 1144.00 L 1848.00 1128.00 L 1861.00 1128.00" fill="none" stroke="#9A4A2A" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
+<path d="M 1521.00 1256.00 L 1592.00 1256.00 L 1592.00 1096.00 L 1824.00 1096.00 L 1824.00 1128.00 L 1861.00 1128.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1521.00 1256.00 L 1592.00 1256.00 L 1592.00 1096.00 L 1824.00 1096.00 L 1824.00 1128.00 L 1861.00 1128.00" fill="none" stroke="#9A4A2A" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
 </g>
 <g id="edge-blueberry-blue_dream">
 <path d="M 2041.00 1016.00 L 2533.00 1016.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1016.00 L 2533.00 1016.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2041.00 1016.00 L 2533.00 1016.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-durban_poison-gsc">
-<path d="M 2041.00 1208.00 L 2533.00 1208.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1208.00 L 2533.00 1208.00" fill="none" stroke="#7A3E6B" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
+<path d="M 2041.00 1216.00 L 2344.00 1216.00 L 2344.00 1240.00 L 2520.00 1240.00 L 2520.00 1224.00 L 2533.00 1224.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2041.00 1216.00 L 2344.00 1216.00 L 2344.00 1240.00 L 2520.00 1240.00 L 2520.00 1224.00 L 2533.00 1224.00" fill="none" stroke="#426158" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
 </g>
 <g id="edge-skunk1-tangie">
 <path d="M 2041.00 1168.00 L 2056.00 1168.00 L 2056.00 1192.00 L 2520.00 1192.00 L 2520.00 1168.00 L 2533.00 1168.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1168.00 L 2056.00 1168.00 L 2056.00 1192.00 L 2520.00 1192.00 L 2520.00 1168.00 L 2533.00 1168.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2041.00 1168.00 L 2056.00 1168.00 L 2056.00 1192.00 L 2520.00 1192.00 L 2520.00 1168.00 L 2533.00 1168.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-haze-blue_dream">
 <path d="M 2041.00 1072.00 L 2344.00 1072.00 L 2344.00 1032.00 L 2533.00 1032.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1072.00 L 2344.00 1072.00 L 2344.00 1032.00 L 2533.00 1032.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
-</g>
-<g id="edge-hindu_kush-og_kush">
-<path d="M 1801.00 1264.00 L 1856.00 1264.00 L 1856.00 1336.00 L 2352.00 1336.00 L 2352.00 1272.00 L 2365.00 1272.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1801.00 1264.00 L 1856.00 1264.00 L 1856.00 1336.00 L 2352.00 1336.00 L 2352.00 1272.00 L 2365.00 1272.00" fill="none" stroke="#9A4A2A" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
+<path d="M 2041.00 1072.00 L 2344.00 1072.00 L 2344.00 1032.00 L 2533.00 1032.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-northern_lights-lowryder">
 <path d="M 2041.00 1120.00 L 2056.00 1120.00 L 2056.00 1144.00 L 2336.00 1144.00 L 2336.00 1352.00 L 2365.00 1352.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1120.00 L 2056.00 1120.00 L 2056.00 1144.00 L 2336.00 1144.00 L 2336.00 1352.00 L 2365.00 1352.00" fill="none" stroke="#426158" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 2041.00 1120.00 L 2056.00 1120.00 L 2056.00 1144.00 L 2336.00 1144.00 L 2336.00 1352.00 L 2365.00 1352.00" fill="none" stroke="#6B6416" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-autoflower-ruderalis_seed">
 <path d="M 1537.00 576.00 L 1904.00 576.00 L 1904.00 536.00 L 2069.00 536.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1537.00 576.00 L 1904.00 576.00 L 1904.00 536.00 L 2069.00 536.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
+</g>
+<g id="edge-hindu_kush-og_kush">
+<path d="M 1801.00 1264.00 L 1856.00 1264.00 L 1856.00 1240.00 L 2328.00 1240.00 L 2328.00 1208.00 L 2365.00 1208.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1801.00 1264.00 L 1856.00 1264.00 L 1856.00 1240.00 L 2328.00 1240.00 L 2328.00 1208.00 L 2365.00 1208.00" fill="none" stroke="#9A4A2A" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
 </g>
 <g id="edge-lamarck-small_cronquist">
 <path d="M 1289.00 616.00 L 1912.00 616.00 L 1912.00 576.00 L 1941.00 576.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1289.00 616.00 L 1912.00 616.00 L 1912.00 576.00 L 1941.00 576.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
 </g>
 <g id="edge-haze-strawberry_cough">
-<path d="M 2041.00 1080.00 L 2056.00 1080.00 L 2056.00 1048.00 L 2688.00 1048.00 L 2688.00 1024.00 L 2701.00 1024.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 2041.00 1080.00 L 2056.00 1080.00 L 2056.00 1048.00 L 2688.00 1048.00 L 2688.00 1024.00 L 2701.00 1024.00" fill="none" stroke="#6B6416" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
+<path d="M 2041.00 1080.00 L 2336.00 1080.00 L 2336.00 1096.00 L 2688.00 1096.00 L 2688.00 1024.00 L 2701.00 1024.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2041.00 1080.00 L 2336.00 1080.00 L 2336.00 1096.00 L 2688.00 1096.00 L 2688.00 1024.00 L 2701.00 1024.00" fill="none" stroke="#426158" stroke-width="1.54" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
+</g>
+<g id="edge-hawaiian-pineapple_express">
+<path d="M 1801.00 1320.00 L 1840.00 1320.00 L 1840.00 1336.00 L 2520.00 1336.00 L 2520.00 1320.00 L 2533.00 1320.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1801.00 1320.00 L 1840.00 1320.00 L 1840.00 1336.00 L 2520.00 1336.00 L 2520.00 1320.00 L 2533.00 1320.00" fill="none" stroke="#7A3E6B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
 <g id="edge-divergence-south_asian">
 <path d="M 817.00 464.00 L 856.00 464.00 L 856.00 1072.00 L 1349.00 1072.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -524,29 +532,38 @@
 <g id="head-linnaeus-lamarck">
 <path d="M 1092.00 620.32 L 1101.00 616.00 L 1092.00 611.68 L 1083.00 616.00 Z" fill="#FFFCF6" stroke="#245475" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
+<g id="head-gsc-sherbert">
+<path d="M 2524.00 1268.32 L 2533.00 1264.00 L 2524.00 1259.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
 <g id="head-domestication-divergence">
 <path d="M 604.00 460.32 L 613.00 456.00 L 604.00 451.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-gsc-animal_cookies">
-<path d="M 2692.00 1220.32 L 2701.00 1216.00 L 2692.00 1211.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2692.00 1220.32 L 2701.00 1216.00 L 2692.00 1211.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="head-og_kush-gsc">
+<path d="M 2524.00 1212.32 L 2533.00 1208.00 L 2524.00 1203.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="head-sherbert-gelato">
+<path d="M 2692.00 1268.32 L 2701.00 1264.00 L 2692.00 1259.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-super_silver_haze-super_lemon_haze">
-<path d="M 2524.00 1076.32 L 2533.00 1072.00 L 2524.00 1067.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2524.00 1076.32 L 2533.00 1072.00 L 2524.00 1067.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-trainwreck-pineapple_express">
-<path d="M 2524.00 1316.32 L 2533.00 1312.00 L 2524.00 1307.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2524.00 1308.32 L 2533.00 1304.00 L 2524.00 1299.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-animal_cookies-animal_mints">
-<path d="M 2868.00 1220.32 L 2877.00 1216.00 L 2868.00 1211.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2868.00 1220.32 L 2877.00 1216.00 L 2868.00 1211.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-gelato-jealousy">
-<path d="M 2868.00 1268.32 L 2877.00 1264.00 L 2868.00 1259.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2868.00 1268.32 L 2877.00 1264.00 L 2868.00 1259.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-kush_mints-cap_junky">
 <path d="M 3228.00 1172.32 L 3237.00 1168.00 L 3228.00 1163.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-zkittlez-runtz">
-<path d="M 2868.00 1308.32 L 2877.00 1304.00 L 2868.00 1299.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2868.00 1308.32 L 2877.00 1304.00 L 2868.00 1299.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-animal_mints-wedding_cake">
 <path d="M 3052.00 1220.32 L 3061.00 1216.00 L 3052.00 1211.68 Z" fill="#FFFCF6" stroke="#6B6416" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -554,29 +571,23 @@
 <g id="head-jealousy-permanent_marker">
 <path d="M 3052.00 1268.32 L 3061.00 1264.00 L 3052.00 1259.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g id="head-purple_punch-mimosa">
-<path d="M 3052.00 1076.32 L 3061.00 1072.00 L 3052.00 1067.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
 <g id="head-tropicana_cookies-super_boof">
 <path d="M 3052.00 1124.32 L 3061.00 1120.00 L 3052.00 1115.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-cb1-anandamide">
 <path d="M 2116.00 980.32 L 2125.00 976.00 L 2116.00 971.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g id="head-gsc-gelato">
-<path d="M 2692.00 1268.32 L 2701.00 1264.00 L 2692.00 1259.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<g id="head-og_kush-gsc">
-<path d="M 2524.00 1228.32 L 2533.00 1224.00 L 2524.00 1219.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
 <g id="head-skunk1-uk_cheese">
-<path d="M 2068.00 1172.32 L 2077.00 1168.00 L 2068.00 1163.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2068.00 1172.32 L 2077.00 1168.00 L 2068.00 1163.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-gelato-runtz">
-<path d="M 2868.00 1324.32 L 2877.00 1320.00 L 2868.00 1315.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2868.00 1324.32 L 2877.00 1320.00 L 2868.00 1315.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-animal_mints-kush_mints">
 <path d="M 3052.00 1172.32 L 3061.00 1168.00 L 3052.00 1163.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="head-hawaiian-maui_wowie">
+<path d="M 1852.00 1316.32 L 1861.00 1312.00 L 1852.00 1307.68 Z" fill="#FFFCF6" stroke="#7A3E6B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-thai-haze">
 <path d="M 1852.00 1068.32 L 1861.00 1064.00 L 1852.00 1059.68 Z" fill="#FFFCF6" stroke="#7A3E6B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -588,10 +599,10 @@
 <path d="M 1572.00 1476.32 L 1581.00 1472.00 L 1572.00 1467.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-chemdog-sour_diesel">
-<path d="M 2068.00 1316.32 L 2077.00 1312.00 L 2068.00 1307.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2068.00 1316.32 L 2077.00 1312.00 L 2068.00 1307.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-haze-jack_herer">
-<path d="M 2068.00 1124.32 L 2077.00 1120.00 L 2068.00 1115.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2068.00 1124.32 L 2077.00 1120.00 L 2068.00 1115.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-cannatonic-acdc">
 <path d="M 2628.00 940.32 L 2637.00 936.00 L 2628.00 931.68 Z" fill="#FFFCF6" stroke="#426158" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -647,32 +658,32 @@
 <g id="head-thc-cb1">
 <path d="M 2004.00 900.32 L 2013.00 896.00 L 2004.00 891.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
+<g id="head-tropical_landraces-hawaiian">
+<path d="M 1620.00 1316.32 L 1629.00 1312.00 L 1620.00 1307.68 Z" fill="#FFFCF6" stroke="#426158" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
 <g id="head-gsc-tropicana_cookies">
-<path d="M 2868.00 1116.32 L 2877.00 1112.00 L 2868.00 1107.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2868.00 1116.32 L 2877.00 1112.00 L 2868.00 1107.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-african_pipes-africa_atlantic">
 <path d="M 1324.00 820.32 L 1333.00 816.00 L 1324.00 811.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g id="head-chemdog-og_kush">
-<path d="M 2356.00 1260.32 L 2365.00 1256.00 L 2356.00 1251.68 Z" fill="#FFFCF6" stroke="#6B6416" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
 <g id="head-haze-super_silver_haze">
-<path d="M 2356.00 1068.32 L 2365.00 1064.00 L 2356.00 1059.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2356.00 1068.32 L 2365.00 1064.00 L 2356.00 1059.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-skunk1-green_crack">
-<path d="M 2356.00 1172.32 L 2365.00 1168.00 L 2356.00 1163.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2356.00 1172.32 L 2365.00 1168.00 L 2356.00 1163.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-inheritance-genome_map">
 <path d="M 2876.00 540.32 L 2885.00 536.00 L 2876.00 531.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
+<g id="head-chemdog-og_kush">
+<path d="M 2356.00 1228.32 L 2365.00 1224.00 L 2356.00 1219.68 Z" fill="#FFFCF6" stroke="#7A3E6B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
 <g id="head-northern_lights-super_silver_haze">
-<path d="M 2356.00 1084.32 L 2365.00 1080.00 L 2356.00 1075.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2356.00 1084.32 L 2365.00 1080.00 L 2356.00 1075.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-skunk1-granddaddy_purple">
-<path d="M 2356.00 1124.32 L 2365.00 1120.00 L 2356.00 1115.68 Z" fill="#FFFCF6" stroke="#9A4A2A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<g id="head-granddaddy_purple-purple_punch">
-<path d="M 2868.00 1076.32 L 2877.00 1072.00 L 2868.00 1067.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2356.00 1124.32 L 2365.00 1120.00 L 2356.00 1115.68 Z" fill="#FFFCF6" stroke="#7A3E6B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-lowryder-autoflower_hemp">
 <path d="M 2876.00 1396.32 L 2885.00 1392.00 L 2876.00 1387.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
@@ -687,31 +698,34 @@
 <path d="M 1852.00 1132.32 L 1861.00 1128.00 L 1852.00 1123.68 Z" fill="#FFFCF6" stroke="#9A4A2A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-blueberry-blue_dream">
-<path d="M 2524.00 1020.32 L 2533.00 1016.00 L 2524.00 1011.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2524.00 1020.32 L 2533.00 1016.00 L 2524.00 1011.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-durban_poison-gsc">
-<path d="M 2524.00 1212.32 L 2533.00 1208.00 L 2524.00 1203.68 Z" fill="#FFFCF6" stroke="#7A3E6B" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2524.00 1228.32 L 2533.00 1224.00 L 2524.00 1219.68 Z" fill="#FFFCF6" stroke="#426158" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-skunk1-tangie">
-<path d="M 2524.00 1172.32 L 2533.00 1168.00 L 2524.00 1163.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2524.00 1172.32 L 2533.00 1168.00 L 2524.00 1163.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-haze-blue_dream">
-<path d="M 2524.00 1036.32 L 2533.00 1032.00 L 2524.00 1027.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
-<g id="head-hindu_kush-og_kush">
-<path d="M 2356.00 1276.32 L 2365.00 1272.00 L 2356.00 1267.68 Z" fill="#FFFCF6" stroke="#9A4A2A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2524.00 1036.32 L 2533.00 1032.00 L 2524.00 1027.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-northern_lights-lowryder">
-<path d="M 2356.00 1356.32 L 2365.00 1352.00 L 2356.00 1347.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2356.00 1356.32 L 2365.00 1352.00 L 2356.00 1347.68 Z" fill="#6B6416" stroke="#6B6416" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-autoflower-ruderalis_seed">
 <path d="M 2060.00 540.32 L 2069.00 536.00 L 2060.00 531.68 L 2051.00 536.00 Z" fill="#FFFCF6" stroke="#245475" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="head-hindu_kush-og_kush">
+<path d="M 2356.00 1212.32 L 2365.00 1208.00 L 2356.00 1203.68 Z" fill="#FFFCF6" stroke="#9A4A2A" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-lamarck-small_cronquist">
 <path d="M 1932.00 580.32 L 1941.00 576.00 L 1932.00 571.68 L 1923.00 576.00 Z" fill="#FFFCF6" stroke="#245475" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-haze-strawberry_cough">
-<path d="M 2692.00 1028.32 L 2701.00 1024.00 L 2692.00 1019.68 Z" fill="#FFFCF6" stroke="#6B6416" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2692.00 1028.32 L 2701.00 1024.00 L 2692.00 1019.68 Z" fill="#FFFCF6" stroke="#426158" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="head-hawaiian-pineapple_express">
+<path d="M 2524.00 1324.32 L 2533.00 1320.00 L 2524.00 1315.68 Z" fill="#7A3E6B" stroke="#7A3E6B" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="head-divergence-south_asian">
 <path d="M 1340.00 1076.32 L 1349.00 1072.00 L 1340.00 1067.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -1344,6 +1358,15 @@
 <text x="1788.5" y="1279.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
 <text x="1641" y="1279.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Afghanistan, Pakistan</text>
 </g>
+<g id="entry-hawaiian">
+<rect x="1632" y="1292" width="168" height="40" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
+<rect x="1634" y="1298" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
+<rect x="1776" y="1308.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
+<text x="1786.0" y="1315.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p5">P5</text>
+<text x="1641" y="1306" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Hawaiian plants</text>
+<text x="1641" y="1316.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by the 1970s · R</text>
+<text x="1641" y="1327.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Grown from imported seed?</text>
+</g>
 <g id="entry-blueberry">
 <rect x="1864" y="1004" width="176" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="1866" y="1010" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
@@ -1361,6 +1384,7 @@
 <rect x="1866" y="1058" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
 <rect x="2016" y="1068.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
 <text x="2026.0" y="1075.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p4">P4</text>
+<circle cx="2032" cy="1061" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
 <text x="1873" y="1066" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Haze</text>
 <text x="1873" y="1076.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">early 1970s · R</text>
 <text x="1939.53" y="1076.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Haze brothers</text>
@@ -1416,6 +1440,17 @@
 <text x="1873" y="1268.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">c. 1991 · R</text>
 <text x="1921.43" y="1268.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.58" font-weight="normal" text-anchor="start">Grown out by Chemdog</text>
 <text x="1873" y="1279.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Parents not known</text>
+</g>
+<g id="entry-maui_wowie">
+<rect x="1864" y="1292" width="176" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
+<rect x="1866" y="1298" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
+<circle cx="2032" cy="1301" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
+<text x="1873" y="1306" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Maui Wowie</text>
+<text x="1873" y="1316.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">1970s · R</text>
+<text x="1916.54" y="1316.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Unknown</text>
+<rect x="2021" y="1319.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
+<text x="2028.5" y="1327.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
+<text x="1873" y="1327.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Hawaiian × Unknown?</text>
 </g>
 <g id="entry-jack_herer">
 <rect x="2080" y="1100" width="176" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
@@ -1491,17 +1526,17 @@
 <text x="2377" y="1183.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Skunk #1 × Unknown</text>
 </g>
 <g id="entry-og_kush">
-<rect x="2368" y="1244" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
-<rect x="2370" y="1250" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
-<rect x="2488" y="1260.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
-<text x="2498.0" y="1267.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p6">P6</text>
-<circle cx="2504" cy="1253" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
-<text x="2377" y="1258" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">OG Kush</text>
-<text x="2377" y="1268.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">mid-1990s? · R</text>
-<text x="2444.49" y="1268.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Disputed</text>
-<rect x="2493" y="1271.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
-<text x="2500.5" y="1279.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="2377" y="1279.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Parentage disputed</text>
+<rect x="2368" y="1196" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
+<rect x="2370" y="1202" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
+<rect x="2488" y="1212.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
+<text x="2498.0" y="1219.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p6">P6</text>
+<circle cx="2504" cy="1205" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
+<text x="2377" y="1210" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">OG Kush</text>
+<text x="2377" y="1220.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">mid-1990s? · R</text>
+<text x="2444.49" y="1220.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Disputed</text>
+<rect x="2493" y="1223.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
+<text x="2500.5" y="1231.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
+<text x="2377" y="1231.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Parentage disputed</text>
 </g>
 <g id="entry-trainwreck">
 <rect x="2368" y="1292" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
@@ -1564,6 +1599,18 @@
 <text x="2668.5" y="1231.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
 <text x="2545" y="1231.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">OG Kush × Durban line?</text>
 </g>
+<g id="entry-sherbert">
+<rect x="2536" y="1244" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
+<rect x="2538" y="1250" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
+<rect x="2656" y="1260.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
+<text x="2666.0" y="1267.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p7">P7</text>
+<text x="2545" y="1258" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Sherbert</text>
+<text x="2545" y="1268.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">c. 2012 · R</text>
+<text x="2593.43" y="1268.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Mr. Sherbinski</text>
+<rect x="2661" y="1271.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
+<text x="2668.5" y="1279.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
+<text x="2545" y="1279.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">GSC × Pink Panties</text>
+</g>
 <g id="entry-pineapple_express">
 <rect x="2536" y="1292" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="2538" y="1298" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
@@ -1621,17 +1668,6 @@
 <text x="2836.5" y="1327.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
 <text x="2713" y="1327.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Grape Ape × Grapefruit?</text>
 </g>
-<g id="entry-purple_punch">
-<rect x="2880" y="1052" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
-<rect x="2882" y="1058" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
-<rect x="3000" y="1068.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
-<text x="3010.0" y="1075.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p5">P5</text>
-<text x="2889" y="1066" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Purple Punch</text>
-<text x="2889" y="1076.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2017 · R</text>
-<rect x="3005" y="1079.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
-<text x="3012.5" y="1087.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="2889" y="1087.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">GDP × Larry OG</text>
-</g>
 <g id="entry-tropicana_cookies">
 <rect x="2880" y="1100" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="2882" y="1106" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
@@ -1681,17 +1717,6 @@
 <text x="3012.5" y="1327.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
 <text x="2889" y="1327.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Zkittlez × Gelato</text>
 </g>
-<g id="entry-mimosa">
-<rect x="3064" y="1052" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
-<rect x="3066" y="1058" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
-<rect x="3184" y="1068.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
-<text x="3194.0" y="1075.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p5">P5</text>
-<text x="3073" y="1066" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Mimosa</text>
-<text x="3073" y="1076.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">by 2018 · R</text>
-<rect x="3189" y="1079.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
-<text x="3196.5" y="1087.6" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.4" font-weight="bold" text-anchor="middle">I</text>
-<text x="3073" y="1087.8" fill="#192B2B" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Purple Punch × Clementine</text>
-</g>
 <g id="entry-super_boof">
 <rect x="3064" y="1100" width="144" height="40" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="3066" y="1106" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
@@ -1734,7 +1759,8 @@
 <rect x="3066" y="1250" width="3" height="28" rx="1" fill="#545383" stroke="none" stroke-width="0"/>
 <rect x="3184" y="1260.2" width="20" height="9.4" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
 <text x="3194.0" y="1267.81" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="8.27" font-weight="bold" text-anchor="middle" data-target="p7">P7</text>
-<text x="3073" y="1258" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.6" font-weight="bold" text-anchor="start">Permanent Marker</text>
+<circle cx="3200" cy="1253" r="3.6" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
+<text x="3073" y="1258" fill="#192B2B" font-family="Arial, sans-serif" font-size="13.41" font-weight="bold" text-anchor="start">Permanent Marker</text>
 <text x="3073" y="1268.5" fill="#545383" font-family="Arial, sans-serif" font-size="8.8" font-weight="bold" text-anchor="start">2022 · R</text>
 <text x="3111.64" y="1268.5" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.8" font-weight="normal" text-anchor="start">Seed Junky</text>
 <rect x="3189" y="1271.5" width="15" height="10" rx="2" fill="#A75437" stroke="none" stroke-width="0"/>
@@ -2502,8 +2528,8 @@
 <text x="1191" y="1970.8333333333333" fill="#4B605D" font-family="Arial, sans-serif" font-size="10.6" font-weight="bold" text-anchor="start">PINEAPPLE</text>
 <rect x="1338" y="1945.6666666666665" width="85.923828125" height="19.666666666666664" rx="3" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.4"/>
 <text x="1343" y="1960.2599999999998" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Trainwreck</text>
-<rect x="1338" y="1969.3333333333333" width="85.923828125" height="19.666666666666664" rx="3" fill="none" stroke="#4B605D" stroke-width="0.9" stroke-dasharray="1.5 3"/>
-<text x="1343" y="1983.9266666666665" fill="#4B605D" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start">Hawaiian</text>
+<rect x="1338" y="1969.3333333333333" width="85.923828125" height="19.666666666666664" rx="3" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.8"/>
+<text x="1343" y="1983.9266666666665" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Hawaiian</text>
 <rect x="1499.923828125" y="1957.3333333333333" width="136.5029296875" height="20" rx="3" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.4"/>
 <text x="1504.923828125" y="1972.0933333333332" fill="#192B2B" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="start">Pineapple Express</text>
 <text x="1430.923828125" y="1972.3333333333333" fill="#426158" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle">×</text>
@@ -2511,8 +2537,10 @@
 <path d="M 1425.92 1955.50 L 1496.92 1963.83" fill="none" stroke="#426158" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 <path d="M 1490.63 1965.99 L 1496.92 1963.83 L 1491.30 1960.27 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<path d="M 1425.92 1979.17 L 1496.92 1970.83" fill="none" stroke="#426158" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 5"/>
-<path d="M 1491.30 1974.39 L 1496.92 1970.83 L 1490.63 1968.67 Z" fill="#FFFCF6" stroke="#426158" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="panel-edge/5/hawaiian/pineapple_express">
+<path d="M 1425.92 1979.17 L 1496.92 1970.83" fill="none" stroke="#426158" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<path d="M 1491.30 1974.39 L 1496.92 1970.83 L 1490.63 1968.67 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
 <text x="1996" y="1971.2333333333333" fill="#192B2B" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">Second in Leafly’s 2026 order sample.</text>
 </g>
 <g id="p6">
@@ -3045,11 +3073,11 @@
 <text x="55" y="2248" fill="#4B605D" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Doubts: a “?” follows parents or dates that accounts dispute. “Disputed” beside a date means the breeder is disputed. The project lists every source. Not medical or legal advice.</text>
 </g>
 <g id="version-label">
-<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof 8b3290491018 · Based on print-2026-12-24-r2</text>
+<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof aa16398e135d · Based on print-2026-12-24-r2</text>
 <text x="598.7197265625" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
 </g>
 <g id="print-provenance">
-<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof 8b3290491018 · Based on print-2026-12-24-r2</text>
+<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof aa16398e135d · Based on print-2026-12-24-r2</text>
 <text x="532.265625" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Base edition PDF · https://github.com/rgoerwit/cannabis-through-time/releases/download/print-2026-12-24-r2/cannabis-through-time.pdf</text>
 </g>
 </svg>
