@@ -93,6 +93,8 @@ class Router:
                 for gy in range((y-2)//step+1, -(-(y+h+2)//step)):
                     self.blocked.add((gx, gy))
         self.used_steps, self.used_points = set(), set()
+        # Routes that leave one card with the same line style may share a trunk and then branch.
+        self.trunks = defaultdict(lambda: (set(), set()))
         for x, y, radius in markers:
             reach = int(radius+MARKER_GAP)//step + 1
             for gx in range(int(x)//step-reach, int(x)//step+reach+2):
@@ -129,6 +131,7 @@ class Router:
 
     def route(self, source, target, kind):
         step = self.step
+        trunk_steps, trunk_points = self.trunks[source, kind]
         ax, ay, aw, ah, *_ = self.cards[source]
         bx, by, _, bh, *_ = self.cards[target]
         tip_x = bx - TIP_GAP
@@ -166,7 +169,7 @@ class Router:
         heap, best, parent = [], {}, {}
         for i, gy in enumerate(self.ports(ay, ah, by > ay)):
             state = (start_x, gy, 0)
-            if state[:2] in self.used_points or state[:2] in channels or state[:2] in self.blocked:
+            if state[:2] in self.used_points - trunk_points or state[:2] in channels or state[:2] in self.blocked:
                 continue
             best[state] = i*6
             heappush(heap, (i*6+estimate(state), i*6, state))
@@ -191,9 +194,11 @@ class Router:
                     continue
                 if point in channels or point in self.terminal_points:
                     continue
-                if tuple(sorted(((x, y), point))) in self.used_steps:
+                move = tuple(sorted(((x, y), point)))
+                shared = move in trunk_steps
+                if move in self.used_steps and not shared:
                     continue
-                crossing = point in self.used_points or (point in self.shoulders and point not in goals)
+                crossing = not shared and point in self.used_points - trunk_points or (point in self.shoulders and point not in goals)
                 total = cost + 1 + (5 if turn != direction else 0) + (20 if crossing else 0)
                 following = (*point, turn)
                 if total < best.get(following, float('inf')):
@@ -206,7 +211,10 @@ class Router:
             state = parent[state]
             lattice.append(state[:2])
         lattice.reverse()
-        self.used_steps.update(tuple(sorted(step)) for step in zip(lattice, lattice[1:]))
+        steps = {tuple(sorted(step)) for step in zip(lattice, lattice[1:])}
+        trunk_steps.update(steps)
+        trunk_points.update(lattice)
+        self.used_steps.update(steps)
         self.used_points.update(lattice)
         arrival = {(gx, lattice[-1][1]) for gx in range(stop_x, bx//step)}
         self.used_points.update(arrival)

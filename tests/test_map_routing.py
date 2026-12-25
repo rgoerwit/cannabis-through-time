@@ -33,6 +33,19 @@ class MapRoutingTests(TestCase):
         self.assertGreaterEqual(abs(first[-1][1] - second[-1][1]), 16)
         check_arrivals([('upper', 'target', 'Reported', first), ('lower', 'target', 'Strong', second)], self.cards)
 
+    def test_routes_from_one_card_share_a_trunk(self):
+        router = Router(self.cards, self.bounds, 8)
+        first = router.route('upper', 'target', 'Reported')
+        second = router.route('upper', 'next', 'Reported')
+        self.assertEqual(first[0], second[0])
+        check_arrivals([('upper', 'target', 'Reported', first), ('upper', 'next', 'Reported', second)], self.cards)
+
+    def test_a_different_line_style_keeps_its_own_path(self):
+        router = Router(self.cards, self.bounds, 8)
+        first = router.route('upper', 'target', 'Reported')
+        second = router.route('upper', 'next', 'Disputed')
+        self.assertNotEqual(first[0], second[0])
+
     def test_audit_rejects_short_or_wrongly_oriented_approach(self):
         for points in (
             [(56, 40), (104, 40), (104, 80), (117, 80)],

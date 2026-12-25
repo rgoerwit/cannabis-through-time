@@ -10,7 +10,7 @@ anandakanda_ganja	c. 12th–14th c. · D / India: male and female hemp / Text ca
 hortus_malabaricus	1690 · D / Dutch book on cannabis / Male and female plants from India	Names & genomes	1500–1799	1104	524	184	32	Cannabis	verified
 linnaeus	1753 · D / Cannabis sativa named / 4	Names & genomes	1500–1799	1104	564	184	32	Cannabis	verified
 lamarck	1785 · D / C. indica proposed / A second species for drug plants	Names & genomes	1500–1799	1104	604	184	32	Cannabis	verified
-autoflower	1924 · D / C. ruderalis named / Small weedy hemp from southern Russia	Names & genomes	1800–1936	1336	564	200	32	Cannabis	verified
+autoflower	1924 · D / C. ruderalis named / A to Lowryder / Small weedy hemp from southern Russia	Names & genomes	1800–1936	1336	564	200	32	Cannabis	verified
 small_cronquist	1976 · D / One species, two subspecies / Its 0.3% THC line later enters US law	Names & genomes	1970–95	1944	564	200	32	Cannabis	verified
 ruderalis_seed	1984 · R / “Ruderalis” enters seed lists / Name put on Hungarian roadside hemp	Names & genomes	1970–95	2072	524	200	32	Cannabis	reported
 inheritance	2003 · T / THC or CBD is inherited / Crosses show a simple 1:2:1 pattern	Names & genomes	1996–2015	2416	564	200	32	Cannabis	verified
@@ -52,85 +52,69 @@ dioscorides_hemp	1st c. CE · D / A Greek book of remedies / Dioscorides: rope p
 shennong	1st–2nd c. CE · D / Cannabis in Chinese medicine / An early remedy list. Plant part debated	Medicine & chemistry	10,000 BCE–499 CE	616	924	200	32	Cannabis	verified
 tomb_childbirth	4th c. CE · C / Cannabis at a hard birth? / Read from residue near Jerusalem	Medicine & chemistry	10,000 BCE–499 CE	616	964	200	32	Cannabis	verified
 sun_simiao_hemp	c. 652–682 · D / Hemp for fits and fractures / Boiled seed. Pounded root and leaf juice	Medicine & chemistry	500–1499	864	884	200	32	Cannabis	verified
-anandakanda_excess	c. 12th–14th c. · D / Too much hemp: 9 stages / From red eyes to fainting	Medicine & chemistry	500–1499	864	924	200	32	Cannabis	verified
+anandakanda_excess	c. 12th–14th c. · D / Nine stages of intoxication / Sanskrit text: red eyes to fainting	Medicine & chemistry	500–1499	864	924	200	32	Cannabis	verified
 amasiatsi_hashish	begun 1478 · D / Hashish: joy or danger / Effects vary, says an Armenian doctor	Medicine & chemistry	500–1499	864	964	200	32	Cannabis	verified
 orta_bhang	1563 · D / Bhang in Goa / Cannabis users forget their cares	Medicine & chemistry	1500–1799	1104	884	184	32	Cannabis	verified
 hooke_bangue	1689 · D / London hears of bhang / Hooke: takers laugh, sing, forget	Medicine & chemistry	1500–1799	1104	924	184	32	Cannabis	verified
 oshaughnessy_trials	1838 · D / O’Shaughnessy’s trials / Indian remedy enters Western medicine	Medicine & chemistry	1800–1936	1336	924	200	32	Cannabis	verified
 thc	1964 · C / THC structure published / The main intoxicant is identified / 8	Medicine & chemistry	1937–69	1616	884	200	32	Cannabis	verified
 federal_research_farm	c. 1970–2021 · D / One US farm supplied science / Unlike much of what stores sell	Medicine & chemistry	1937–69	1616	964	200	32	Cannabis	verified
-cb1	1990 · T / THC’s target in the brain / A receptor is cloned	Medicine & chemistry	1970–95	1920	884	200	32	Related	verified
-dronabinol	1985 · D / Synthetic THC approved / US drug for chemotherapy nausea	Medicine & chemistry	1970–95	2016	924	200	32	Related	verified
-anandamide	1992 · C / The body’s own version / Anandamide binds where THC does	Medicine & chemistry	1970–95	2128	964	200	32	Related	verified
-hyperemesis	2004 · D / Cannabis vomiting syndrome / Heavy use of a nausea aid can cause it	Medicine & chemistry	1996–2015	2368	884	200	32	Cannabis	verified
+dronabinol	1985 · D / Synthetic THC approved / US drug for chemotherapy nausea	Medicine & chemistry	1970–95	1944	924	200	32	Related	verified
+cb1	1990 · T / THC’s brain receptor cloned / CB1. THC was shown to bind it in 1988	Medicine & chemistry	1970–95	2016	884	200	32	Related	verified
+anandamide	1992 · C / Brain’s own THC-like molecule / Anandamide binds CB1, as THC does	Medicine & chemistry	1970–95	2128	964	200	32	Related	verified
+hyperemesis	2004 · D / Vomiting syndrome described / Seen in heavy, long-term users	Medicine & chemistry	1996–2015	2368	884	200	32	Cannabis	verified
 cannatonic	by 2008 · R / P9 / Cannatonic / Early CBD-rich plant · Type II	Medicine & chemistry	1996–2015	2368	924	200	32	Cultivar	reported
 harlequin	by 2010 · R / Harlequin / CBD beside THC · Type II	Medicine & chemistry	1996–2015	2368	964	200	32	Cultivar	reported
 sour_tsunami	by 2010 · R / P9 / Sour Tsunami / Four years of breeding for CBD · Type III	Medicine & chemistry	1996–2015	2640	884	200	32	Cultivar	reported
 acdc	by 2013 · R / P9 / ACDC / Mostly CBD · From Cannatonic?	Medicine & chemistry	1996–2015	2640	924	200	32	Cultivar	reported
 charlottes_web	c. 2013 · R / P9 / Charlotte’s Web / Featured in a 2013 CNN story	Medicine & chemistry	1996–2015	2640	964	200	32	Cultivar	reported
 cbd_trial	2017 · T / CBD trial cuts seizures / In Dravet syndrome, a rare epilepsy	Medicine & chemistry	2016–26	2912	924	200	32	Cannabis	verified
+thcv_lines	by 2023 · R / High-THCV lines / Bred for THCV, a relative of THC · Phylos	Medicine & chemistry	2016–26	2944	964	200	32	Cultivar	reported
 nasem	2017 · D / Medical evidence weighed / Modest benefit: pain, nausea, spasticity	Medicine & chemistry	2016–26	3056	884	200	32	Cannabis	verified
+white_cbg	by 2020 · R / White CBG / CBG leads, little THC · Oregon CBD	Medicine & chemistry	2016–26	3176	924	200	32	Cultivar	reported
 mn_patients	2022–25 · D / Patients mostly inhale / 76% of Minnesota buys; pain is top reason	Medicine & chemistry	2016–26	3176	964	200	32	Cannabis	verified
-south_asian	P2 / Ganja and charas plants / by 1839 · D / I / Type I · India and Nepal	Breeding & cultivars	1800–1936	1328	1100	208	40	Cannabis	verified
-tropical_landraces	P2 / Tropical landraces / past centuries · D / I / Type I · Thailand to Mexico	Breeding & cultivars	1800–1936	1328	1148	208	40	Cannabis	verified
-afghan_landraces	P3 / Afghan hashish plants / described 1929 · D / Short, early. Reach the West in the 1970s	Breeding & cultivars	1800–1936	1328	1196	208	40	Cannabis	verified
-hindu_kush	P3 / Hindu Kush / traditional · R / I / Afghanistan, Pakistan	Breeding & cultivars	1937–69	1576	1052	216	40	Cannabis	reported
-acapulco_gold	P2 / Acapulco Gold / by the 1970s · R / I / Mexico	Breeding & cultivars	1937–69	1576	1100	216	40	Cannabis	reported
-colombian_gold	P2 / Colombian Gold / by the 1970s · R / Colombia	Breeding & cultivars	1937–69	1576	1148	216	40	Cannabis	reported
-thai	P2 / Thai landrace / by the 1970s · R / Thailand	Breeding & cultivars	1937–69	1576	1196	216	40	Cannabis	reported
-haze	P4 / Haze / early 1970s · R / Haze brothers / From Thai, Colombian, Mexican?	Breeding & cultivars	1970–95	1864	1004	216	40	Cultivar	reported
-maui_wowie	Maui Wowie / 1970s · R / Unknown / I / Hawaiian × Unknown	Breeding & cultivars	1970–95	1864	1052	216	40	Cultivar	reported
-northern_lights	P3 / Northern Lights / by 1978 · R / Unknown / I / Afghan × Thai?	Breeding & cultivars	1970–95	1864	1100	216	40	Cultivar	reported
-skunk1	P4 / Skunk #1 / late 1970s · R / Sacred Seeds / I / From Afghan, Colombian, Mexican / 9	Breeding & cultivars	1970–95	1864	1148	216	40	Cultivar	reported
-blueberry	P5 / Blueberry / late 1970s · R / DJ Short / I / From Thai?	Breeding & cultivars	1970–95	1864	1196	216	40	Cultivar	reported
-durban_poison	P2 / Durban Poison / by 1985 · R / Unknown / I / From tropical	Breeding & cultivars	1970–95	1864	1244	216	40	Cultivar	reported
-mendocino_purps	P5 / Mendocino Purps / undated · R / Parents not known	Breeding & cultivars	1970–95	1864	1292	216	40	Cultivar	reported
-chemdog	P6 / Chemdog / c. 1991 · R / Grown out by Chemdog / Parents not known	Breeding & cultivars	1970–95	2112	1052	216	40	Cultivar	reported
-uk_cheese	P3 / UK Cheese / early 1990s · R / Exodus / I / Selected from Skunk #1	Breeding & cultivars	1970–95	2112	1100	216	40	Cultivar	reported
-sour_diesel	P6 / Sour Diesel / early 1990s · R / Disputed / I / Pollen parent disputed	Breeding & cultivars	1970–95	2112	1148	216	40	Cultivar	reported
-jack_herer	P4 / Jack Herer / mid-1990s · R / Sensi Seeds / I / Haze × (NL #5 × Shiva Skunk)	Breeding & cultivars	1970–95	2112	1196	216	40	Cultivar	reported
-white_widow	P4 / White Widow / 1990s · R / Green House / I / Brazilian × South Indian	Breeding & cultivars	1970–95	2112	1244	216	40	Cultivar	reported
-og_kush	P6 / OG Kush / mid-1990s? · R / Disputed / I / Parentage disputed	Breeding & cultivars	1996–2015	2368	1004	144	40	Cultivar	reported
-bubba_kush	P8 / Bubba Kush / after 1996 · R / I / From OG Kush?	Breeding & cultivars	1996–2015	2368	1052	144	40	Cultivar	reported
-super_silver_haze	P4 / Super Silver Haze / by 1997 · R / Green House / I / From Haze, Skunk #1, N. Lights	Breeding & cultivars	1996–2015	2368	1100	144	40	Cultivar	reported
-face_off_og	P6 / Face Off OG / late 1990s · R / Archive Seeds / I / Selected from OG Kush	Breeding & cultivars	1996–2015	2368	1148	144	40	Cultivar	reported
-granddaddy_purple	P5 / Granddaddy Purple / by 2003 · R / Ken Estes / I / Mendo Purps, Skunk, Afghan	Breeding & cultivars	1996–2015	2368	1196	144	40	Cultivar	reported
-pineapple_express	P5 / Pineapple Express / undated · R / I / Trainwreck × Hawaiian	Breeding & cultivars	1996–2015	2368	1244	144	40	Cultivar	reported
+south_asian	P2 / Ganja and charas plants / by 1839 · D / I / Type I · India and Nepal	Breeding & cultivars	1800–1936	1352	1052	168	40	Cannabis	verified
+tropical_landraces	P2 / Tropical landraces / past centuries · D / I / Type I · Thailand to Mexico	Breeding & cultivars	1800–1936	1352	1148	168	40	Cannabis	verified
+afghan_landraces	P3 / Afghan hashish plants / described 1929 · D / Short, early. Reach the West in the 1970s	Breeding & cultivars	1800–1936	1352	1244	168	40	Cannabis	verified
+thai	P2 / Thai landrace / by the 1970s · R / Thailand	Breeding & cultivars	1937–69	1632	1052	168	40	Cannabis	reported
+colombian_gold	P2 / Colombian Gold / by the 1970s · R / Colombia	Breeding & cultivars	1937–69	1632	1100	168	40	Cannabis	reported
+acapulco_gold	P2 / Acapulco Gold / by the 1970s · R / I / Mexico	Breeding & cultivars	1937–69	1632	1148	168	40	Cannabis	reported
+hindu_kush	P3 / Hindu Kush / traditional · R / I / Afghanistan, Pakistan	Breeding & cultivars	1937–69	1632	1244	168	40	Cannabis	reported
+blueberry	P5 / Blueberry / late 1970s · R / DJ Short / I / From Thai?	Breeding & cultivars	1970–95	1864	1004	176	40	Cultivar	reported
+haze	P4 / Haze / early 1970s · R / Haze brothers / From Thai, Colombian, Mexican?	Breeding & cultivars	1970–95	1864	1052	176	40	Cultivar	reported
+northern_lights	P3 / Northern Lights / by 1978 · R / Unknown / I / Afghan × Thai?	Breeding & cultivars	1970–95	1864	1100	176	40	Cultivar	reported
+skunk1	P4 / Skunk #1 / late 1970s · R / Sacred Seeds / I / From Afghan, Colombian, Mexican / 9	Breeding & cultivars	1970–95	1864	1148	176	40	Cultivar	reported
+durban_poison	P2 / Durban Poison / by 1985 · R / Unknown / I / From tropical	Breeding & cultivars	1970–95	1864	1196	176	40	Cultivar	reported
+chemdog	P6 / Chemdog / c. 1991 · R / Grown out by Chemdog / Parents not known	Breeding & cultivars	1970–95	1864	1244	176	40	Cultivar	reported
+jack_herer	P4 / Jack Herer / mid-1990s · R / Sensi Seeds / I / Haze × (NL #5 × Shiva Skunk)	Breeding & cultivars	1970–95	2080	1100	176	40	Cultivar	reported
+uk_cheese	P3 / UK Cheese / early 1990s · R / Exodus / I / Selected from Skunk #1	Breeding & cultivars	1970–95	2080	1148	176	40	Cultivar	reported
+sour_diesel	P6 / Sour Diesel / early 1990s · R / Disputed / I / Pollen parent disputed	Breeding & cultivars	1970–95	2080	1292	176	40	Cultivar	reported
+super_silver_haze	P4 / Super Silver Haze / by 1997 · R / Green House / I / From Haze, Skunk #1, N. Lights	Breeding & cultivars	1996–2015	2368	1052	144	40	Cultivar	reported
+granddaddy_purple	P5 / Granddaddy Purple / by 2003 · R / Ken Estes / I / Mendo Purps, Skunk, Afghan	Breeding & cultivars	1996–2015	2368	1100	144	40	Cultivar	reported
+green_crack	Green Crack / by 2012 · R / I / Skunk #1 × Unknown	Breeding & cultivars	1996–2015	2368	1148	144	40	Cultivar	reported
+og_kush	P6 / OG Kush / mid-1990s? · R / Disputed / I / Parentage disputed	Breeding & cultivars	1996–2015	2368	1244	144	40	Cultivar	reported
 trainwreck	P5 / Trainwreck / by 2007 · R / I / From tropical, Afghan	Breeding & cultivars	1996–2015	2368	1292	144	40	Cultivar	reported
-super_lemon_haze	P4 / Super Lemon Haze / by 2008 · R / Green House / I / SSH × Lemon Skunk	Breeding & cultivars	1996–2015	2536	1004	144	40	Cultivar	reported
-blue_dream	P5 / Blue Dream / by 2009 · R / I / Blueberry × Haze?	Breeding & cultivars	1996–2015	2536	1052	144	40	Cultivar	reported
-triangle_kush	P8 / Triangle Kush / by 2011 · R / I / Parents not known	Breeding & cultivars	1996–2015	2536	1100	144	40	Cultivar	reported
-green_crack	Green Crack / by 2012 · R / I / Skunk #1 × Unknown	Breeding & cultivars	1996–2015	2536	1148	144	40	Cultivar	reported
+blue_dream	P5 / Blue Dream / by 2009 · R / I / Blueberry × Haze?	Breeding & cultivars	1996–2015	2536	1004	144	40	Cultivar	reported
+super_lemon_haze	P4 / Super Lemon Haze / by 2008 · R / Green House / I / SSH × Lemon Skunk	Breeding & cultivars	1996–2015	2536	1052	144	40	Cultivar	reported
+tangie	P8 / Tangie / by 2013 · R / I / Skunk #1 × California Orange	Breeding & cultivars	1996–2015	2536	1148	144	40	Cultivar	reported
 gsc	P7 / Girl Scout Cookies / by 2012 · R / Jigga / I / OG Kush × Durban line?	Breeding & cultivars	1996–2015	2536	1196	144	40	Cultivar	reported
-sherbert	P7 / Sherbert / c. 2012 · R / Mr. Sherbinski / I / GSC × Pink Panties	Breeding & cultivars	1996–2015	2536	1244	144	40	Cultivar	reported
-animal_cookies	P8 / Animal Cookies / by 2013 · R / I / GSC × Fire OG	Breeding & cultivars	1996–2015	2536	1292	144	40	Cultivar	reported
-morocco_hybrids	Hybrids crowd out Rif kif / by 2013 · R / More resin, growers report	Breeding & cultivars	1996–2015	2704	1004	144	40	Cannabis	reported
-original_glue	Original Glue / by 2014 · R / GG Strains / I / Chem’s Sister and two others	Breeding & cultivars	1996–2015	2704	1052	144	40	Cultivar	reported
-strawberry_cough	Strawberry Cough / by 2013 · R / I / Haze × Strawberry Fields?	Breeding & cultivars	1996–2015	2704	1100	144	40	Cultivar	reported
-tangie	P8 / Tangie / by 2013 · R / I / Skunk #1 × California Orange	Breeding & cultivars	1996–2015	2704	1148	144	40	Cultivar	reported
-gelato	P7 / Gelato / c. 2014 · R / I / Sherbert × GSC	Breeding & cultivars	1996–2015	2704	1196	144	40	Cultivar	reported
-potency	Average THC triples / 1995–2014 · C / 4% to 12% in US seizures / 10	Breeding & cultivars	1996–2015	2704	1244	144	40	Cannabis	verified
+pineapple_express	P5 / Pineapple Express / undated · R / I / Trainwreck × Hawaiian	Breeding & cultivars	1996–2015	2536	1292	144	40	Cultivar	reported
+strawberry_cough	Strawberry Cough / by 2013 · R / I / Haze × Strawberry Fields?	Breeding & cultivars	1996–2015	2704	1004	144	40	Cultivar	reported
+animal_cookies	P8 / Animal Cookies / by 2013 · R / I / GSC × Fire OG	Breeding & cultivars	1996–2015	2704	1196	144	40	Cultivar	reported
+gelato	P7 / Gelato / c. 2014 · R / I / Sherbert × GSC	Breeding & cultivars	1996–2015	2704	1244	144	40	Cultivar	reported
 zkittlez	P7 / Zkittlez / by 2015 · R / Terp Hogz / I / Grape Ape × Grapefruit?	Breeding & cultivars	1996–2015	2704	1292	144	40	Cultivar	reported
-animal_mints	P8 / Animal Mints / by 2019 · R / Seed Junky / I / Animal Cookies × SinMint	Breeding & cultivars	2016–26	2888	1004	144	40	Cultivar	reported
-biscotti	Biscotti / c. 2016 · R / Disputed / I / Parentage disputed	Breeding & cultivars	2016–26	2888	1052	144	40	Cultivar	reported
-blueberry_muffin	Blueberry Muffin / by 2017 · R / Humboldt Seed / I / Razzleberry × P.P.D.	Breeding & cultivars	2016–26	2888	1100	144	40	Cultivar	reported
-dosidos	P6 / Do-Si-Dos / by 2017 · R / Archive Seeds / I / GSC × Face Off OG	Breeding & cultivars	2016–26	2888	1148	144	40	Cultivar	reported
-gmo	P6 / GMO Cookies / by 2017 · R / Mamiko Seeds / I / Chemdog × GSC	Breeding & cultivars	2016–26	2888	1196	144	40	Cultivar	reported
-purple_punch	P5 / Purple Punch / by 2017 · R / I / GDP × Larry OG	Breeding & cultivars	2016–26	2888	1244	144	40	Cultivar	reported
-mimosa	P5 / Mimosa / by 2018 · R / I / Purple Punch × Clementine	Breeding & cultivars	2016–26	2888	1292	144	40	Cultivar	reported
-tropicana_cookies	P8 / Tropicana Cookies / by 2018 · R / Bloom Seed Co / I / GSC × Tangie	Breeding & cultivars	2016–26	3064	1004	144	40	Cultivar	reported
-wedding_cake	P8 / Wedding Cake / by 2019 · R / I / Animal Mints × Triangle Kush?	Breeding & cultivars	2016–26	3064	1052	144	40	Cultivar	reported
-kush_mints	P8 / Kush Mints / by 2019 · R / Disputed / I / Animal Mints × Bubba Kush	Breeding & cultivars	2016–26	3064	1100	144	40	Cultivar	reported
-mac	MAC / by 2019 · R / I / Alien Cookies × Starfighter mix	Breeding & cultivars	2016–26	3064	1148	144	40	Cultivar	reported
-runtz	P7 / Runtz / by 2020 · R / Cookies Fam / I / Zkittlez × Gelato	Breeding & cultivars	2016–26	3064	1196	144	40	Cultivar	reported
-super_boof	P8 / Super Boof / 2019 · R / Blockhead / I / Tropicana × Black Cherry Punch	Breeding & cultivars	2016–26	3064	1244	144	40	Cultivar	reported
-cereal_milk	Cereal Milk / by 2020 · R / Cookies / I / Y Life × Snowman	Breeding & cultivars	2016–26	3064	1292	144	40	Cultivar	reported
-white_cbg	White CBG / by 2020 · R / Oregon CBD / IV / Parents not known	Breeding & cultivars	2016–26	3240	1004	144	40	Cultivar	reported
-animal_face	Animal Face / by 2022 · R / Seed Junky / I / Face Off OG × Animal Mints	Breeding & cultivars	2016–26	3240	1052	144	40	Cultivar	reported
-cap_junky	P8 / Cap Junky / by 2021 · R / Seed Junky +1 / I / Alien Cookies × Kush Mints	Breeding & cultivars	2016–26	3240	1100	144	40	Cultivar	reported
-jealousy	P7 / Jealousy / by 2022 · R / Seed Junky / I / Sherbert × Gelato	Breeding & cultivars	2016–26	3240	1148	144	40	Cultivar	reported
-permanent_marker	P7 / Permanent Marker / 2022 · R / Seed Junky / I / Jealousy × (Biscotti × Sherb)	Breeding & cultivars	2016–26	3240	1196	144	40	Cultivar	reported
-thcv_lines	High-THCV lines / by 2023 · R / Phylos / + / Parents not known	Breeding & cultivars	2016–26	3240	1244	144	40	Cultivar	reported
+purple_punch	P5 / Purple Punch / by 2017 · R / I / GDP × Larry OG	Breeding & cultivars	2016–26	2880	1052	144	40	Cultivar	reported
+tropicana_cookies	P8 / Tropicana Cookies / by 2018 · R / Bloom Seed Co / I / GSC × Tangie	Breeding & cultivars	2016–26	2880	1100	144	40	Cultivar	reported
+animal_mints	P8 / Animal Mints / by 2019 · R / Seed Junky / I / Animal Cookies × SinMint	Breeding & cultivars	2016–26	2880	1196	144	40	Cultivar	reported
+jealousy	P7 / Jealousy / by 2022 · R / Seed Junky / I / Sherbert × Gelato	Breeding & cultivars	2016–26	2880	1244	144	40	Cultivar	reported
+runtz	P7 / Runtz / by 2020 · R / Cookies Fam / I / Zkittlez × Gelato	Breeding & cultivars	2016–26	2880	1292	144	40	Cultivar	reported
+mimosa	P5 / Mimosa / by 2018 · R / I / Purple Punch × Clementine	Breeding & cultivars	2016–26	3064	1052	144	40	Cultivar	reported
+super_boof	P8 / Super Boof / 2019 · R / Blockhead / I / Tropicana × Black Cherry Punch	Breeding & cultivars	2016–26	3064	1100	144	40	Cultivar	reported
+kush_mints	P8 / Kush Mints / by 2019 · R / Disputed / I / Animal Mints × Bubba Kush	Breeding & cultivars	2016–26	3064	1148	144	40	Cultivar	reported
+wedding_cake	P8 / Wedding Cake / by 2019 · R / I / Animal Mints × Triangle Kush?	Breeding & cultivars	2016–26	3064	1196	144	40	Cultivar	reported
+permanent_marker	P7 / Permanent Marker / 2022 · R / Seed Junky / I / Jealousy × (Biscotti × Sherb)	Breeding & cultivars	2016–26	3064	1244	144	40	Cultivar	reported
+cap_junky	P8 / Cap Junky / by 2021 · R / Seed Junky +1 / I / Alien Cookies × Kush Mints	Breeding & cultivars	2016–26	3240	1148	144	40	Cultivar	reported
+animal_face	Animal Face / by 2022 · R / Seed Junky / I / Face Off OG × Animal Mints	Breeding & cultivars	2016–26	3240	1196	144	40	Cultivar	reported
 lushi_sowing	c. 239 BCE · D / Hemp sown in season / A Chinese text on better fiber	Growing methods	10,000 BCE–499 CE	616	1340	200	32	Cannabis	verified
 qimin_males	6th c. CE · D / China: pull the male hemp / After pollen sheds, or no seed forms	Growing methods	500–1499	864	1340	200	32	Cannabis	verified
 nabataean_hemp	translated 903–904 · D / Iraq’s farm book on hemp / Sowing advice matches a Greek manual	Growing methods	500–1499	864	1380	200	32	Cannabis	verified
@@ -139,11 +123,14 @@ male_removal	by 1894 · D / Seedless ganja in Bengal / Growers prevented pollina
 fiber_field	reported 1913 · D / Dew retting hemp / Weather loosens fiber from the stalk	Growing methods	1800–1936	1336	1380	200	32	Cannabis	verified
 sinsemilla_1970s	1970s · R / US growers go seedless / They pull male plants for potency	Growing methods	1970–95	1864	1380	200	32	Cannabis	reported
 indoor	1986–87 · D / More indoor grows seized / California: 112 in 1986, 167 in 1987	Growing methods	1970–95	2112	1340	200	32	Cannabis	verified
-sinsemilla	1995–2014 · C / Seedless flower takes over / A growing share of US seizures	Growing methods	1996–2015	2416	1380	200	32	Cannabis	verified
-lowryder	early 2000s · R / P9 / Lowryder / Early autoflower: blooms by age	Growing methods	1996–2015	2448	1340	200	32	Cultivar	reported
+lowryder	2003 · R / P9 / Lowryder / A from C. ruderalis named / Autoflower. Northern Lights × “Mexican Rudy”	Growing methods	1996–2015	2368	1340	200	32	Cultivar	reported
+sinsemilla	1995–2014 · C / Seedless flower takes over / A growing share of US seizures	Growing methods	1996–2015	2368	1380	200	32	Cannabis	verified
+morocco_hybrids	by 2013 · R / Hybrids crowd out Rif kif / More resin, growers report	Growing methods	1996–2015	2640	1340	200	32	Cannabis	reported
+potency	1995–2014 · C / Average THC triples / 4% to 12% in US seizures / 10	Growing methods	1996–2015	2640	1380	200	32	Cannabis	verified
 cloning	reviewed 2016 · D / Cloning narrows the pool / Identical plants share weaknesses	Growing methods	2016–26	2888	1340	200	32	Cannabis	verified
-triploid_cultivars	by 2021 · D / Three chromosome sets / Triploid hemp sets far fewer seeds	Growing methods	2016–26	3032	1380	200	32	Cannabis	verified
+autoflower_hemp	by 2021 · G / Autoflower hemp goes on sale / Five firms’ seed shares one gene region	Growing methods	2016–26	2888	1380	200	32	Cannabis	verified
 auto_gene	2024 · G / An autoflowering gene found / Bloom no longer waits for long nights	Growing methods	2016–26	3176	1340	200	32	Cannabis	verified
+triploid_cultivars	by 2021 · D / Three chromosome sets / Triploid hemp sets far fewer seeds	Growing methods	2016–26	3176	1380	200	32	Cannabis	verified
 charlemagne_hemp	c. 770–813 · D / Charlemagne’s hemp / Estates are told to report it yearly	Law & trade	500–1499	864	1420	200	32	Cannabis	verified
 hashish_islamic	c. 1250 · D / Hashish taxed in Egypt / A later chronicle dates the tax	Law & trade	500–1499	864	1460	200	32	Cannabis	verified
 cairo_uproots	c. 1378 · D / Cairo uproots its hemp / An emir punishes users, too	Law & trade	500–1499	864	1500	200	32	Cannabis	verified

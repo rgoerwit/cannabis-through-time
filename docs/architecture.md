@@ -57,6 +57,8 @@ Fame alone is not enough, and neither is being first or a colorful story.
 
 ### When space runs short
 
+Every cultivar in the breeding lane needs at least one arrow on the map, in or out. The build checks this. A block of names with no lines tells a reader nothing about where a plant came from. Choose fewer plants with traceable parents over more names, and keep families on neighboring rows so lines stay short.
+
 Give THC and CBD pedigrees the room first, because that is what most readers come for. The breeding lane has the most rows for this reason. Still, keep the main farm crops in view: European and American fiber lines, oilseed and hemp foods, and the size of the harvest today. Cut a lookalike dessert cross before the last fiber cultivar.
 
 | Placement | Use it for |
@@ -88,7 +90,7 @@ Hops, human receptors and synthetic drugs are not cannabis. One can appear if a 
 
 Rank the inputs to each entry by how much they explain. Draw the strongest one on the map if a reader can trace it. Use a matching letter at both ends when the line would cross many lanes. Put other useful inputs on a lineage card and leave the rest in the register.
 
-When a request would add many boxes or lines, explain the cost before editing: smaller labels, longer routes and ambiguous crossings. Offer a swap, a lineage card or a register entry. Nine lanes, eight time bands and nine lineage cards fill the page. `rows` in `lanes.tsv` shares the height among lanes, and the breeding lane holds 21 cards in each recent band. Changing any of them is a redesign, so agree on it first.
+When a request would add many boxes or lines, explain the cost before editing: smaller labels, longer routes and ambiguous crossings. Offer a swap, a lineage card or a register entry. Nine lanes, eight time bands and nine lineage cards fill the page. `rows` in `lanes.tsv` shares the height among lanes, and the breeding lane has 21 places in each recent band, some of them left empty for arrows. Changing any of them is a redesign, so agree on it first.
 
 ### Two sheet sizes
 
@@ -117,7 +119,7 @@ See the [editorial roadmap](editorial-roadmap.md) for the layout trials and rese
 | Add or remove an entry | `entries.tsv`, then its links, connectors, layout and lineage rows. See the steps below. |
 | Correct a fact, date or source | `entries.tsv` or `relationships.tsv`, plus `sources.tsv` |
 | Shorten printed wording | `print_title` or `print_note` in `map-layout.tsv` |
-| Move a card | `slot` (its row, from 0) or `x` (0 to 1 across the band) in `map-layout.tsv`. The breeding lane fills itself in order of `year`. |
+| Move a card | `slot` (its row, from 0) or `x` (0 to 1 across the band) in `map-layout.tsv`. In the breeding lane, set both for every card in a band, with up to three `x` values. |
 | Correct a pedigree, trait or chemistry | `cultivars.tsv`, then the matching rows in `relationships.tsv` |
 | Record what stores and seed companies sell | `market-snapshot.tsv` |
 | Add or change a link | `relationships.tsv` for the claim, `map-connectors.tsv` or `lineage-rows.tsv` to draw it |
@@ -176,6 +178,7 @@ This example promotes a candidate. The row values are invented to show the forma
 | Background notes are leads and cannot be cited | Find the source behind the note. |
 | Cards do not fit in one row | Set a different `slot`, move one entry to a lineage card, or try `make SIZE=48x32`. |
 | Needs shorter wording or a wider card | Set `print_title`, or shorten the note. |
+| Needs an arrow in map-connectors.tsv | Draw its link, or move the cultivar to a lineage card or the register. |
 | No clear path | Move a card with `slot` or `x`, or use a letter. |
 | No matching row in relationships.tsv | Record and source the link before drawing it. |
 

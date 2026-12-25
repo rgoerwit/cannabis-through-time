@@ -381,6 +381,12 @@ class Content:
             require(style not in letters, f'{label}: {style} is already used')
             if is_letter:
                 letters.add(style)
+        joined = {key for pair in seen for key in pair}
+        for key in self.on_map():
+            row = self.entries[key]
+            require(row['lane'] != 'Breeding' or row['box'] != 'Cultivar' or key in joined,
+                    f'entry {key}: a cultivar in the breeding lane needs an arrow in map-connectors.tsv. '
+                    'Without one, use a lineage card or the register.')
 
     def panel_links(self):
         """Yield (panel, source, target) for each neighboring pair on a lineage card."""

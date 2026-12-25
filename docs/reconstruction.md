@@ -50,6 +50,8 @@ Choose the lane for what the entry mainly explains. `also_lane` prints "Also: â€
 
 Green lines show plant descent. Blue and ochre lines show everything else, so a borrowed name never looks like a pedigree.
 
+In the breeding lane, descent lines come in four colors. Arrows that leave one plant share a color and may share a trunk before they branch, so a reader can follow them through a crossing. The build picks colors that differ from nearby lines. They say nothing about evidence: the pattern and arrowhead do.
+
 ### Descent, by strength of evidence
 
 | `strength` | Mark | Requires | Row status |
@@ -153,7 +155,7 @@ Use the breeder line for a documented breeder or selector. In the evidence note 
 | Entry | Main input | How the poster tells it |
 | --- | --- | --- |
 | East Asian domestication | Wild Asian populations | Descent route. The note says a single origin is debated. |
-| Average THC triples | Seedless flower | Influence route from the growing lane. |
+| Average THC triples | Seedless flower | Influence route within the growing lane. |
 | Girl Scout Cookies | OG Kush and a Durban line | Two reported parents, joined by Ã— on card P7. |
 | Skunk #1 | Afghan, Colombian and Mexican landraces | Reported ancestors. The account describes more than one cross. |
 | One species, two subspecies | The names of Linnaeus and Lamarck | Naming marks. Neither is an ancestor of the other. |
