@@ -13,6 +13,7 @@ class MarketTests(TestCase):
         self.content = Content()
 
     def test_descendant_listings_do_not_qualify_the_parent_as_leading(self):
+        self.content.entries['mac']['placement'] = 'Map'  # Kept off the poster, but still a clear example.
         self.content.market = [row for row in self.content.market if row['source'] != 'cup_mac_2021']
         with self.assertRaisesRegex(SystemExit, 'entry mac: Leading needs.*Same name'):
             self.content._check_reasons()

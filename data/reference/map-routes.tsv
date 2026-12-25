@@ -24,3 +24,46 @@ camp_raids	indoor	Route	Influence	Outdoor enforcement as a pressure toward indoo
 autoflower	ruderalis_seed	Route	Naming	The botanical name, applied to roadside hemp
 qimin_males	male_removal	Route	Parallel	Growers pull male hemp plants
 african_pipes	africa_atlantic	Route	Influence	Smoking cannabis travels west with enslaved Africans
+tropical_landraces	thai	Route	Descent	Earlier ancestor
+thai	haze	Route	Descent	Earlier ancestor
+thai	northern_lights	Route	Descent	Parent
+thai	blueberry	Route	Descent	Earlier ancestor
+afghan_landraces	northern_lights	Route	Descent	Afghan parent
+tropical_landraces	durban_poison	Route	Descent	A South African landrace line
+skunk1	uk_cheese	Route	Descent	Parent
+haze	jack_herer	Route	Descent	Parent
+haze	super_silver_haze	Route	Descent	Earlier ancestor
+northern_lights	super_silver_haze	Route	Descent	Earlier ancestor
+super_silver_haze	super_lemon_haze	Route	Descent	Parent
+blueberry	blue_dream	Route	Descent	Parent
+haze	blue_dream	Route	Descent	Parent
+haze	strawberry_cough	Route	Descent	Parent
+skunk1	granddaddy_purple	Route	Descent	Earlier ancestor
+skunk1	green_crack	Route	Descent	Parent
+skunk1	tangie	Route	Descent	Parent
+chemdog	sour_diesel	Route	Descent	Seed parent
+durban_poison	gsc	Route	Descent	A Durban hybrid called F1 Durban
+trainwreck	pineapple_express	Route	Descent	Parent
+gsc	animal_cookies	Route	Descent	Parent
+gsc	gelato	Route	Descent	The Thin Mint form
+gsc	tropicana_cookies	Route	Descent	Parent
+tangie	tropicana_cookies	Route	Descent	Parent
+granddaddy_purple	purple_punch	Route	Descent	Parent
+purple_punch	mimosa	Route	Descent	Parent
+animal_cookies	animal_mints	Route	Descent	Parent
+animal_mints	wedding_cake	Route	Descent	Parent
+animal_mints	kush_mints	Route	Descent	Parent
+animal_mints	animal_face	Route	Descent	Parent
+kush_mints	cap_junky	Route	Descent	Parent
+tropicana_cookies	super_boof	Route	Descent	Parent
+zkittlez	runtz	Route	Descent	Parent
+gelato	jealousy	Route	Descent	Parent
+jealousy	permanent_marker	Route	Descent	Parent
+tropical_landraces	colombian_gold	Route	Descent	Earlier ancestor
+tropical_landraces	acapulco_gold	Route	Descent	Earlier ancestor
+afghan_landraces	hindu_kush	Route	Descent	Earlier ancestor
+hindu_kush	og_kush	Route	Descent	Earlier ancestor
+acapulco_gold	haze	Route	Descent	Earlier ancestor
+northern_lights	lowryder	Route	Descent	Northern Lights #2, one of three reported parents
+autoflower	lowryder	Letter A	Naming	The name, in “Mexican Ruderalis”
+lowryder	autoflower_hemp	Route	Influence	Opened a commercial market for autoflowering seed

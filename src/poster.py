@@ -50,6 +50,7 @@ TYPE = CARD_H/36  # Map type grows with the card.
 # The breeding lane holds small pedigree cards, up to three across: name, date and breeder, parents.
 PEDIGREE_LANE = 'Breeding'
 PEDIGREE_ROW, PEDIGREE_CARD, PEDIGREE_GAP, PEDIGREE_MAX = 48, 40, 24, 216
+PEDIGREE_PLACED = {1: 168, 2: 176, 3: 144}  # Card width by columns, for bands placed by hand. Leaves room for arrows.
 PANEL_W = 1106
 
 # Descent is green, and its line gets lighter and more broken as support weakens.
@@ -62,6 +63,9 @@ LINE_STYLES = {
     'Naming': (NAVY, .9, [1.5, 5]),
     'Parallel': (PARALLEL_COLOR, .9, [5, 4]),
 }
+# In the breeding lane, arrows that leave one plant share a color, so a line can be followed
+# through a crossing. The pattern and arrowhead still say how strong the evidence is.
+DESCENT_COLORS = (ROUTE_COLOR, '#9A4A2A', '#7A3E6B', '#6B6416')
 LINE_KEY = (
     ('Strong', 'Descent shown by DNA, fossils or records'),
     ('Reported', 'Descent reported by growers or sellers'),
@@ -214,20 +218,21 @@ class Artwork:
         for i, line in enumerate(wrap(text, font, size, max_width)):
             self.text(x, y+i*leading, line, font, size, color)
 
-    def relationship(self, points, kind, sw=2.2, size=8, halo=None, *, head=True):
+    def relationship(self, points, kind, sw=2.2, size=8, halo=None, *, head=True, color=None):
         """Draw one printed line. Solidity, width and arrowhead carry the meaning, not color alone."""
-        color, weight, dash = LINE_STYLES[kind]
+        usual, weight, dash = LINE_STYLES[kind]
+        color = color or usual
         self.lines_used.add(kind)
         if halo:
             self.path(points, halo, sw+5)
         self.path(points, color, round(sw*weight, 2), dash)
         if head:
-            self.relationship_head(points, kind, sw, size)
+            self.relationship_head(points, kind, sw, size, color)
 
-    def relationship_head(self, points, kind, sw, size):
+    def relationship_head(self, points, kind, sw, size, color=None):
         if kind == 'Parallel':
             return
-        color = LINE_STYLES[kind][0]
+        color = color or LINE_STYLES[kind][0]
         (px, py), (x, y) = points[-2:]
         angle = atan2(y-py, x-px)
         back = (x-size*cos(angle), y-size*sin(angle))
@@ -296,8 +301,24 @@ def print_title(entry):
 
 
 def pedigree_cards(members, lane, band, rows):
-    """Fill the breeding lane down and then across, oldest first, so families read left to right."""
+    """Place a band by slot and x so families follow rows. Without those, fill down and then across, oldest first."""
     low, high = BOUNDS[band]+16, BOUNDS[band+1]-16
+    placed = {entry: CONTENT.layout.get(entry, {}) for entry in members}
+    if any(row.get('slot') for row in placed.values()):
+        cards, columns = {}, len({row.get('x') for row in placed.values()})
+        if columns not in PEDIGREE_PLACED:
+            raise SystemExit(f"map-layout.tsv: use at most {max(PEDIGREE_PLACED)} different x values in {CONTENT.bands[band]['label']}")
+        w = PEDIGREE_PLACED[columns]
+        for entry, row in placed.items():
+            if not (row.get('slot') and row.get('x')) or int(row['slot']) >= rows:
+                raise SystemExit(f'map-layout.tsv: {entry} needs a slot from 0 to {rows-1} and an x, like the rest of its band')
+            x = round((low+float(row['x'])*(high-low-w))/STEP)*STEP
+            y = LANE_TOPS[lane]+int(row['slot'])*PEDIGREE_ROW+4
+            for other, (left, top, *_) in cards.items():
+                if top == y and abs(left-x) < w+PEDIGREE_GAP:
+                    raise SystemExit(f'map-layout.tsv: {entry} and {other} collide')
+            cards[entry] = (x, y, w, PEDIGREE_CARD, lane, band)
+        return cards
     columns = -(-len(members)//rows)
     w = int(min(PEDIGREE_MAX, (high-low-PEDIGREE_GAP*(columns-1))/columns)//STEP*STEP)
     if w < CARD_MIN:
@@ -510,6 +531,12 @@ def key(d):
             d.relationship([(x, y-5), (x+80, y-5)], kind)
         d.text(x+94, y, label, 'body', 15.5)
         d.end()
+    x, y = second+640, round(top+3*step, 2)
+    d.group('key-line-colors')
+    for n, color in enumerate(DESCENT_COLORS):
+        d.path([(x+n*21, y-5), (x+n*21+15, y-5)], color, MAP_LINE_WIDTH)
+    d.text(x+94, y, 'Cultivars: arrows of one color leave one plant', 'body', 15.5)
+    d.end()
     x, y = second, round(top+4*step+3, 2)
     d.text(x, y, 'Letter after a date, the kind of evidence:', 'strong', 14)
     x, y = second, round(y+step-2, 2)
@@ -553,6 +580,25 @@ def turning_mark(entry):
     return x-1, y+1, 9.5 if LANES[lane]['lane_id'] == PEDIGREE_LANE else 8.5*TYPE
 
 
+def family_colors(paths):
+    """Give each plant's outgoing arrows a color that differs from the lines they cross or run beside."""
+    lines = defaultdict(list)
+    for a, b, kind, points in paths:
+        if kind in ('Strong', 'Reported', 'Disputed') and LANES[CARDS[a][4]]['lane_id'] == PEDIGREE_LANE:
+            lines[a] += zip(points, points[1:])
+
+    def near(first, second):
+        return any(min(max(p[0], q[0]), max(r[0], s[0])) - max(min(p[0], q[0]), min(r[0], s[0])) >= -2*STEP
+                   and min(max(p[1], q[1]), max(r[1], s[1])) - max(min(p[1], q[1]), min(r[1], s[1])) >= -2*STEP
+                   for p, q in lines[first] for r, s in lines[second])
+
+    chosen = {}
+    for plant in sorted(lines, key=lambda entry: (CARDS[entry][0], CARDS[entry][1])):
+        taken = [chosen[other] for other in chosen if near(plant, other)]
+        chosen[plant] = min(DESCENT_COLORS, key=lambda color: (taken.count(color), list(chosen.values()).count(color)))
+    return chosen
+
+
 def network(d):
     d.group('Map routes')
     pairs = [(row['source_id'], row['target_id']) for row in CONTENT.connectors if row['style'] == 'Route']
@@ -563,9 +609,10 @@ def network(d):
     router = Router(CARDS, (GRID_X, GRID_TOP, RIGHT, GRID_BOTTOM), STEP, ((b, kind) for _, b, kind in routes), markers)
     paths = [(a, b, kind, router.route(a, b, kind)) for a, b, kind in routes]
     check_arrivals(paths, CARDS, markers)
+    tint = family_colors(paths)
     for a, b, kind, points in paths:
         d.group(f'edge-{a}-{b}')
-        d.relationship(points, kind, MAP_LINE_WIDTH, MAP_HEAD_SIZE, HALO, head=False)
+        d.relationship(points, kind, MAP_LINE_WIDTH, MAP_HEAD_SIZE, HALO, head=False, color=tint.get(a))
         if LINKS[a, b]['status'] == 'draft':
             d.draft(points[0][0]+7, points[0][1])
         d.end()
@@ -574,7 +621,7 @@ def network(d):
     for a, b, kind, points in paths:
         if kind != 'Parallel':
             d.group(f'head-{a}-{b}')
-            d.relationship_head(points, kind, MAP_LINE_WIDTH, MAP_HEAD_SIZE)
+            d.relationship_head(points, kind, MAP_LINE_WIDTH, MAP_HEAD_SIZE, tint.get(a))
             d.end()
     d.end()
     d.end()
@@ -681,7 +728,19 @@ def map_entries(d):
         second = bool(jumps or note)
         size = fit(name, 'strong', (14.6 if second else 15.4)*k, inner, 10.4*k, label)
         d.text(x+9, y+(22.5 if second else 26)*k, name, 'strong', size)
-        if jumps:
+        beside = bool(note and jumps and len(jumps) == 1)
+        if beside:
+            # One letter fits beside the date, so the note keeps its own line.
+            text, other, kind = jumps[0]
+            start = x+9+width(date+'   ', 'strong', fit(date, 'strong', 9.6*k, w-9-44*k, 7.4*k, label))
+            space = x+w-(46 if entry in ON_SALE else 32 if row['lineage'] else 6)*k-start-12
+            if width(text, 'strong', 6.6*k) > space:
+                text = ' '.join(text.split(' ')[:2]+[ENTRIES[other]['date_label']])  # A narrow card names the date instead.
+            color, weight, dash = LINE_STYLES[kind]
+            d.lines_used.add(kind)
+            d.path([(start, y+6.5*k), (start+9, y+6.5*k)], color, 1.6*weight, dash and [1.5, 2] if kind != 'Reported' else [3, 2])
+            d.text(start+12, y+9.5*k, text, 'strong', fit(text, 'strong', 8.8*k, space, 6.6*k, f'{label} letter'), NAVY, target=f'entry-{other}')
+        if jumps and not beside:
             texts = [text for text, _, _ in jumps]
             size = fit('   '.join(texts), 'strong', 9.6*k, inner-13*len(texts), 6.6*k, f'{label} letters')
             offset = x+9
