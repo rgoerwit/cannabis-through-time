@@ -1,6 +1,7 @@
 ---
 paths:
   - "data/*.tsv"
+  - "facilities/**/*.tsv"
 ---
 
 # Editing the tables

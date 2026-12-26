@@ -62,7 +62,7 @@ SALE_SIGNALS = SELLER_SIGNALS | RANKED_SIGNALS
 WINDOW_YEARS = 2  # Older market rows stay on record but show no sale dot and earn no points.
 SCORE_WEIGHTS = {'explains': 3, 'gap': 2, 'evidence': 2, 'prominence': 1}
 # Documentation that ships with the project. Everything else in docs/ is background.
-GUIDES = {'architecture.md', 'background-corrections.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'editorial-roadmap.md', 'historical-texts.md', 'macos-shell.md', 'market-scoring.md',
+GUIDES = {'architecture.md', 'background-corrections.md', 'bibliography.md', 'botany-guide.md', 'data-dictionary.md', 'facilities.md', 'editorial-roadmap.md', 'historical-texts.md', 'macos-shell.md', 'market-scoring.md',
           'reconstruction.md', 'research-intake.md'}
 
 
@@ -74,7 +74,7 @@ def require(condition, message):
 def table(name, directory=DATA):
     """Read one TSV as dictionaries, rejecting ragged rows."""
     path = directory / f'{name}.tsv'
-    quoting = csv.QUOTE_NONE if directory == DATA else csv.QUOTE_MINIMAL
+    quoting = csv.QUOTE_MINIMAL if directory == DATA / 'reference' else csv.QUOTE_NONE
     with path.open(encoding='utf-8', newline='') as stream:
         rows = csv.reader(stream, delimiter='\t', quoting=quoting)
         header = next(rows, [])
@@ -159,9 +159,9 @@ def unregistered_background(sources):
 
 
 class Content:
-    """All editable tables, validated as a set."""
+    """All editable tables, validated as a set. A facility changes which rows are drawn and where."""
 
-    def __init__(self):
+    def __init__(self, facility=None):
         self.sources = keyed(table('sources'), 'id', 'sources.tsv')
         self.lanes = keyed(table('lanes'), 'lane_id', 'lanes.tsv')
         self.bands = table('time-bands')
@@ -181,6 +181,9 @@ class Content:
         self.cultivars = keyed(table('cultivars'), 'id', 'cultivars.tsv')
         self.market = table('market-snapshot')
         self.links = {}
+        self.facility, self.marked = facility, set()
+        if facility:
+            self._apply(facility)
         self._check_sources()
         self._check_types()
         self._check_bands()
@@ -194,7 +197,33 @@ class Content:
         self._check_claim_variants()
         self._check_market()
         self._check_cultivars()
-        self._check_reasons()
+        if not facility:  # A facility's own list is reason enough.
+            self._check_reasons()
+
+    def _apply(self, facility):
+        """Lay a facility's placements and arrows over the shared tables."""
+        facility.check_subjects(self)
+        on_cards = {entry for row in self.panel_rows for column in parse_sequence(row['sequence']) for entry, _ in column}
+        blank = dict.fromkeys(next(iter(self.layout.values())), '')
+        for key, row in facility.layout.items():
+            on = row['placement'] == 'Map'
+            self.entries[key] = {**self.entries[key], 'placement': 'Map' if on else 'Card' if key in on_cards else 'Register'}
+            if on:
+                self.layout[key] = {**self.layout.get(key, blank), 'id': key, 'slot': row['slot'], 'x': row['x']}
+            else:
+                require(not self.layout.get(key, blank)['turning_point'], f"{facility.label('layout')}: {key} is a turning point and has to stay")
+                self.layout.pop(key, None)
+        shown = self.on_map()
+        self.connectors = [row for row in self.connectors if {row['source_id'], row['target_id']} <= shown]
+        for change in facility.connectors:
+            pair = change['source_id'], change['target_id']
+            if change['action'] == 'Add':
+                self.connectors.append({'source_id': pair[0], 'target_id': pair[1], 'style': 'Route'})
+                continue
+            kept = [row for row in self.connectors if (row['source_id'], row['target_id']) != pair]
+            require(len(kept) < len(self.connectors), f"{facility.label('connectors')}: no arrow {pair[0]} → {pair[1]} to drop")
+            self.connectors = kept
+        self.marked = facility.marked()
 
     def _cited(self, row, label):
         ids = split(row['sources'])

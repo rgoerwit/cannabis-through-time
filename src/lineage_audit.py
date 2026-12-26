@@ -24,7 +24,8 @@ def expected_key(content):
     boxes |= {'lane', 'modern', 'tab'} | ({'letter'} if letters else set())
     boxes |= {'start'} if any(row['highlight'] == 'yes' for row in content.layout.values()) else set()
     boxes |= {'turning'} if content.turning_points() else set()
-    boxes |= {'sale'} if content.on_sale() & content.on_map() else set()
+    boxes |= {'sale'} if (content.on_sale() - content.marked) & content.on_map() else set()
+    boxes |= {'focus'} if content.marked & content.drawn_entries() else set()
     boxes |= {'draft'} if content.drafts() else set()
     boxes |= {'unlisted'} if any(source == UNLISTED for column, _ in columns for source, _ in column) else set()
     lines = {mark(content.links[pair]) for pair in content.drawn_links()}

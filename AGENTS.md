@@ -11,6 +11,7 @@ Keep material uncertainty visible in the data and wherever a claim appears on th
 - [add-research](.agents/skills/add-research/SKILL.md) for source intake, fact-checking, market evidence and research priorities.
 - [search-old-texts](.agents/skills/search-old-texts/SKILL.md) for finding cannabis in historical writing in any language.
 - [score-market](.agents/skills/score-market/SKILL.md) for scoring which cultivars sell and which ones breeders use.
+- [tailor-poster](.agents/skills/tailor-poster/SKILL.md) for making or refreshing the poster for one store, grower or research facility.
 - [update-poster](.agents/skills/update-poster/SKILL.md) for changing printed content, placement or links.
 - [build-poster](.agents/skills/build-poster/SKILL.md) for building, inspecting or refreshing print files.
 
@@ -27,6 +28,12 @@ Keep material uncertainty visible in the data and wherever a claim appears on th
 - Keep IDs stable. Distinguish genetic descent, documented influence, borrowed names and resemblance. Grade descent `Strong`, `Reported` or `Disputed` and use at most two parents per cultivar.
 - Trace cultivars from dated market evidence back to explanatory ancestors. Record each cultivar's `reason`. Score sales and breeding influence separately, as [market scoring](docs/market-scoring.md) explains. If space is tight, prioritize THC and CBD pedigrees while retaining the main fiber, seed and food lines.
 - Date present-day claims. Cover law where it changed cultivation, breeding or use. Use the 1937 act, the 2018 hemp definition and its 2025 amendment as the main federal landmarks. Include state-market history when it explains changes in the crop. Keep coverage descriptive and within history, botany and horticulture.
+
+## Facility posters
+
+- [Facility posters](docs/facilities.md) are derived from the main one and redrawn after it by `make` and `make release`. They live in `facilities/`, which Git ignores.
+- Never commit, push or publish a facility's files, or name one in shared tables, docs, commits or pull requests.
+- They are educational. A facility's plants decide what appears, never how it is described. Leave out prices, brands, offers and promotion.
 
 ## Working with the checkout
 
