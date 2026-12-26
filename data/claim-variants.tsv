@@ -67,3 +67,7 @@ maui_wowie_parentage	maui_wowie	Pedigree	What are the parents of Maui Wowie?	Haw
 maui_wowie_parentage	maui_wowie	Pedigree	What are the parents of Maui Wowie?	A Jamaican landrace			Open	Weedmaps’ pedigree box. Its text says the exact genetics are lost.	weedmaps_maui
 hawaiian_origin	hawaiian	Pedigree	Where did Hawaii’s cannabis plants come from?	Seed from imported marijuana, 1960s			Open	Clarke describes such plants ripening in Hawaii, without tracing a named line.	king_cannabible2001
 hawaiian_origin	hawaiian	Pedigree	Where did Hawaii’s cannabis plants come from?	Mexican cowboys or plantation workers, 1800s			Open	Flux calls this likely and cites no record of a planting.	flux_hawaii2017
+gushers_identity	gushers	Identity	Is White Gushers the same plant as Gushers?	Another name for one plant			Open	Leafly describes one plant, TK41, also called White Gushers, at its Gushers address.	leafly_tk41
+gushers_identity	gushers	Identity	Is White Gushers the same plant as Gushers?	A selection of Gushers			Open	Weedmaps calls it a selection, but also lists it as another name.	weedmaps_gushers
+super_sour_breeder	super_sour_diesel	Attribution	Who bred Super Sour Diesel?	Reservoir Seeds			Open	Weedmaps associates one seed release with the firm.	weedmaps_super_sour
+super_sour_breeder	super_sour_diesel	Attribution	Who bred Super Sour Diesel?	Not named			Open	Leafly names no breeder. SeedFinder lists a similar Reservoir cross under a longer name, Super Silver Sour Diesel Haze.	leafly_super_sour_diesel,seedfinder_sssdh

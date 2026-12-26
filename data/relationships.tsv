@@ -118,3 +118,11 @@ lowryder	autoflower_hemp	Influence			1	Opened a commercial market for autoflower
 tropical_landraces	hawaiian	Descent	Disputed	Ancestor	1	Imported tropical seed	reported	Clarke says such varieties ripened in Hawaii. That the named line came from them is an inference.	king_cannabible2001
 hawaiian	maui_wowie	Descent	Disputed	Parent	1	One reported parent	reported	Leafly names it. Weedmaps names a Jamaican parent instead.	leafly_maui_wowie,weedmaps_maui
 hawaiian	pineapple_express	Descent	Reported	Parent	2	Parent	reported	Leafly and Barney’s Farm both name Hawaiian and Trainwreck.	leafly_pineapple_express,barneys_pineapple_catalog
+animal_mints	the_soap	Descent	Reported	Parent	1	Parent	reported	Named pages agree on the parents and breeder. THC figures vary widely. Menus often shorten the name to Soap.	leafly_the_soap,seedfinder_the_soap
+kush_mints	the_soap	Descent	Reported	Parent	2	Parent	reported	Named pages agree on the parents and breeder. THC figures vary widely. Menus often shorten the name to Soap.	leafly_the_soap,seedfinder_the_soap
+jealousy	purple_octane	Descent	Reported	Parent	1	Parent	reported	A reported sister of Permanent Marker, from the same cross. The pedigree box leaves out the Sherb step.	leafly_purple_octane,ocs_purple_octane
+biscotti	purple_octane	Descent	Reported	Ancestor	2	Earlier ancestor	reported	A reported sister of Permanent Marker, from the same cross. The pedigree box leaves out the Sherb step.	leafly_purple_octane,ocs_purple_octane
+super_silver_haze	super_sour_diesel	Descent	Reported	Parent	1	Parent	reported	Pages agree on the parents. The breeder and date are not settled.	leafly_super_sour_diesel,weedmaps_super_sour
+sour_diesel	super_sour_diesel	Descent	Reported	Parent	2	Parent	reported	Pages agree on the parents. The breeder and date are not settled.	leafly_super_sour_diesel,weedmaps_super_sour
+gelato	gushers	Descent	Reported	Parent	1	Parent	reported	Pages agree on the parents, naming Gelato #41. They differ on whether White Gushers is the same plant.	leafly_tk41,seedfinder_gushers,weedmaps_gushers
+triangle_kush	gushers	Descent	Reported	Parent	2	Parent	reported	Pages agree on the parents, naming Gelato #41. They differ on whether White Gushers is the same plant.	leafly_tk41,seedfinder_gushers,weedmaps_gushers

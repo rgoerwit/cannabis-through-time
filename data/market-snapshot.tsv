@@ -40,13 +40,13 @@ observed_on	source	signal	name	cultivar_id	match	market	rank	form	detail
 2026-12	blackbear_menu	Store menu	Mike’s Strawberry Lemonade			Minnesota		Preroll	
 2026-12	blackbear_menu	Store menu	Grape Canyon Zkittlez	zkittlez	Descendant	Minnesota		Preroll	
 2026-12	blackbear_menu	Store menu	Gogurtz			Minnesota		Preroll	
-2026-12	blackbear_menu	Store menu	Super Sour Diesel	sour_diesel	Same name	Minnesota		Vape	
+2026-12	blackbear_menu	Store menu	Super Sour Diesel	super_sour_diesel	Same name	Minnesota		Vape	
 2026-12	blackbear_menu	Store menu	Skywalker OG			Minnesota		Vape	
 2026-12	blackbear_menu	Store menu	OG Kush	og_kush	Same name	Minnesota		Vape	
 2026-12	blackbear_menu	Store menu	Grand Daddy Purple	granddaddy_purple	Same name	Minnesota		Vape	
 2026-12	blackbear_menu	Store menu	Maui Wowie	maui_wowie	Same name	Minnesota		Vape	
 2026-12	mnthc_menu	Store menu	Grape Canyon Zkittlez	zkittlez	Descendant	Minnesota		Flower	
-2026-12	mnthc_menu	Store menu	Soap			Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	Soap	the_soap	Same name	Minnesota		Flower	
 2026-12	mnthc_menu	Store menu	Guava			Minnesota		Flower	
 2026-12	mnthc_menu	Store menu	Cap Junky	cap_junky	Same name	Minnesota		Flower	
 2026-12	mnthc_menu	Store menu	Grape Cream Cake			Minnesota		Flower	
@@ -66,12 +66,12 @@ observed_on	source	signal	name	cultivar_id	match	market	rank	form	detail
 2026-12	mnthc_menu	Store menu	Blueberry Octane			Minnesota		Preroll	
 2026-12	mnthc_menu	Store menu	Cherry Kush			Minnesota		Preroll	
 2026-12	mnthc_menu	Store menu	Government Oranges			Minnesota		Preroll	
-2026-12	mnthc_menu	Store menu	Purple Octane			Minnesota		Preroll	
+2026-12	mnthc_menu	Store menu	Purple Octane	purple_octane	Same name	Minnesota		Preroll	
 2026-12	mnthc_menu	Store menu	Northern Lights	northern_lights	Same name	Minnesota		Vape	
 2026-12	mnthc_menu	Store menu	Jack Herer	jack_herer	Same name	Minnesota		Vape	
 2026-12	mnthc_menu	Store menu	Super Lemon Haze	super_lemon_haze	Same name	Minnesota		Vape	
 2026-12	mnthc_menu	Store menu	Green Crack	green_crack	Same name	Minnesota		Vape	
-2026-12	mnthc_menu	Store menu	Super Sour Diesel	sour_diesel	Same name	Minnesota		Vape	
+2026-12	mnthc_menu	Store menu	Super Sour Diesel	super_sour_diesel	Same name	Minnesota		Vape	
 2026-12	mnthc_menu	Store menu	Grand Daddy Purple	granddaddy_purple	Same name	Minnesota		Vape	
 2026-12	mnthc_menu	Store menu	Train Wreck	trainwreck	Same name	Minnesota		Vape	
 2026-12	northatlantic	Seed catalog	Purple Lemonade Auto				1	Seed	
