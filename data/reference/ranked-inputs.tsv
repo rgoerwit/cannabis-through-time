@@ -1,6 +1,6 @@
 target_id	target_title	rank	source_id	source_title	type	contribution	placement
 domestication	East Asian domestication	1	hops_split	Split from hops	Descent	Domestication within the Cannabis lineage	Map route
-divergence	Hemp and drug types part	1	domestication	East Asian domestication	Descent	Early domesticates give rise to hemp and drug types	Map route / P1
+divergence	Hemp and drug types diverge	1	domestication	East Asian domestication	Descent	Early domesticates give rise to hemp and drug types	Map route / P1
 chinese_landraces	Ancestral pool survives	1	domestication	East Asian domestication	Descent	Living descendants of the basal pool	Register only
 jirzankal	Jirzankal braziers	1	tunnug	Tunnug-1 burial	Parallel	Psychoactive cannabis in burial rites	Map route
 jirzankal	Jirzankal braziers	2	yanghai	Yanghai tomb cache	Parallel	Psychoactive cannabis placed with the dead	Register only
@@ -15,12 +15,12 @@ pangenome	Cannabis pangenome	1	genome_map	THC and CBD genes mapped	Influence	Lat
 cb1	THC’s brain receptor cloned	1	thc	THC structure published	Influence	Receptor identified by its response to cannabinoids	Map route
 anandamide	Brain’s own THC-like molecule	1	cb1	THC’s brain receptor cloned	Influence	The receptor becomes the test for a natural partner	Map route
 potency	Average THC triples	1	sinsemilla	Seedless flower in seizures	Influence	More seedless flower in the sample raises the average	Map route
-potency	Average THC triples	2	divergence	Hemp and drug types part	Descent	Modern drug types descend from the drug lineage	Register only
+potency	Average THC triples	2	divergence	Hemp and drug types diverge	Descent	Modern drug types descend from the drug lineage	Register only
 ihdc	Indian Hemp Commission	1	south_asian	South Asian ganja and charas	Influence	Ganja, charas and bhang are the subject of the inquiry	P2
 tax_act	US Marihuana Tax Act	1	mexico_ban	Mexico’s national ban	Influence	Mexican ideas about madness and violence feed US fears	Map route
 us_law	US hemp set by delta-9 THC	1	small_cronquist	One species, two subspecies	Influence	The 0.3% THC line moves from taxonomy into law	Register only
 us_hemp_amended	US hemp definition amended	1	us_law	US hemp set by delta-9 THC	Influence	The amendment rewrites the 2018 definition	Map route
-south_asian	South Asian ganja and charas	1	divergence	Hemp and drug types part	Descent	The drug branch of the crop	Map route / P2
+south_asian	South Asian ganja and charas	1	divergence	Hemp and drug types diverge	Descent	The drug branch of the crop	Map route / P2
 tropical_landraces	Tropical landraces	1	south_asian	South Asian ganja and charas	Descent	South Asian heritage of tropical landraces	P2
 haze	Haze	1	thai	Thai landrace	Descent	Earlier ancestor	Map route / P2
 haze	Haze	2	colombian_gold	Colombian Gold	Descent	Earlier ancestor	Register only
@@ -44,8 +44,8 @@ gelato	Gelato	2	gsc	Girl Scout Cookies	Descent	The Thin Mint form	P7
 acdc	ACDC	1	cannatonic	Cannatonic	Descent	Parent	Map route / P9
 lowryder	Lowryder	1	northern_lights	Northern Lights	Descent	Northern Lights #2, one of three reported parents	Map route / P9
 lowryder	Lowryder	2	autoflower	Weedy hemp named	Naming	The name, in “Mexican Ruderalis”	Map letter A
-finola	FINOLA	1	divergence	Hemp and drug types part	Descent	A modern oilseed member of the hemp branch	P1
-hemp_types	Hemp can carry the THC gene	1	divergence	Hemp and drug types part	Descent	The fiber and seed branch of the crop	P1
+finola	FINOLA	1	divergence	Hemp and drug types diverge	Descent	A modern oilseed member of the hemp branch	P1
+hemp_types	Hemp can carry the THC gene	1	divergence	Hemp and drug types diverge	Descent	The fiber and seed branch of the crop	P1
 acapulco_gold	Acapulco Gold	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	Map route / P2
 colombian_gold	Colombian Gold	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	Map route / P2
 thai	Thai landrace	1	tropical_landraces	Tropical landraces	Descent	Earlier ancestor	Map route / P2

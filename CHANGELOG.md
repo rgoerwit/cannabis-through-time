@@ -2,6 +2,20 @@
 
 Add one section for each tagged release, newest first, with one to three short bullets about changes a reader can see. See [print releases](CONTRIBUTING.md#print-releases).
 
+## print-2026-12-25
+
+Fourth print edition, 48 × 32 inches.
+
+- Prints where each event happened beside its date, and rewrites most cards to say who did what and what it shows.
+- Names people with their roles, explains foreign and technical words, and states what is disputed.
+- Matches the numbered turning points to the titles of their boxes.
+
+## project-2026-12-25
+
+Project release. The poster is unchanged from `print-2026-12-24-r3`.
+
+- Adds `make facility`, which builds a poster around the plants of one store, grower or lab. Its files stay on your own computer.
+
 ## print-2026-12-24-r3
 
 Third print edition, 48 × 32 inches.
