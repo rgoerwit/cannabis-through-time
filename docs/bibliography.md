@@ -226,6 +226,7 @@ Every source found so far, with its address and what was read. This page is gene
 | [ICMag, Triangle Kush reports (April 2011)](<https://www.icmag.com/threads/help-triangle-kush-info.208443/>) | `icmag_triangle2011` | Partial, 2026-12-24 | 1 | Dated thread distinguishes Triangle Kush from The White and discusses a circulating clone. |
 | [Jason King, The Cannabible (2001), with chronology by Robert Connell Clarke](<https://cannalib.eu/wp-content/uploads/2022/03/The-Cannabible-2001.pdf>) | `king_cannabible2001` | Partial, 2026-12-24 | 15 | Clarke’s seed-company chronology lists Cultivator’s Choice Durban Poison in 1985 and Greenhouse Neville’s Haze in 1998. The introduction groups Maui Wowie with the 1970s sativas. Clarke’s introduction, PDF pp. 16–36, covers seed companies, Afghan introductions, seedless growing and the traits of Skunk, Haze and Northern Lights. Clarke says some imported tropical varieties ripened in Hawaii in the 1960s (PDF p. 18), and lists SSSC selling a line called Hawaiian in 1987 (p. 30). |
 | [JAWS, The Lab of Jaws, Alien Cookies F2 (September 2013)](<https://www.thcfarmer.com/threads/the-lab-of-jaws.28187/page-252>) | `jaws_alien2013` | Partial, 2026-12-24 | 1 | In post 5030, the breeder writes that he is making more Alien Cookies F2 seed. |
+| [Leafly, 2022’s Leafly Strain of the Year is Jealousy](<https://www.leafly.com/wp-home/?p=237117>) | `leafly_jealousy_soty2022` | Partial, 2026-12-25 | 1 | Says Purple Octane was on sale in California. Shows a last update of 31 August 2023 and no first publication date. |
 | [Leafly, Acapulco Gold](<https://www.leafly.com/strains/acapulco-gold>) | `leafly_acapulco_gold` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
 | [Leafly, ACDC](<https://www.leafly.com/strains/acdc>) | `leafly_acdc` | Partial, 2026-12-23 | 4 | CBD-dominant, selected from Cannatonic. No date or breeder. |
 | [Leafly, Ak 47](<https://www.leafly.com/strains/ak-47>) | `leafly_ak_47` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
@@ -274,6 +275,7 @@ Every source found so far, with its address and what was read. This page is gene
 | [Leafly, Original Glue](<https://www.leafly.com/strains/original-glue>) | `leafly_original_glue` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
 | [Leafly, Permanent Marker](<https://www.leafly.com/strains/permanent-marker>) | `leafly_permanent_marker` | Partial, 2026-12-23 | 5 | Description, pedigree box and averages. |
 | [Leafly, Pineapple Express](<https://www.leafly.com/strains/pineapple-express>) | `leafly_pineapple_express` | Partial, 2026-12-23 | 5 | Description, pedigree box and averages. |
+| [Leafly, Purple Octane](<https://www.leafly.com/strains/purple-octane>) | `leafly_purple_octane` | Partial, 2026-12-25 | 4 | Description and pedigree box. No THC average. |
 | [Leafly, Purple Punch](<https://www.leafly.com/strains/purple-punch>) | `leafly_purple_punch` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
 | [Leafly, Runtz](<https://www.leafly.com/strains/runtz>) | `leafly_runtz` | Partial, 2026-12-23 | 6 | Description, pedigree box and averages. |
 | [Leafly, Sherbert](<https://www.leafly.com/strains/sunset-sherbert>) | `leafly_sherbert` | Partial, 2026-12-23 | 3 | Credits Mr. Sherbinski. No date. |
@@ -285,8 +287,11 @@ Every source found so far, with its address and what was read. This page is gene
 | [Leafly, Super Lemon Haze](<https://www.leafly.com/strains/super-lemon-haze>) | `leafly_super_lemon_haze` | Partial, 2026-12-23 | 4 | Description, pedigree box and averages. |
 | [Leafly, Super Silver Haze](<https://www.leafly.com/strains/super-silver-haze>) | `leafly_super_silver_haze` | Partial, 2026-12-23 | 7 | Description, pedigree box and averages. |
 | [Leafly, Super Skunk](<https://www.leafly.com/strains/super-skunk>) | `leafly_super_skunk` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
+| [Leafly, Super Sour Diesel](<https://www.leafly.com/strains/super-sour-diesel>) | `leafly_super_sour_diesel` | Partial, 2026-12-25 | 4 | Description, pedigree box and averages. |
 | [Leafly, Tangie](<https://www.leafly.com/strains/tangie>) | `leafly_tangie` | Partial, 2026-12-23 | 3 | Description, pedigree box and averages. |
 | [Leafly, The best-selling weed strains of 2026](<https://www.leafly.com/news/strains-products/best-selling-weed-strains>) | `leafly_top2026` | Partial, 2026-12-23 | 53 | Ranks strains by orders that include them, January 1 to December 4, 2026, in 24 adult-use markets. Leafly customers only. |
+| [Leafly, The Soap](<https://www.leafly.com/strains/the-soap>) | `leafly_the_soap` | Partial, 2026-12-25 | 4 | Description, pedigree box and averages. Gives 24% THC in the heading and 19% in the text. |
+| [Leafly, TK41, also called White Gushers](<https://www.leafly.com/strains/gushers>) | `leafly_tk41` | Partial, 2026-12-25 | 4 | Served at the Gushers address. Description, pedigree box and averages. |
 | [Leafly, Trainwreck](<https://www.leafly.com/strains/trainwreck>) | `leafly_trainwreck` | Partial, 2026-12-23 | 4 | Description, pedigree box and averages. |
 | [Leafly, Triangle Kush](<https://www.leafly.com/strains/triangle-kush>) | `leafly_triangle_kush` | Partial, 2026-12-23 | 2 | Description, pedigree box and averages. |
 | [Leafly, Triangle Mints](<https://www.leafly.com/strains/triangle-mints>) | `leafly_triangle_mints` | Partial, 2026-12-23 | 1 | Description, pedigree box and averages. |
@@ -302,13 +307,18 @@ Every source found so far, with its address and what was read. This page is gene
 | [Manitoba Harvest, Our story](<https://manitobaharvest.com/pages/our-story>) | `manitoba_harvest` | Partial, 2026-12-23 | 1 | Names no hemp variety. |
 | [MN THC Co. Lakeville menu](<https://shop.mnthc.co/lakeville/?order=brand>) | `mnthc_menu` | Partial, 2026-12-23 | 33 | Flower, prerolls and vapes, December 2026. The flower page showed paid placements. |
 | [North Atlantic Seed Co., Best sellers](<https://www.northatlanticseed.com/best-sellers/>) | `northatlantic` | Partial, 2026-12-23 | 14 | First page, in the order shown. |
+| [Ontario Cannabis Store, Purple Octane](<https://ocs.ca/products/purple-octane-unit-15-biscotti-x-sherbbx1-x-jealousy-f2>) | `ocs_purple_octane` | Partial, 2026-12-25 | 4 | Product description from a public retailer. Gives the same cross and breeder as Leafly. |
 | [Oregon CBD, Seed catalog](<https://oregoncbdseeds.com/catalog/>) | `oregoncbd_catalog` | Partial, 2026-12-23 | 2 | CBD, CBG, CBDV and triploid lines with stated parents. |
 | [Phylos, High-THCV varieties](<https://seeds.phylos.bio/pages/thcv>) | `phylos_thcv` | Partial, 2026-12-23 | 2 | Names no parents and no year. |
 | [Pierre-Arnaud Chouvy, The new Moroccan hashish](<https://www.geopium.org/the-new-moroccan-hashish/>) | `chouvy_kif` | Full, 2026-12-24 | 1 | Field visits in 2013 found the kif landrace largely replaced. A visual estimate. |
 | [Rollitup, Pineapple Express by G13 Labs (May 2009)](<https://www.rollitup.org/t/pineapple-express-by-g13-labs.189327/>) | `g13_pineapple2009` | Partial, 2026-12-24 | 1 | Contemporaneous personal reports use the G13 Labs seed name. The ancestry of this stock is unclear. |
 | [Royal Queen Seeds, US catalog](<https://www.royalqueenseeds.com/us/>) | `rqs_catalog` | Partial, 2026-12-23 | 12 | Names only. |
+| [SeedFinder, Gushers by Cookie Fam Genetics](<https://seedfinder.eu/en/strain-info/gushers/cookie-fam-genetics>) | `seedfinder_gushers` | Partial, 2026-12-25 | 4 | Gives the cross and breeder. No date for the plant. |
 | [SeedFinder, home page](<https://seedfinder.eu/en/>) | `seedfinder` | Partial, 2026-12-23 |  | Describes its fields. Entries are user-supplied. |
 | [SeedFinder, Lowryder by Joint Doctor](<https://seedfinder.eu/en/strain-info/lowryder/joint-doctor>) | `seedfinder_lowryder` | Partial, 2026-12-23 | 4 | Reprints the breeder’s description and parents. |
+| [SeedFinder, Super Silver Sour Diesel Haze by Reservoir Seeds](<https://seedfinder.eu/en/strain-info/super-silver-sour-diesel-haze/reservoir-seeds>) | `seedfinder_sssdh` | Partial, 2026-12-25 | 1 | A separate entry with the same two parents. Lists growers’ cup wins in 2009 and 2010. |
+| [SeedFinder, The Emerald Cup 2018](<https://seedfinder.eu/en/database/cup-winner/the-emerald-cup/2018>) | `seedfinder_emerald2018` | Partial, 2026-12-25 | 1 | Lists Gushers tenth among licensed outdoor flower. |
+| [SeedFinder, The Soap by Seed Junky Genetics](<https://seedfinder.eu/en/strain-info/the-soap/seed-junky-genetics>) | `seedfinder_the_soap` | Partial, 2026-12-25 | 4 | Dates the cross to about 2018 or 2019. A further cross on the page lists its parent as Soap. |
 | [Sensi Seeds, Feminized seeds](<https://sensiseeds.com/en/feminized-seeds>) | `sensi_catalog` | Partial, 2026-12-23 | 9 | Names only. |
 | [Sensi Seeds, Sam the Skunkman and the evolution of hybrids](<https://sensiseeds.com/en/blog/sam-the-skunkman-the-evolution-of-hybrids/>) | `sensi_skunk` | Partial, 2026-12-23 | 11 | Breeder interview on the site of a firm that sells the seed. |
 | [Sonny Ganaden, Flux Hawaii 2017, High Times Are Here](<https://fluxhawaii.com/high-times-are-here/>) | `flux_hawaii2017` | Partial, 2026-12-24 |  | Says cannabis most likely came with Mexican cowboys in 1832, and may have come with plantation workers. Cites no record of an early planting. |
@@ -318,8 +328,10 @@ Every source found so far, with its address and what was read. This page is gene
 | [The Marijuana Herald, Most popular cannabis strains in the United States as of December 2026](<https://themarijuanaherald.com/2026/12/most-popular-cannabis-strains-in-the-united-states-as-of-december-2026/>) | `herald_top2026` | Full, 2026-12-24 |  | Not scored. Blends state, Headset and Leafly data, and its first eight repeat Leafly’s 2026 list in the same order. |
 | [The Marijuana Herald, The top-selling cannabis strains in every recreational state (January 2026)](<https://themarijuanaherald.com/2026/01/the-top-selling-cannabis-strains-in-every-recreational-state-january-2026/>) | `herald_states2026` | Full, 2026-12-24 | 22 | Names one leader for each of 22 states. Says it uses state agency sales data, with Headset where that is missing. Gives no figures. |
 | [Weedmaps 2020, The history of Haze strains](<https://weedmaps.com/news/2020/10/the-history-of-haze-strains/>) | `weedmaps_haze` | Full, 2026-12-23 | 12 | Calls the origin stories unconfirmed and hearsay. |
+| [Weedmaps, Gushers](<https://weedmaps.com/strains/gushers>) | `weedmaps_gushers` | Partial, 2026-12-25 | 4 | Lists White Gushers as another name and also as a selection of Gushers. |
 | [Weedmaps, Maui Wowie](<https://weedmaps.com/strains/maui-wowie>) | `weedmaps_maui` | Partial, 2026-12-24 | 3 | Dates it to 1970s outdoor growers near Hāna. Names a Jamaican landrace as parent and says the exact genetics are lost. |
 | [Weedmaps, Mendocino Purps](<https://weedmaps.com/strains/mendocino-purps>) | `weedmaps_mendo_history` | Partial, 2026-12-24 | 1 | Distinguishes the original clone from seed offerings and dates BC Bud Depot’s receipt of source material to 2004. |
+| [Weedmaps, Super Sour Diesel](<https://weedmaps.com/strains/super-sour-diesel>) | `weedmaps_super_sour` | Partial, 2026-12-25 | 4 | Associates a single seed release with Reservoir Seeds. No date. |
 
 ## Known but not yet read
 
