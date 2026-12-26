@@ -1,9 +1,9 @@
 panel	row	strand	sequence	caption
-P1	1	FROM CROP TO TYPE	Domestication → Types part → Hemp today	Stalk, seed and drug lines diverge. A single origin is debated.
+P1	1	FROM CROP TO TYPE	Domestication → Types diverge → Hemp today	Stalk, seed and drug lines diverge. A single origin is debated.
 P1	2	EUROPEAN FIBER	Italian hemp → Kompolti, Fibrimon → Félina	Fibrimon also has Russian and Turkish ancestors. Kompolti went into rope and fabric.
-P1	3	OILSEED	Types part → FINOLA	Bred in Finland from two Russian strains.
-P2	1	THE DRUG BRANCH	Types part → Ganja and charas → Tropical landraces → Durban Poison	Tall, late plants adapt to the tropics.
-P2	2	UNDER INQUIRY	Ganja and charas → Indian Hemp Commission	Officials survey use across India, 1893–94.
+P1	3	OILSEED	Types diverge → FINOLA	Bred in Finland from two Russian strains.
+P2	1	THE DRUG BRANCH	Types diverge → Ganja and charas → Tropical landraces → Durban Poison	Tall, late plants adapt to the tropics.
+P2	2	UNDER INQUIRY	Ganja and charas → Indian Hemp Commission	British officials survey use across India, 1893–94.
 P2	3	INTO SKUNK	Tropical landraces → Colombian Gold, Acapulco Gold → Skunk #1	Few stores sell these now, but most hybrids go back to plants like them.
 P2	4	INTO HAZE	Tropical landraces → Thai landrace → Haze	With Colombian and Mexican plants, by the usual story.
 P3	1	INTO SKUNK	Afghan hashish plants → Skunk #1 → UK Cheese	Compact, pungent plants noticed by Western breeders in the 1970s.
@@ -12,13 +12,13 @@ P3	3	KUSH	Afghan hashish plants → Hindu Kush → OG Kush	Hindu Kush is suggest
 P4	1	HAZE IN HOLLAND	Skunk #1, Northern Lights, Haze → Super Silver Haze, Lemon Skunk → Super Lemon Haze	Skunk: sweet and uniform. Haze: citrus to spice, flowers late.
 P4	2	JACK HERER	Haze, NL #5 × Shiva Skunk → Jack Herer	Credited to Sensi Seeds.
 P4	3	WHITE WIDOW	Brazilian, South Indian → White Widow	Two landraces. Leafly credits Green House Seeds.
-P5	1	BLUE DREAM	Thai landrace → Blueberry, Haze → Blue Dream	Reported Blueberry and Haze. The exact cuts are disputed.
+P5	1	BLUE DREAM	Thai landrace → Blueberry, Haze → Blue Dream	Reported Blueberry and Haze. Which exact plants were used is disputed.
 P5	2	PURPLE	Mendocino Purps → Granddaddy Purple, Larry OG → Purple Punch, Clementine → Mimosa	Purple plants from Mendocino County reach today’s seed catalogs.
 P5	3	PINEAPPLE	Trainwreck, Hawaiian → Pineapple Express	Second in Leafly’s 2026 order sample.
 P6	1	SOUR DIESEL	Chemdog, Skunk or DNL → Sour Diesel	Accounts agree on Chemdog and disagree on the pollen parent.
-P6	2	OG KUSH	Chemdog, Kush hybrid → OG Kush → Face Off OG, Girl Scout Cookies → Do-Si-Dos	Parents disputed: a cross, or selfed Chemdog. Lab samples lead with myrcene and limonene.
+P6	2	OG KUSH	Chemdog, Kush hybrid → OG Kush → Face Off OG, Girl Scout Cookies → Do-Si-Dos	Parents disputed: a cross, or Chemdog bred to itself. Main scent compounds in lab tests: myrcene (earthy), limonene (citrus).
 P6	3	GMO	Chemdog, Girl Scout Cookies → GMO Cookies	Chemdog meets its own descendants through Cookies.
-P7	1	COOKIES	OG Kush, Durban line → Girl Scout Cookies, Pink Panties → Sherbert	The Durban parent is disputed. Lab samples lead with caryophyllene.
+P7	1	COOKIES	OG Kush, Durban line → Girl Scout Cookies, Pink Panties → Sherbert	Durban parent disputed. Main scent compound in lab tests: caryophyllene (peppery).
 P7	2	GELATO AND RUNTZ	Sherbert, Thin Mint GSC → Gelato, Zkittlez → Runtz	A cross back to Cookies, then candy scent from Zkittlez.
 P7	3	BACK AGAIN	Sherbert, Gelato → Jealousy, Biscotti × Sherb → Permanent Marker	Relatives crossed with relatives narrow the family.
 P8	1	CAKES	Animal Cookies, SinMint → Animal Mints, Triangle Kush → Wedding Cake	Animal Cookies is itself a child of Girl Scout Cookies.

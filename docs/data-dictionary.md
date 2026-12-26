@@ -9,7 +9,7 @@ Tables are UTF-8 text with tabs between fields and one header row. Quotation mar
 - `sources` fields hold source IDs, never web addresses. Register the source first.
 - Tier 5 sources can appear in the research tables. They cannot support an entry or relationship.
 - `year` is for sorting. Use `date_label` for approximate, bounded, disputed or unknown dates. Record sourced alternatives in `claim-variants.tsv`.
-- Printed titles fit in about 28 characters. Set `print_title` in `map-layout.tsv` when the full title is longer.
+- Printed notes fit in about 50 characters, and printed titles in about 28. Set `print_title` in `map-layout.tsv` when the full title is longer.
 - Run `make research` to check every table. It reports the file and line at fault.
 
 ## Research tables
@@ -75,7 +75,7 @@ Use one row per distinct answer. Keep `claim_id`, `subject_id`, `field` and `que
 | --- | --- |
 | `relationships.tsv` | `source_id`, `target_id`; `type` (Descent, Influence, Naming, Parallel, Proposed); for Descent only, `strength` (Strong, Reported, Disputed) and `role` (Parent, at most two for each cultivar, or Ancestor); `rank` among the target's inputs; `contribution`; `status`; `evidence_note`; `sources`. Record each pair once. |
 | `map-connectors.tsv` | `source_id`, `target_id`; `style`, either `Route` or `Letter A` through `Letter Z` |
-| `map-layout.tsv` | Optional overrides: `slot`, the card row from 0; `x` 0–1 across the band (in the breeding lane, set both for every card in a band, with up to three `x` values); `highlight` yes; `print_title`; `print_note`; `turning_point`, the short label for the numbered row. Leave a field empty to use the default. A card with one letter prints it beside the date, above its note. A card with more prints them in place of its note. A cultivar prints its type and breeder, and in the breeding lane its parents. |
+| `map-layout.tsv` | Optional overrides: `slot`, the card row from 0; `x` 0–1 across the band (in the breeding lane, set both for every card in a band, with up to three `x` values); `highlight` yes; `print_title`; `print_place`, a shorter place for the date line than the entry's `region`, or `-` for none; `print_note`; `turning_point`, the short label for the numbered row. Leave a field empty to use the default. A card with one letter prints it beside the date in place of the place name, above its note. A card with more prints them in place of its note. A cultivar prints its type and breeder, and in the breeding lane its parents. |
 | `lineages.tsv` | `panel` 1–9; `title`; `main_types` and `also_types`, such as `I, II`; `type_note`; `status`; `evidence_note`; `sources` |
 | `lineage-rows.tsv` | `panel`; `row`; `strand` heading; `sequence`, such as `a, b > c:Short label`; `caption`. Use `?:Name` for a plant with no entry and a leading `+` for one that joins at that step. |
 | `chemical-types.tsv` | `id` I to V, or a leading `+` for a separate trait; `label`; `description`; `status`; `evidence_note`; `sources` |

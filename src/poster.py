@@ -24,8 +24,8 @@ SUBTITLE = 'How the plant evolved, was domesticated and became part of human lif
 COVERAGE = 'Coverage through December 2026'
 # The release tag belongs to this exact rendering of the chart. Leave both empty
 # until the first print release. See CONTRIBUTING.md.
-PRINT_RELEASE_TAG = 'print-2026-12-24-r3'
-PRINT_RELEASE_ARTWORK_SHA256 = 'aa16398e135dcf463ee73656a4bec9079c9312b34bd9ef3fd2d6659a6d227750'
+PRINT_RELEASE_TAG = 'print-2026-12-25'
+PRINT_RELEASE_ARTWORK_SHA256 = '8f6133225005a1005c5870c31ab300ce9e0b1733f8adec46021e57827d3cb7b0'
 
 FACILITY = open_facility()
 if FACILITY:
@@ -317,6 +317,12 @@ def print_title(entry):
     return CONTENT.layout.get(entry, {}).get('print_title') or ENTRIES[entry]['title']
 
 
+def print_place(entry):
+    """Where it happened, for the date line. A dash in map-layout.tsv leaves it off."""
+    place = CONTENT.layout.get(entry, {}).get('print_place') or ENTRIES[entry]['region']
+    return '' if place in ('-', 'Not stated', 'International') else place
+
+
 def pedigree_cards(members, lane, band, rows):
     """Place a band by slot and x so families follow rows. Without those, fill down and then across, oldest first."""
     low, high = BOUNDS[band]+16, BOUNDS[band+1]-16
@@ -494,12 +500,20 @@ def turning_points(d):
     for entry in TURNING:
         cells[CONTENT.band_index(int(ENTRIES[entry]['year']))].append(entry)
     for band, members in cells.items():
-        share = (BOUNDS[band+1]-BOUNDS[band])/len(members)
-        for i, entry in enumerate(members):
-            x, label = BOUNDS[band]+i*share, CONTENT.layout[entry]['turning_point']
+        room = BOUNDS[band+1]-BOUNDS[band]
+        labels = [CONTENT.layout[entry]['turning_point'] for entry in members]
+        shares, taken = [room/len(members)]*len(members), 42  # The number and the gap after the label.
+        if any(width(label, 'strong', 15) > shares[0]-taken for label in labels):
+            # Equal shares would squeeze a label, so divide the band by the length of the text.
+            needs = [max(width(label, 'strong', 15), width(ENTRIES[entry]['date_label'], 'body', 13))
+                     for entry, label in zip(members, labels)]
+            taken = 38
+            shares = [taken+need*(room-taken*len(members))/sum(needs) for need in needs]
+        for i, (entry, label, share) in enumerate(zip(members, labels, shares)):
+            x = BOUNDS[band]+sum(shares[:i])
             d.group(f'turning-{entry}')
             d.diamond(round(x+17, 2), 240, 13, TURNING[entry], target=f'entry-{entry}')
-            d.text(round(x+35, 2), 237, label, 'strong', fit(label, 'strong', 15, share-42, 11, f'turning point {entry}'),
+            d.text(round(x+35, 2), 237, label, 'strong', fit(label, 'strong', 15, share-taken, 11, f'turning point {entry}'),
                    INK, target=f'entry-{entry}')
             d.text(round(x+35, 2), 253, ENTRIES[entry]['date_label'], 'body', 13, MUTED)
             if ENTRIES[entry]['status'] == 'draft':
@@ -563,7 +577,7 @@ def key(d):
     d.text(x+94, y, 'Cultivars: arrows of one color leave one plant', 'body', 15.5)
     d.end()
     x, y = second, round(top+4*step+3, 2)
-    d.text(x, y, 'Letter after a date, the kind of evidence:', 'strong', 14)
+    d.text(x, y, 'Letter on the date line, the kind of evidence:', 'strong', 14)
     x, y = second, round(y+step-2, 2)
     printed = {ENTRIES[entry]['evidence_code'] for entry in CARDS}
     for code, meaning in EVIDENCE_KEY.items():
@@ -740,18 +754,21 @@ def map_entries(d):
             d.end()
             continue
         k = TYPE
-        date = f"{row['date_label']} · {row['evidence_code']}"
-        d.text(x+9, y+9.5*k, date, 'strong', fit(date, 'strong', 9.6*k, w-9-44*k, 7.4*k, label), lane['stripe'])
+        jumps = JUMPS.get(entry)
+        place = '' if jumps else print_place(entry)  # A letter needs the room beside the date.
+        date = ' · '.join(part for part in (row['date_label'], place, row['evidence_code']) if part)
+        marked = entry in CONTENT.marked or entry in ON_SALE
+        badge = row['lineage'] or marked or row['status'] == 'draft'
+        date_size = fit(date, 'strong', 9.6*k, w-(9+44*k if badge else 18), 7.4*k, label)
+        d.text(x+9, y+(9.5 if CARD_H < 40 else 8.6)*k, date, 'strong', date_size, lane['stripe'])
         if row['status'] == 'draft':
             d.draft(x+w-37*k, y+6.5*k, 3.6*k)
         if row['lineage']:
             d.tab(x+w-29*k, y+1.5*k, 26*k, 9.5*k, row['lineage'])
-        marked = entry in CONTENT.marked or entry in ON_SALE
         if marked:
             show = d.star if entry in CONTENT.marked else d.sale
             show(x+w-(46 if row['status'] == 'draft' else 37)*k, y+6.5*k, (4.8 if entry in CONTENT.marked else 3.4)*k)
         name = print_title(entry)
-        jumps = JUMPS.get(entry)
         if layout.get('print_note'):
             note = layout['print_note']
         elif row['box'] == 'Cultivar':
@@ -762,13 +779,16 @@ def map_entries(d):
         else:
             note = ''
         second = bool(jumps or note)
-        size = fit(name, 'strong', (14.6 if second else 15.4)*k, inner, 10.4*k, label)
-        d.text(x+9, y+(22.5 if second else 26)*k, name, 'strong', size)
+        # The smaller sheet has narrower cards for its type, but taller ones, so a long note takes two lines.
+        lines = wrap(note, 'body', 8*k, inner) if CARD_H >= 40 and width(note, 'body', 7.4*k) > inner else [note]
+        stacked = len(lines) == 2 and (not jumps or len(jumps) == 1)
+        size = fit(name, 'strong', (12 if stacked else 14.6 if second else 15.4)*k, inner, (9 if CARD_H >= 40 else 10.4)*k, label)
+        d.text(x+9, y+(18.2 if stacked else 22.5 if second else 26)*k, name, 'strong', size)
         beside = bool(note and jumps and len(jumps) == 1)
         if beside:
             # One letter fits beside the date, so the note keeps its own line.
             text, other, kind = jumps[0]
-            start = x+9+width(date+'   ', 'strong', fit(date, 'strong', 9.6*k, w-9-44*k, 7.4*k, label))
+            start = x+9+width(date+'   ', 'strong', date_size)
             space = x+w-(46 if marked else 32 if row['lineage'] else 6)*k-start-12
             if width(text, 'strong', 6.6*k) > space:
                 text = ' '.join(text.split(' ')[:2]+[ENTRIES[other]['date_label']])  # A narrow card names the date instead.
@@ -786,6 +806,9 @@ def map_entries(d):
                 d.path([(offset, y+29.8*k), (offset+9, y+29.8*k)], color, 1.6*weight, dash and [1.5, 2] if kind != 'Reported' else [3, 2])
                 d.text(offset+12, y+32.8*k, text, 'strong', size, NAVY, target=f'entry-{other}')
                 offset += 13 + width(text+'   ', 'strong', size)
+        elif stacked:
+            for n, line in enumerate(lines):
+                d.text(x+9, y+(26.6+7.6*n)*k, line, 'body', round(8*k, 2), MUTED)
         elif note:
             d.text(x+9, y+32.8*k, note, 'body', fit(note, 'body', 9.4*k, inner, 7.4*k, label), MUTED)
         if entry in TURNING:

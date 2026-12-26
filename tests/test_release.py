@@ -36,7 +36,7 @@ class ReleaseCheckTests(TestCase):
         self.assertIn(problem, result.stderr)
 
     def test_layout_edit_stales_artwork(self):
-        self.replace('data/map-layout.tsv', 'Hemp, drug split', 'The split')
+        self.replace('data/map-layout.tsv', 'Types diverge', 'The split')
         self.assert_rejected('Release inputs changed: data/map-layout.tsv')
 
     def test_caption_edit_stales_artwork(self):

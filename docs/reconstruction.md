@@ -28,7 +28,7 @@ The bars above the bands come from `periods.tsv`. They overlap because uses and 
 
 ### Turning points
 
-A numbered row above the bands lists the key events: the split from hops, domestication, the split into hemp and drug types, and later events in science, breeding and law. Each number repeats on its card. Set the short label in `turning_point` in `map-layout.tsv`, and the numbers follow by date. Two or three fit in one band.
+A numbered row above the bands lists the key events: the split from hops, domestication, the split into hemp and drug types, and later events in science, breeding and law. Each number repeats on its card. Set the short label in `turning_point` in `map-layout.tsv`. Reuse key words from the card’s title so a reader can match the two. The numbers follow by date. Two or three fit in one band.
 
 ## Lanes
 

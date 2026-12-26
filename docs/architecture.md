@@ -93,6 +93,15 @@ Rank the inputs to each entry by how much they explain. Draw the strongest one o
 
 When a request would add many boxes or lines, explain the cost before editing: smaller labels, longer routes and ambiguous crossings. Offer a swap, a lineage card or a register entry. Nine lanes, eight time bands and nine lineage cards fill the page. `rows` in `lanes.tsv` shares the height among lanes, and the breeding lane has 21 places in each recent band, some of them left empty for arrows. Changing any of them is a redesign, so agree on it first.
 
+### Write each card for a stranger
+
+A reader sees a card for a few seconds and has only its words. The date line prints when and where. The title and note should then answer two questions: who did what, and what does that show about how people used or understood the plant?
+
+- Name the actor or the kind of source, such as a Chinese doctor, a Sanskrit text or a farm manual. Give a name with a role: “French naturalist Lamarck”.
+- Explain a foreign or technical word, or leave it out.
+- Cut a colorful detail that needs a story the card can't tell.
+- Say what is in dispute. “Male plant, fruit or flower?” tells a reader more than “debated”.
+
 ### Two sheet sizes
 
 The same tables fill both sheet sizes. Use 48 × 32 inches for wall print and 32 × 24 for a compact preview. Some pedigree text falls below 6 points in the preview. Run `make sizes` after layout changes. Let the user decide any change of default.
@@ -119,7 +128,7 @@ See the [editorial roadmap](editorial-roadmap.md) for the layout trials and rese
 | --- | --- |
 | Add or remove an entry | `entries.tsv`, then its links, connectors, layout and lineage rows. See the steps below. |
 | Correct a fact, date or source | `entries.tsv` or `relationships.tsv`, plus `sources.tsv` |
-| Shorten printed wording | `print_title` or `print_note` in `map-layout.tsv` |
+| Shorten printed wording | `print_title`, `print_place` or `print_note` in `map-layout.tsv` |
 | Move a card | `slot` (its row, from 0) or `x` (0 to 1 across the band) in `map-layout.tsv`. In the breeding lane, set both for every card in a band, with up to three `x` values. |
 | Correct a pedigree, trait or chemistry | `cultivars.tsv`, then the matching rows in `relationships.tsv` |
 | Record what stores and seed companies sell | `market-snapshot.tsv` |
