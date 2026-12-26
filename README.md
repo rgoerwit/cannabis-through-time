@@ -2,9 +2,13 @@
 
 A poster that traces how cannabis evolved, how people domesticated and spread it, and how it is grown and used today. Start with something familiar, such as a store label or a law, and follow the lines back.
 
-**Status.** A working proof focused on cultivar pedigrees, with selected milestones in domestication, hemp, growing, medicine, science and law. It uses a December 2026 market snapshot drawn from selected menus, seed catalogs, sales rankings and variety lists. The poster marks pedigrees based on breeders' and sellers' accounts.
+**What it covers.** Nine lanes run from wild origins to law and trade, with cultivar pedigrees at the center and nine lineage cards below. Choices about today's cultivars draw on a December 2026 survey of store menus, seed catalogs, sales rankings and variety lists.
 
-[Current proof (PDF)](poster/cannabis-through-time.pdf) · [Image preview](poster/preview.png)
+**How sure it is.** Each date carries a letter for the kind of evidence behind it, and line styles separate documented descent from what growers and sellers report. Disputed dates and parents are shown as disputed.
+
+**Status.** Print editions are out, and the poster is still growing. The [changelog](CHANGELOG.md) lists what changed in each one.
+
+[Latest print edition](https://github.com/rgoerwit/cannabis-through-time/releases/latest) · [Current poster (PDF)](poster/cannabis-through-time.pdf) · [Image preview](poster/preview.png)
 
 ## Quick start on a Mac
 
@@ -32,12 +36,15 @@ The repo carries matching instructions for ChatGPT and Claude, so either one can
 | Reads first | [AGENTS.md](AGENTS.md) | [CLAUDE.md](CLAUDE.md), which includes AGENTS.md |
 | Workflows | [.agents/skills/](.agents/skills/) | [.claude/skills/](.claude/skills/), which follow the same steps |
 
-Things to ask:
+Each workflow is a skill. Ask in plain words, or name the skill:
 
-- "I added two files to docs. Register them, critique them and tell me what's worth checking."
-- "What should we research next?"
-- "Verify the top three candidates and add the ones that hold up."
-- "Build the poster and show me the PDF."
+| Skill | Something to ask |
+| --- | --- |
+| `add-research` | "I added two files to docs. Register them, critique them and tell me what's worth checking." |
+| `search-old-texts` | "Was hemp mentioned in Persian medical books before 1500?" |
+| `score-market` | "Which cultivars sell best now, and which do breeders build on?" |
+| `update-poster` | "Add the candidates that held up, and shorten the note on this card." |
+| `build-poster` | "Build the poster and show me the PDF." |
 
 For a chat that cannot see this folder, attach the PDF and [the reconstruction guide](docs/reconstruction.md).
 
@@ -46,9 +53,25 @@ For a chat that cannot see this folder, attach the PDF and [the reconstruction g
 1. Drop background files into `docs/`. They are leads, and they may be wrong.
 2. Run `make research` to see what is unregistered and which questions rank highest.
 3. Check the best leads against original sources.
-4. Add what holds up to the tables, choose a place for it, and build.
+4. Add what holds up to the tables, choose a place for it, and build. Record competing answers instead of picking one without evidence.
+5. Run `make release` to refresh the checked-in poster, then `make check test`.
 
-[The research process](docs/research-intake.md) · [Adding to the chart, step by step](docs/architecture.md#add-an-entry-step-by-step)
+[The research process](docs/research-intake.md) · [Adding to the chart, step by step](docs/architecture.md#add-an-entry-step-by-step) · [Sharing a change](CONTRIBUTING.md)
+
+## Make your own version
+
+You can build the poster around the plants you grow, study or teach about. The facts stay the same. What changes is which plants appear and where.
+
+1. **Start a local branch**, such as `git switch -c local/my-poster`. Commit your changes there, and don't push it if the version is private.
+2. **Choose the plants.** Look for each one in [data/cultivars.tsv](data/cultivars.tsv) and [data/entries.tsv](data/entries.tsv). If one is missing, [research it](docs/research-intake.md) and add it first. Match a label to a plant only when you're sure they are the same.
+3. **Show or hide them.** In `entries.tsv`, set `placement` to `Map` to draw a plant and `Register` to leave it off. Remove a hidden plant's rows from the next two tables.
+4. **Place them.** Give each new plant a `slot` and `x` in [data/map-layout.tsv](data/map-layout.tsv), and its arrows in [data/map-connectors.tsv](data/map-connectors.tsv). An arrow needs a matching row in [data/relationships.tsv](data/relationships.tsv).
+5. **Set the title line and size.** Change `SUBTITLE` in [src/poster.py](src/poster.py), and use `make SIZE=32x24` for the smaller sheet.
+6. **Build and look.** `make` stops with a reason if a card or arrow doesn't fit. About five extra plants stay easy to read.
+
+To keep it current, merge `main` into your branch now and then, check your plant list again, and rebuild. The [data dictionary](docs/data-dictionary.md) explains every field.
+
+An assistant can do most of this. Try "Make a local version of the poster around these plants, and don't push it."
 
 ## Commands
 
@@ -57,9 +80,12 @@ For a chat that cannot see this folder, attach the PDF and [the reconstruction g
 | `make` | Builds and verifies the poster in `build/` |
 | `make sizes` | Builds the 48 × 32 wall proof and the 32 × 24 preview |
 | `make research` | Validates the tables, updates the bibliography, then lists new files, ranked leads, drafts and gaps in the family tree |
+| `make scores` | Scores which cultivars sell and which ones breeders use |
 | `make release` | Stages a fresh default-size build and refreshes the tracked assets, reference tables and release manifest |
 | `make check` | Verifies the release manifest, tables, PDF and SVG without poster fonts |
-| `make test` | Runs release and market-rule regression tests without poster fonts |
+| `make test` | Runs the regression tests without poster fonts |
+| `make codex`, `make claude` | Opens this folder in an AI assistant |
+| `make help` | Lists these commands |
 
 ## Repository map
 
@@ -73,10 +99,16 @@ For a chat that cannot see this folder, attach the PDF and [the reconstruction g
 | [docs/reconstruction.md](docs/reconstruction.md) | Time bands, turning points, lanes, line styles, lineage cards, the key, geometry and proof checks |
 | [docs/data-dictionary.md](docs/data-dictionary.md) | Every table and field |
 | [docs/bibliography.md](docs/bibliography.md) | Sources in tiers 1–4 with their addresses and read status, generated from the tables |
+| [docs/market-scoring.md](docs/market-scoring.md) | How cultivars are scored for sales and for breeding |
+| [docs/historical-texts.md](docs/historical-texts.md) | How to search old writing in many languages, and what has been searched |
+| [docs/editorial-roadmap.md](docs/editorial-roadmap.md) | Layout and research priorities |
+| [docs/background-corrections.md](docs/background-corrections.md) | Errors found in the background PDF |
 | [docs/macos-shell.md](docs/macos-shell.md) | Shell habits that avoid macOS and zsh errors |
-| Other files in [docs/](docs/) | Background notes, not vetted |
-| [src/](src/) | `content.py` checks the tables, `poster.py` draws, `lineage_audit.py` compares the two |
-| [scripts/](scripts/) | Export, verification and the research queue |
+| Other files in [docs/](docs/) | Background notes, not vetted and never cited |
+| [src/](src/) | `content.py` checks the tables, `poster.py` draws, `map_routing.py` finds paths for the arrows, `lineage_audit.py` compares the drawing with the tables |
+| [scripts/](scripts/) | Exports, releases, checks, the bibliography, the research queue and market scores |
+| [tests/](tests/) | Regression tests for releases, market rules and arrow paths |
+| [AGENTS.md](AGENTS.md), [CLAUDE.md](CLAUDE.md) | Rules and skills for AI assistants |
 | [poster/](poster/) | The checked-in PDF, SVG, preview and release manifest |
 | [.github/](.github/) | Issue forms, pull request template and automated checks |
 | [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md) | Branches, print releases and release history |
@@ -89,7 +121,7 @@ The build needs Python 3.9 or newer with `venv`. It creates `.venv/` in this fol
 
 The layout uses Arial, Arial Bold, Arial Narrow Bold and Georgia from the macOS supplemental fonts. Elsewhere, set `POSTER_FONT_DIR` to a folder with `Arial.ttf`, `Arial Bold.ttf`, `Arial Narrow Bold.ttf` and `Georgia.ttf`.
 
-Print at **100%** or **Actual Size** on the matching sheet. The code under the title identifies the exact artwork.
+Print at **100%** or **Actual Size** on the matching sheet. The line under the title identifies the exact artwork: a print edition's tag, or a code for a working proof.
 
 ### Choose a sheet size
 
