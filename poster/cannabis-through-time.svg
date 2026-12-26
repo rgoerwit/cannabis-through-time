@@ -804,7 +804,7 @@
 <rect x="1106" y="530" width="3" height="20" rx="1" fill="#325D83" stroke="none" stroke-width="0"/>
 <text x="1113" y="532.4444444444445" fill="#325D83" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1690 · India · D</text>
 <text x="1113" y="544.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.61" font-weight="bold" text-anchor="start">Dutch book on Indian hemp</text>
-<text x="1113" y="553.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="6.71" font-weight="normal" text-anchor="start">Draws both sexes. Says the smoked powder intoxicates</text>
+<text x="1113" y="553.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.32" font-weight="normal" text-anchor="start">Draws both sexes. Calls the male’s leaves stronger</text>
 </g>
 <g id="entry-linnaeus">
 <rect x="1104" y="564" width="184" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -3078,11 +3078,11 @@
 <text x="55" y="2248" fill="#4B605D" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Doubts: a “?” follows parents or dates that accounts dispute. “Disputed” beside a date means the breeder is disputed. The project lists every source. Not medical or legal advice.</text>
 </g>
 <g id="version-label">
-<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Print edition print-2026-12-25</text>
-<text x="349.27294921875" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
+<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof ed4a6f3a1611 · Based on print-2026-12-25</text>
+<text x="573.19482421875" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
 </g>
 <g id="print-provenance">
-<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Print edition print-2026-12-25</text>
-<text x="297.4921875" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Original PDF · https://github.com/rgoerwit/cannabis-through-time/releases/download/print-2026-12-25/cannabis-through-time.pdf</text>
+<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof ed4a6f3a1611 · Based on print-2026-12-25</text>
+<text x="508.2421875" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Base edition PDF · https://github.com/rgoerwit/cannabis-through-time/releases/download/print-2026-12-25/cannabis-through-time.pdf</text>
 </g>
 </svg>
