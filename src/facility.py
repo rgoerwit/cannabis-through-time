@@ -19,11 +19,13 @@ OPTIONAL = ('place', 'mark_label', 'print_tag', 'print_sha256')
 TABLES = {
     'settings': ('field', 'value'),
     'sites': ('id', 'locator', 'covers', 'refresh_days', 'checked_on', 'note'),
-    'focus': ('site', 'name', 'subject_id', 'match', 'first_seen', 'last_seen', 'note'),
+    'focus': ('site', 'name', 'subject_id', 'match', 'listed', 'first_seen', 'last_seen', 'note'),
     'choices': ('id', 'choice', 'slot', 'x', 'reason'),
     'layout': ('id', 'placement', 'slot', 'x'),
     'connectors': ('source_id', 'target_id', 'action'),
 }
+
+OLD_FOCUS = tuple(field for field in TABLES['focus'] if field != 'listed')  # Before December 2026.
 
 
 def day(value, label):
@@ -43,6 +45,7 @@ class Facility:
             path = self.data / f'{name}.tsv'
             require(path.is_file(), f'facility {self.id}: missing {name}.tsv')
             found = tuple(path.read_text(encoding='utf-8').split('\n', 1)[0].rstrip('\r').split('\t'))
+            require(name != 'focus' or found != OLD_FOCUS, f'facility {self.id}: focus.tsv is from an older version. Run make facility NAME={self.id} to convert it.')
             require(found == header, f'facility {self.id}: {name}.tsv needs the columns {", ".join(header)}')
         self.about = {key: row['value'] for key, row in keyed(table('settings', self.data), 'field', self.label('settings')).items()}
         self.sites = keyed(table('sites', self.data), 'id', self.label('sites'))
@@ -82,8 +85,9 @@ class Facility:
             seen.add((row['site'], row['name']))
             first, last = day(row['first_seen'], label), day(row['last_seen'], label)
             require(first <= last <= day(site['checked_on'], label), f'{label}: dates must run first_seen, last_seen, then the site check')
-            require(row['match'] in ({'Same name', 'Descendant'} if row['subject_id'] else {''}),
-                    f'{label}: match is Same name or Descendant, and needs a subject_id')
+            require(row['listed'] in {'Yes', 'No'}, f'{label}: listed must be Yes or No')
+            require(row['match'] in ({'Same name', 'Descendant'} if row['subject_id'] else {'', 'No match'}),
+                    f'{label}: match is Same name or Descendant with a subject_id, or No match without one')
         for key, row in self.choices.items():
             label = f"{self.label('choices')}: {key}"
             require(row['choice'] in {'Include', 'Exclude'} and row['reason'], f'{label}: needs Include or Exclude, and a reason')
@@ -107,8 +111,8 @@ class Facility:
                 or date.fromisoformat(row['checked_on']) + timedelta(int(row['refresh_days'])) <= today}
 
     def current(self):
-        """Rows seen at the latest check of their site. Older rows stay as a record of what comes and goes."""
-        return [row for row in self.focus if row['last_seen'] == self.sites[row['site']]['checked_on']]
+        """Names on the latest accepted list. Other rows stay as a record of what comes and goes."""
+        return [row for row in self.focus if row['listed'] == 'Yes']
 
     def marked(self):
         """Plants and topics to mark on the poster. A descendant's name does not mark its parent."""

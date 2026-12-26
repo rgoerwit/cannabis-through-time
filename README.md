@@ -98,7 +98,7 @@ You can build the poster around the plants a store stocks, a grower raises or a 
 
 4. **Look at it.** The last line it prints is the command that opens your PDF.
 
-To change the list, repeat steps 2 and 3. It's normal for some names not to be in our records, because many are new or are house names. The poster works without them.
+To change the list, repeat steps 2 and 3. A `report.txt` beside the poster explains what was added, moved aside or left out. It's normal for some names not to be in our records, because many are new or are house names. The poster works without them.
 
 Your posters are redrawn whenever you rebuild the main one, and Git ignores `facilities/`, so they stay on your computer. [Grower and lab versions, the title line, sheet size and missing plants](docs/facilities.md)
 
@@ -111,6 +111,7 @@ Your posters are redrawn whenever you rebuild the main one, and Git ignores `fac
 | `make research` | Validates the tables, updates the bibliography, then lists new files, ranked leads, drafts and gaps in the family tree |
 | `make facility NAME=…` | Makes or updates one [facility poster](docs/facilities.md) |
 | `make facilities` | Redraws every facility poster |
+| `make facility-check` | Verifies the finished facility posters. `make check` covers only the main one |
 | `make facility-status` | Lists menus due for another look and names still to match |
 | `make scores` | Scores which cultivars sell and which ones breeders use |
 | `make release` | Stages a fresh default-size build and refreshes the tracked assets, reference tables and release manifest |

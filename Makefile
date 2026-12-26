@@ -11,7 +11,7 @@ KIND ?=
 MENU ?=
 export POSTER_SIZE := $(SIZE)
 
-.PHONY: help poster sizes check test release research scores facility facilities facility-status codex claude
+.PHONY: help poster sizes check test release research scores facility facilities facility-check facility-status codex claude
 
 # Use a project-local environment unless the caller provides an interpreter.
 ifndef PYTHON
@@ -37,6 +37,7 @@ help:
 	               'make scores    Score which cultivars sell and which ones breeders use' \
 	               'make facility  Make or update one facility'"'"'s poster: NAME=river-road-growers' \
 	               'make facilities  Rebuild every facility poster' \
+	               'make facility-check  Verify the finished facility posters' \
 	               'make facility-status  List menus due for a reading and names still to match' \
 	               'make codex     Open this checkout in the macOS Codex app' \
 	               'make claude    Start Claude Code in this checkout'
@@ -44,7 +45,7 @@ help:
 poster: $(POSTER_DEPS)
 	"$(PYTHON)" src/poster.py
 	"$(PYTHON)" scripts/export_tables.py
-	@"$(PYTHON)" scripts/facilities.py all
+	@"$(PYTHON)" scripts/facilities.py follow
 
 sizes: $(POSTER_DEPS)
 	@for size in 32x24 48x32; do \
@@ -74,6 +75,9 @@ facility: $(POSTER_DEPS)
 
 facilities: $(POSTER_DEPS)
 	@"$(PYTHON)" scripts/facilities.py all
+
+facility-check: $(POSTER_DEPS)
+	@"$(PYTHON)" scripts/facilities.py check
 
 facility-status: $(POSTER_DEPS)
 	@"$(PYTHON)" scripts/facilities.py status

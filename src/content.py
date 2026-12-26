@@ -446,6 +446,12 @@ class Content:
         return len(column) == 2 and all(
             source == UNLISTED or self.links.get((source, target), {}).get('role') == 'Parent' for source, _ in column)
 
+    def contested_descent(self):
+        """Descent links that are disputed, or that lead to a plant with competing pedigrees on record."""
+        rivals = {row['subject_id'] for row in self.claim_variants if row['field'] == 'Pedigree'}
+        return {pair for pair, row in self.links.items()
+                if row['type'] == 'Descent' and (row['strength'] == 'Disputed' or pair[1] in rivals)}
+
     def drawn_links(self):
         pairs = {(row['source_id'], row['target_id']) for row in self.connectors}
         return pairs | {(a, b) for _, a, b in self.panel_links()}

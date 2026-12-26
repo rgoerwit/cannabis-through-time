@@ -2,6 +2,14 @@
 
 Add one section for each tagged release, newest first, with one to three short bullets about changes a reader can see. See [print releases](CONTRIBUTING.md#print-releases).
 
+## project-2026-12-26
+
+Project release. The poster is a working proof based on `print-2026-12-25`.
+
+- Corrects the 1690 card: Rheede draws both sexes and calls the male’s leaves stronger.
+- Makes custom posters more dependable. Stars follow the latest list, a failed build keeps the last good poster, and a report explains what was left out.
+- Never drops a disputed parent to make room, and checks that every arrow is drawn as the key says.
+
 ## print-2026-12-25
 
 Fourth print edition, 48 × 32 inches.
