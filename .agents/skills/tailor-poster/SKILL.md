@@ -5,7 +5,7 @@ description: Make or refresh the Cannabis Through Time poster for one store, gro
 
 # Tailor the poster to a facility
 
-Read [Posters for a particular place](../../../docs/facilities.md) first. **Never commit or push anything about a facility.** `facilities/` is ignored by Git. Keep its name out of shared tables, docs, commits and pull requests.
+Read the relevant workflow in [Posters for a particular place](../../../docs/facilities.md). Keep facility files and names private. A facility's plants determine which entries receive emphasis. Correct dates, pedigrees, sources and turning points in the shared inputs when authorized. Leave prices, brands, offers and promotional claims out of the poster. Print a facility's name only with its consent.
 
 1. **Start.** Run `make facility NAME=short-name KIND=Retail|Cultivation|Research MENU=address`. Skip this if the folder exists.
 2. **Read the menu.** Open each address in `data/sites.tsv` and write the plant names to `menu.txt`, without prices, brands or claims. If a site refuses automated access, ask the user for a list.
