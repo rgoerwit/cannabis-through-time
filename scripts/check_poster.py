@@ -13,6 +13,7 @@ from content import (DATA, DEFAULT_SIZE, PAGE_POINTS, REPOSITORY_URL, SHEET_INCH
 from lineage_audit import check_artwork, placements, svg_groups
 
 import bibliography
+import facilities
 from release_poster import ART, MANIFEST, input_digests, output_digests
 
 STALE = 'Run make release on a feature branch.'
@@ -97,6 +98,9 @@ def main():
             'docs/bibliography.md is out of date. Run make research.')
     print(f'Checked {len(content.entries)} entries, {len(content.links)} relationships, {len(content.sources)} sources '
           f'and the {SHEET_LABEL} PDF and SVG. {version}.')
+    checked = facilities.check(content)
+    if checked:
+        print(f"Checked {len(checked)} facility posters: {', '.join(facility.id for facility in checked)}.")
     waiting = unregistered_background(content.sources)
     if waiting:
         print(f"Note: background files not yet in sources.tsv: {', '.join(waiting)}")

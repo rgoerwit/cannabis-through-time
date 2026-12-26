@@ -3,6 +3,8 @@
 /build/
 /.venv/
 /docs/internal/
+# Posters for particular stores, growers and labs stay on this computer.
+/facilities/
 __pycache__/
 *.py[cod]
 .DS_Store

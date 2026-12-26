@@ -67,7 +67,7 @@ def release():
     build.mkdir(exist_ok=True)
     with TemporaryDirectory(prefix='release-', dir=build) as directory:
         stage = Path(directory)
-        env = dict(environ, POSTER_SIZE=DEFAULT_SIZE, POSTER_OUTPUT_DIR=str(stage))
+        env = dict(environ, POSTER_SIZE=DEFAULT_SIZE, POSTER_OUTPUT_DIR=str(stage), POSTER_FACILITY='')
         for script in ('src/poster.py', 'scripts/export_tables.py'):
             result = run([sys.executable, script], cwd=ROOT, env=env)
             if result.returncode:
@@ -92,3 +92,5 @@ def release():
 
 if __name__ == '__main__':
     release()
+    import facilities
+    facilities.rebuild_all(facilities.active())

@@ -82,6 +82,15 @@ def check_arrivals(paths, cards, markers=()):
                 raise SystemExit(f'{label}: the head needs clearance from {other_source} → {other_target}.')
 
 
+class NoPath(SystemExit):
+    """No room for one arrow. Keeps the pair, so a facility can try another arrangement."""
+
+    def __init__(self, source, target):
+        self.pair = source, target
+        super().__init__(f'No clear path for {source} → {target}. '
+                         'Move a card in map-layout.tsv or use a letter in map-connectors.tsv.')
+
+
 class Router:
     """Find right-angle paths through the gaps between cards."""
 
@@ -126,8 +135,7 @@ class Router:
 
     @staticmethod
     def no_path(source, target):
-        raise SystemExit(f'No clear path for {source} → {target}. '
-                         'Move a card in map-layout.tsv or use a letter in map-connectors.tsv.')
+        raise NoPath(source, target)
 
     def route(self, source, target, kind):
         step = self.step

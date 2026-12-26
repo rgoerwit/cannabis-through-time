@@ -6,7 +6,7 @@ the print-edition stamp. See docs/architecture.md for the source-to-output map.
 from collections import defaultdict
 from hashlib import sha256
 from html import escape
-from math import atan2, cos, sin
+from math import atan2, cos, pi, sin
 from os import environ
 from pathlib import Path
 
@@ -17,6 +17,7 @@ from reportlab.pdfgen import canvas
 
 from content import (PAGE_POINTS, REPOSITORY_URL, ROOT, SHEET_INCHES, SHEET_LABEL, SIZE, STEM, TITLE, UNLISTED, Content,
                      joining, mark, named_plants, parse_sequence, split)
+from facility import open_facility
 from map_routing import HEAD_SPREAD, MAP_HEAD_SIZE, MAP_LINE_WIDTH, Router, check_arrivals, check_fan, head_length
 
 SUBTITLE = 'How the plant evolved, was domesticated and became part of human life'
@@ -25,6 +26,12 @@ COVERAGE = 'Coverage through December 2026'
 # until the first print release. See CONTRIBUTING.md.
 PRINT_RELEASE_TAG = 'print-2026-12-24-r3'
 PRINT_RELEASE_ARTWORK_SHA256 = 'aa16398e135dcf463ee73656a4bec9079c9312b34bd9ef3fd2d6659a6d227750'
+
+FACILITY = open_facility()
+if FACILITY:
+    STEM = f'{STEM}-{FACILITY.id}'
+    SUBTITLE = FACILITY.about['subtitle']
+    PRINT_RELEASE_TAG, PRINT_RELEASE_ARTWORK_SHA256 = (FACILITY.about.get(key, '') for key in ('print_tag', 'print_sha256'))
 
 OUTPUT = Path(environ.get('POSTER_OUTPUT_DIR', ROOT / 'build'))
 # Both sheets are drawn 3,456 units wide and scaled to the paper. The smaller sheet is
@@ -86,6 +93,7 @@ BOX_KEY = (
     ('tab', 'Go to this lineage card below'),
     ('letter', 'Link continues at the same letter'),
     ('sale', 'Green dot: on sale in our 2026 survey'),
+    ('focus', FACILITY.mark_label() if FACILITY else ''),
     ('draft', 'Draft: source still to be read'),
     ('modern', 'Green columns: 1937 onward'),
 )
@@ -123,11 +131,15 @@ def wrap(text, font, size, max_width):
     return [*lines, line]
 
 
+class TooLong(SystemExit):
+    """Words that would be too small to read. No other place on the map helps."""
+
+
 def fit(text, font, size, max_width, smallest, label):
     """Shrink text to fit, and stop the build when it would be too small to read."""
     size = min(size, size * max_width / max(width(text, font, size), 1))
     if size < smallest:
-        raise SystemExit(f'{label}: "{text}" needs shorter wording or a wider card')
+        raise TooLong(f'{label}: "{text}" needs shorter wording or a wider card')
     return round(size, 2)
 
 
@@ -257,6 +269,12 @@ class Artwork:
         self.boxes_used.add('sale')
         self.dot(round(x, 2), y, radius, '#3E8E41', '#3E8E41', .5)
 
+    def star(self, x, y, radius=5.4):
+        """Marks a plant the facility stocks, grows or studies."""
+        self.boxes_used.add('focus')
+        points = [(x+r*sin(n*pi/5), y-r*cos(n*pi/5)) for n in range(10) for r in [radius if n % 2 == 0 else radius*.45]]
+        self.path(points, INK, .7, fill='#E9A91C', close=True)
+
     def diamond(self, x, y, radius, number, target=None):
         self.boxes_used.add('turning')
         self.path([(x-radius, y), (x, y-radius), (x+radius, y), (x, y+radius)], WHITE, 1.2, fill=RUST, close=True)
@@ -275,7 +293,7 @@ class Artwork:
         (OUTPUT / f'{STEM}.svg').write_text('\n'.join(self.svg), encoding='utf-8')
 
 
-CONTENT = Content()
+CONTENT = Content(FACILITY)
 ENTRIES, LINKS = CONTENT.entries, CONTENT.links
 LANES = list(CONTENT.lanes.values())
 LANE_INDEX = {lane['lane_id']: i for i, lane in enumerate(LANES)}
@@ -286,7 +304,6 @@ PANEL_TOP = H - 111 - 3*(PANEL_H+5)
 FOOT = PANEL_TOP + 3*(PANEL_H+5)
 if GRID_BOTTOM + 76 > PANEL_TOP:
     raise SystemExit(f'lanes.tsv: the lanes are {GRID_BOTTOM+76-PANEL_TOP} units too tall at {SIZE}. Use fewer rows.')
-ON_SALE = CONTENT.on_sale()
 BOUNDS = [GRID_X]
 for band in CONTENT.bands:
     BOUNDS.append(BOUNDS[-1] + int(band['width_pt']))
@@ -381,16 +398,22 @@ def plan_cards():
     return cards
 
 
-CARDS = plan_cards()
-TURNING = CONTENT.turning_points()
-JUMPS = defaultdict(list)
-for connector in CONTENT.connectors:
-    if connector['style'] != 'Route':
-        a, b = connector['source_id'], connector['target_id']
-        letter, kind = connector['style'][-1], mark(LINKS[a, b])
-        joined = ('≈', '≈') if kind == 'Parallel' else ('to', 'from')
-        JUMPS[a].append((f'{letter} {joined[0]} {print_title(b)}', b, kind))
-        JUMPS[b].append((f'{letter} {joined[1]} {print_title(a)}', a, kind))
+def arrange(content):
+    """Place one set of tables on the page. Fitting a facility calls this again for each arrangement it tries."""
+    global CONTENT, ENTRIES, LINKS, ON_SALE, CARDS, TURNING, JUMPS
+    CONTENT, ENTRIES, LINKS = content, content.entries, content.links
+    ON_SALE = content.on_sale() - content.marked
+    CARDS, TURNING, JUMPS = plan_cards(), content.turning_points(), defaultdict(list)
+    for connector in content.connectors:
+        if connector['style'] != 'Route':
+            a, b = connector['source_id'], connector['target_id']
+            letter, kind = connector['style'][-1], mark(LINKS[a, b])
+            joined = ('≈', '≈') if kind == 'Parallel' else ('to', 'from')
+            JUMPS[a].append((f'{letter} {joined[0]} {print_title(b)}', b, kind))
+            JUMPS[b].append((f'{letter} {joined[1]} {print_title(a)}', a, kind))
+
+
+arrange(CONTENT)
 
 
 def entry_box(d, x, y, w, h, lane, box='Cannabis', highlighted=False):
@@ -413,7 +436,7 @@ def masthead(d):
     d.rect(0, 0, W, H, PAPER)
     d.rect(54, 52, 14, 135, TEAL)
     d.text(95, 131, TITLE, 'headline', 90)
-    d.text(99, 176, SUBTITLE, 'body', 27, MUTED)
+    d.text(99, 176, SUBTITLE, 'body', fit(SUBTITLE, 'body', 27, 970, 19, 'subtitle'), MUTED)
     d.line(LEFT, 213, RIGHT, 213, INK, 2)
     for i, band in enumerate(CONTENT.bands):
         x, w = BOUNDS[i], BOUNDS[i+1]-BOUNDS[i]
@@ -517,6 +540,8 @@ def key(d):
             d.draft(x+22, y-5, 5)
         elif kind == 'sale':
             d.sale(x+22, y-5, 5)
+        elif kind == 'focus':
+            d.star(x+22, y-5, 7)
         elif kind == 'modern':
             d.rect(x, y-13, 44, 17, '#DCEBE3', None)
             d.rect(x, y-13, 3.2, 17, '#6E9B8F')
@@ -599,8 +624,8 @@ def family_colors(paths):
     return chosen
 
 
-def network(d):
-    d.group('Map routes')
+def map_routes():
+    """Find every arrow's path, or stop with the first one that has no room."""
     pairs = [(row['source_id'], row['target_id']) for row in CONTENT.connectors if row['style'] == 'Route']
     # Short routes claim their direct paths before long ones look for a way around.
     pairs.sort(key=lambda pair: (abs(CARDS[pair[0]][0]-CARDS[pair[1]][0]) + abs(CARDS[pair[0]][1]-CARDS[pair[1]][1]), pair))
@@ -609,6 +634,12 @@ def network(d):
     router = Router(CARDS, (GRID_X, GRID_TOP, RIGHT, GRID_BOTTOM), STEP, ((b, kind) for _, b, kind in routes), markers)
     paths = [(a, b, kind, router.route(a, b, kind)) for a, b, kind in routes]
     check_arrivals(paths, CARDS, markers)
+    return paths
+
+
+def network(d):
+    d.group('Map routes')
+    paths = map_routes()
     tint = family_colors(paths)
     for a, b, kind, points in paths:
         d.group(f'edge-{a}-{b}')
@@ -625,7 +656,7 @@ def network(d):
             d.end()
     d.end()
     d.end()
-    return len(pairs)
+    return len(paths)
 
 
 def pedigree(entry):
@@ -657,7 +688,10 @@ def pedigree_text(d, entry, x, y, w):
     stripe = CONTENT.lanes[row['lane']]['stripe']
     if row['lineage']:
         d.tab(right-20, y+16.2, 20, 9.4, row['lineage'])
-    if entry in ON_SALE:
+    if entry in CONTENT.marked:
+        d.star(right-5, y+9.5)
+        right -= 14
+    elif entry in ON_SALE:
         d.sale(right-4, y+9, 3.6)
         right -= 12
     if row['status'] == 'draft':
@@ -712,8 +746,10 @@ def map_entries(d):
             d.draft(x+w-37*k, y+6.5*k, 3.6*k)
         if row['lineage']:
             d.tab(x+w-29*k, y+1.5*k, 26*k, 9.5*k, row['lineage'])
-        if entry in ON_SALE:
-            d.sale(x+w-(46 if row['status'] == 'draft' else 37)*k, y+6.5*k, 3.4*k)
+        marked = entry in CONTENT.marked or entry in ON_SALE
+        if marked:
+            show = d.star if entry in CONTENT.marked else d.sale
+            show(x+w-(46 if row['status'] == 'draft' else 37)*k, y+6.5*k, (4.8 if entry in CONTENT.marked else 3.4)*k)
         name = print_title(entry)
         jumps = JUMPS.get(entry)
         if layout.get('print_note'):
@@ -733,7 +769,7 @@ def map_entries(d):
             # One letter fits beside the date, so the note keeps its own line.
             text, other, kind = jumps[0]
             start = x+9+width(date+'   ', 'strong', fit(date, 'strong', 9.6*k, w-9-44*k, 7.4*k, label))
-            space = x+w-(46 if entry in ON_SALE else 32 if row['lineage'] else 6)*k-start-12
+            space = x+w-(46 if marked else 32 if row['lineage'] else 6)*k-start-12
             if width(text, 'strong', 6.6*k) > space:
                 text = ' '.join(text.split(' ')[:2]+[ENTRIES[other]['date_label']])  # A narrow card names the date instead.
             color, weight, dash = LINE_STYLES[kind]
@@ -803,6 +839,8 @@ def draw_strand(d, panel, x, y, stride, row):
             d.text(left+5, center+size*.34, name, 'strong', size)
             if ENTRIES[entry]['status'] == 'draft':
                 d.draft(left+w, center-h/2, 3)
+            if entry in CONTENT.marked:
+                d.star(left+w, center-h/2+1, 5)
             placed.append((entry, left, center, w))
         drawn.append(placed)
         left += w+gap
@@ -920,7 +958,7 @@ def version_stamp(d, fingerprint, printed):
         edition, label = f'Working proof {fingerprint[:12]}', 'Project'
         if PRINT_RELEASE_TAG:
             edition, label = f'{edition} · Based on {PRINT_RELEASE_TAG}', 'Base edition PDF'
-    url = f'{REPOSITORY_URL}/releases/download/{PRINT_RELEASE_TAG}/{STEM}.pdf' if PRINT_RELEASE_TAG else REPOSITORY_URL
+    url = f'{REPOSITORY_URL}/releases/download/{PRINT_RELEASE_TAG}/{STEM}.pdf' if PRINT_RELEASE_TAG and not FACILITY else REPOSITORY_URL
     d.group('version-label')
     d.text(99, 204, edition, 'strong', 17, NAVY)
     d.text(115+width(edition, 'strong', 17), 204, COVERAGE, 'body', 15, MUTED)

@@ -18,8 +18,9 @@ A poster that traces how cannabis evolved, how people domesticated and spread it
    xcode-select --install
    ```
 
-2. Go to this folder. Type `cd` and a space, drag the folder from Finder into the Terminal window, and press Return.
-3. Build the poster and open it. The first run downloads a few Python packages.
+2. Get the project if you don't have it. On its [GitHub page](https://github.com/rgoerwit/cannabis-through-time), choose **Code**, then **Download ZIP**, and unzip it.
+3. Go to the project's folder. Type `cd` and a space, drag the folder from Finder into the Terminal window, and press Return.
+4. Build the poster and open it. The first run downloads a few Python packages.
 
    ```sh
    make
@@ -44,6 +45,7 @@ Each workflow is a skill. Ask in plain words, or name the skill:
 | `search-old-texts` | "Was hemp mentioned in Persian medical books before 1500?" |
 | `score-market` | "Which cultivars sell best now, and which do breeders build on?" |
 | `update-poster` | "Add the candidates that held up, and shorten the note on this card." |
+| `tailor-poster` | "Make a poster for this store. Here is its menu page." |
 | `build-poster` | "Build the poster and show me the PDF." |
 
 For a chat that cannot see this folder, attach the PDF and [the reconstruction guide](docs/reconstruction.md).
@@ -62,24 +64,54 @@ For a chat that cannot see this folder, attach the PDF and [the reconstruction g
 
 You can build the poster around the plants a store stocks, a grower raises or a lab studies. The facts stay the same. What changes is which cultivars appear and where. Treat it as a teaching aid: leave out prices, brands and promotion.
 
-1. **Start a local branch**, such as `git switch -c local/our-poster`. Commit your changes there, and don't push it if the version is private.
-2. **Choose the plants.** Start from the facility's own list or menu, and note the date. Look for each plant in [data/cultivars.tsv](data/cultivars.tsv) and [data/entries.tsv](data/entries.tsv). If one is missing, [research it](docs/research-intake.md) and add it first. Match a label to a plant only when you're sure they are the same.
-3. **Show or hide them.** In `entries.tsv`, set `placement` to `Map` to draw a plant and `Register` to leave it off. Remove a hidden plant's rows from the next two tables.
-4. **Place them.** Give each new plant a `slot` and `x` in [data/map-layout.tsv](data/map-layout.tsv), and its arrows in [data/map-connectors.tsv](data/map-connectors.tsv). An arrow needs a matching row in [data/relationships.tsv](data/relationships.tsv).
-5. **Set the title line and size.** Change `SUBTITLE` in [src/poster.py](src/poster.py), and use `make SIZE=32x24` for the smaller sheet.
-6. **Build and look.** `make` stops with a reason if a card or arrow doesn't fit. About five extra plants stay easy to read.
+**With an assistant.** Open this folder in [Claude or Codex](#work-with-an-ai-assistant) and say, "Make a poster for this store. Here is its menu page." It reads the menu and does the rest.
 
-To keep it current, merge `main` into your branch now and then, check the facility's list again, and rebuild. The [data dictionary](docs/data-dictionary.md) explains every field.
+**On your own.** You need a list of plant names and about five minutes. If you haven't built the main poster yet, do the [quick start](#quick-start-on-a-mac) first. Type these commands in the same Terminal window.
 
-An assistant can do most of this. Try "Build a local version of the poster for our business around these plants, and don't push it."
+1. **Start it.** Make up a short name, with hyphens and no spaces. It's only for you and isn't printed on the poster.
+
+   ```sh
+   make facility NAME=river-road-growers
+   ```
+
+2. **Add the plants.** This opens an empty list. Paste in the names, one on each line, and save.
+
+   ```sh
+   open -e facilities/river-road-growers/menu.txt
+   ```
+
+   ```text
+   Blue Dream
+   Gushers
+   Purple Octain
+   Mystery Kush
+   ```
+
+3. **Draw it.** Run the first command again. It takes up to a minute, and ends like this:
+
+   ```text
+   Your poster is ready.
+     Starred on the poster (2): Blue Dream, Gushers
+     Purple Octain: did you mean Purple Octane? If it's the same plant, use our spelling in menu.txt.
+     Not in our records (1): Mystery Kush
+   ```
+
+4. **Look at it.** The last line it prints is the command that opens your PDF.
+
+To change the list, repeat steps 2 and 3. It's normal for some names not to be in our records, because many are new or are house names. The poster works without them.
+
+Your posters are redrawn whenever you rebuild the main one, and Git ignores `facilities/`, so they stay on your computer. [Grower and lab versions, the title line, sheet size and missing plants](docs/facilities.md)
 
 ## Commands
 
 | Command | What it does |
 | --- | --- |
-| `make` | Builds and verifies the poster in `build/` |
+| `make` | Builds and verifies the poster in `build/`, then redraws any facility posters |
 | `make sizes` | Builds the 48 × 32 wall proof and the 32 × 24 preview |
 | `make research` | Validates the tables, updates the bibliography, then lists new files, ranked leads, drafts and gaps in the family tree |
+| `make facility NAME=…` | Makes or updates one [facility poster](docs/facilities.md) |
+| `make facilities` | Redraws every facility poster |
+| `make facility-status` | Lists menus due for another look and names still to match |
 | `make scores` | Scores which cultivars sell and which ones breeders use |
 | `make release` | Stages a fresh default-size build and refreshes the tracked assets, reference tables and release manifest |
 | `make check` | Verifies the release manifest, tables, PDF and SVG without poster fonts |
@@ -103,6 +135,7 @@ An assistant can do most of this. Try "Build a local version of the poster for o
 | [docs/historical-texts.md](docs/historical-texts.md) | How to search old writing in many languages, and what has been searched |
 | [docs/editorial-roadmap.md](docs/editorial-roadmap.md) | Layout and research priorities |
 | [docs/background-corrections.md](docs/background-corrections.md) | Errors found in the background PDF |
+| [docs/facilities.md](docs/facilities.md) | Posters for a particular store, grower or lab |
 | [docs/macos-shell.md](docs/macos-shell.md) | Shell habits that avoid macOS and zsh errors |
 | Other files in [docs/](docs/) | Background notes, not vetted and never cited |
 | [src/](src/) | `content.py` checks the tables, `poster.py` draws, `map_routing.py` finds paths for the arrows, `lineage_audit.py` compares the drawing with the tables |
@@ -113,7 +146,7 @@ An assistant can do most of this. Try "Build a local version of the poster for o
 | [.github/](.github/) | Issue forms, pull request template and automated checks |
 | [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md) | Branches, print releases and release history |
 | [LICENSE](LICENSE), [LICENSES/](LICENSES/) | MIT for code, CC BY 4.0 for the poster and content |
-| `scratch/`, `build/` | Local work. Git ignores the contents. |
+| `facilities/`, `scratch/`, `build/` | Local work. Git ignores the contents. |
 
 ## Build details
 
