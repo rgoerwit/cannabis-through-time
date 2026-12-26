@@ -116,11 +116,19 @@ data/*.tsv  →  src/content.py        loads the tables and checks every rule th
             →  scripts/export_tables.py   preview and reference tables in build/
             →  make release          stages fresh default-size results and writes the release manifest
             →  make check            verifies the tracked inputs and outputs without print fonts
+
+facilities/<name>/menu.txt, data/   the names, and choices about them. Private, and never facts
+            →  scripts/facilities.py     matches names to shared plants, stages and checks each build
+            →  scripts/fit_facility.py   finds places and arrows. Writes layout.tsv, connectors.tsv, placement.json
+            →  src/content.py            lays those over the shared tables, then the same drawing and audit run
+            →  facilities/<name>/poster/     replaced only by a build that passed
 ```
+
+Facilities depend on the main poster, never the other way round. A fault in one can't fail `make`, `make release` or `make check`.
 
 The code contains no entries, dates or claims. The title, subtitle, coverage date and sheet size are the exceptions, at the top of `src/poster.py` and `src/content.py`.
 
-Routes reserve a straight approach after the final bend, with room for the arrowhead or diamond. Shared destinations use separate ports. Routes also keep clear of the numbered turning-point diamonds. The build checks terminal length, clearance and contact with numbers at each size, and checks that arrows in lineage cards stay apart and meet their box. If a route cannot fit, change placement or use a matching letter, then inspect both ends.
+Routes reserve a straight approach after the final bend, with room for the arrowhead or diamond. Shared destinations use separate ports. Routes also keep clear of the numbered turning-point diamonds. The build checks terminal length, clearance and contact with numbers at each size, and checks that arrows in lineage cards stay apart and meet their box. The audit also compares each arrow's dashes and head with the key, so a disputed link can't be drawn as a sound one. If a route cannot fit, change placement or use a matching letter, then inspect both ends.
 
 See the [editorial roadmap](editorial-roadmap.md) for the layout trials and research priorities.
 

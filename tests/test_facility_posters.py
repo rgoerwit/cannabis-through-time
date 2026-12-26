@@ -11,6 +11,11 @@ from unittest import TestCase, skipUnless
 from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'src'))
+
+from content import Content
+from facility import Facility
+
 README = (ROOT / 'README.md').read_text(encoding='utf-8')
 STEPS = README.split('## Build a facility- or business-specific version')[1].split('\n## ')[0]
 NAME = 'river-road-growers'
@@ -94,6 +99,43 @@ class PosterTests(TestCase):
         settings.write_text(settings.read_text(encoding='utf-8').replace('48x32', '32x24'), encoding='utf-8')
         (folder / 'menu.txt').write_text('Blue Dream\n', encoding='utf-8')
         self.make('make release')
-        self.assertIn(NAME, self.make('make check'))
+        self.assertNotIn(NAME, self.make('make check'))
+        self.assertIn(NAME, self.make('make facility-check'))
         self.assertIn('Star: grown here', printed(self.pdf))
         self.assertEqual([float(side) for side in PdfReader(self.pdf).pages[0].mediabox[2:]], [32 * 72, 24 * 72])
+
+    def test_a_bad_facility_leaves_the_main_poster_alone(self):
+        self.make(f'make facility NAME={NAME}')
+        (self.copy / 'facilities' / NAME / 'data' / 'settings.tsv').write_text('nonsense\n', encoding='utf-8')
+        self.assertIn(f'not redrawn: {NAME}', self.make('make release'))
+        self.make('make check')
+        for command in ('facility-check', 'facilities'):
+            result = run(['make', command, f'PYTHON={sys.executable}'], cwd=self.copy, capture_output=True, text=True)
+            self.assertNotEqual(result.returncode, 0, command)
+
+    def crowd(self, size):
+        """Alien Cookies has to push an arrow aside, and MAC's parents don't fit on a card."""
+        self.make(f'make facility NAME={NAME}')
+        folder = self.copy / 'facilities' / NAME
+        settings = folder / 'data' / 'settings.tsv'
+        settings.write_text(settings.read_text(encoding='utf-8').replace('48x32', size), encoding='utf-8')
+        (folder / 'menu.txt').write_text('Alien Cookies\nMAC\n', encoding='utf-8')
+        self.make(f'make facility NAME={NAME}')
+        report = (folder / 'poster' / 'report.txt').read_text(encoding='utf-8')
+        self.assertIn('Added to the map (1): Alien Cookies', report)
+        self.assertRegex(report, r'Not drawn: MAC\. Reason: .+')
+        self.assertIn('Arrows left out to make room (1): Alien Cookies → Cap Junky', report)
+        self.assertNotIn('REVIEW', report)
+
+        main, local = Content(), Content(Facility(folder))
+        linked = {end for row in local.connectors for end in (row['source_id'], row['target_id'])}
+        self.assertIn('alien_cookies', linked)
+        self.assertNotIn('mac', local.on_map())
+        disputed = main.contested_descent() & {(row['source_id'], row['target_id']) for row in main.connectors}
+        self.assertLessEqual(disputed, local.drawn_links())  # The build itself checks how each line is drawn.
+
+    def test_a_crowded_wall_poster_explains_its_choices(self):
+        self.crowd('48x32')
+
+    def test_a_crowded_small_poster_explains_its_choices(self):
+        self.crowd('32x24')

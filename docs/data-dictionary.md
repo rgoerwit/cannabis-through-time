@@ -99,4 +99,4 @@ Use one row per distinct answer. Keep `claim_id`, `subject_id`, `field` and `que
 
 Use `make research` to see the live candidate queue.
 
-Facility posters have their own small tables, described in [Posters for a particular place](facilities.md).
+Facility posters have their own small tables. They choose, place and mark shared plants and never hold a fact about one. Their fields are described in [Posters for a particular place](facilities.md).

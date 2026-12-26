@@ -9,6 +9,10 @@ from unittest import TestCase
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'src'))
+
+from content import Content, mark
+from lineage_audit import check_artwork, svg_groups
 
 
 class ReleaseCheckTests(TestCase):
@@ -73,3 +77,24 @@ class ReleaseCheckTests(TestCase):
     def test_preferred_claim_cannot_leave_an_alternative_open(self):
         self.replace('data/claim-variants.tsv', 'Open\tAlchimia attributes', 'Preferred\tAlchimia attributes')
         self.assert_rejected('a Preferred answer cannot coexist with Open alternatives')
+
+    def test_a_disputed_arrow_has_to_look_disputed(self):
+        content = Content()
+        drawn = [(row['source_id'], row['target_id']) for row in content.connectors if row['style'] == 'Route']
+        names = {kind: next(f'edge-{a}-{b}' for a, b in drawn if mark(content.links[a, b]) == kind) for kind in ('Disputed', 'Reported')}
+        names['card'] = next(f'panel-edge/{panel}/{a}/{b}' for panel, a, b in content.panel_links()
+                             if mark(content.links[a, b]) == 'Disputed')
+        artwork = ROOT / 'poster/cannabis-through-time.svg'
+        check_artwork(content, svg_groups(artwork))
+        for name in names.values():
+            groups = svg_groups(artwork)
+            for node in groups[name].iter():
+                node.attrib.pop('stroke-dasharray', None)  # Now it looks like a sound pedigree.
+            with self.assertRaisesRegex(SystemExit, 'is not drawn as'):
+                check_artwork(content, groups)
+        groups = svg_groups(artwork)
+        for node in groups['head-' + names['Disputed'][5:]].iter():
+            if node.get('fill'):
+                node.set('fill', node.get('stroke'))
+        with self.assertRaisesRegex(SystemExit, 'is not drawn as Disputed'):
+            check_artwork(content, groups)

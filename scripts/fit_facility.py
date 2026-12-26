@@ -6,6 +6,7 @@ Drawing decides whether an arrangement works, so this needs the poster fonts.
 from collections import defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
+import json
 import sys
 from time import monotonic
 
@@ -58,6 +59,7 @@ class Fitter:
         for key in self.base.on_map():
             if self.base.entries[key]['lane'] == LANE:
                 self.columns[self.band(key)].add(self.base.layout[key]['x'])
+        self.contested = self.base.contested_descent()
         self.unplaced, self.dropped, self.evicted, self.bridges = {}, [], [], []
         self.tests = 0
 
@@ -87,7 +89,9 @@ class Fitter:
         self.poster.map_routes()
 
     def spare(self, pair, content):
-        """An arrow may go when both of its plants keep another."""
+        """An arrow may go when both of its plants keep another and no dispute would go with it."""
+        if pair in self.contested:
+            return False
         count = defaultdict(int)
         for row in content.connectors:
             count[row['source_id']] += 1
@@ -183,7 +187,9 @@ class Fitter:
         content = self.content(layout, arrows)
         away = {end for row in content.connectors for end in (row['source_id'], row['target_id'])
                 if any(content.entries[row[side]]['lane'] != LANE for side in ('source_id', 'target_id'))}
-        keep = self.wanted | self.upstream | away | set(content.turning_points()) | set(self.bridges)
+        disputed = {end for row in content.connectors for end in (row['source_id'], row['target_id'])
+                    if (row['source_id'], row['target_id']) in self.contested}
+        keep = self.wanted | self.upstream | away | disputed | set(content.turning_points()) | set(self.bridges)
         return sorted((other for other in content.on_map() - keep
                        if content.entries[other]['lane'] == LANE and content.entries[other]['box'] == 'Cultivar'
                        and self.band(other) == self.band(key)), key=lambda other: (self.value.get(other, 0), other))
@@ -264,11 +270,8 @@ def fit(facility):
         layout, arrows = fitter.fit()
     write(facility.data, 'layout', [(key, *row) for key, row in sorted(layout.items())])
     write(facility.data, 'connectors', [(*pair, action) for pair, action in sorted(arrows.items())])
-    names = lambda keys: ', '.join(map(fitter.name, keys)) or 'none'
+    added = sorted(key for key, row in layout.items() if row[0] == 'Map' and key not in fitter.bridges)
+    placement = {'added': added, 'links': fitter.bridges, 'removed': fitter.evicted,
+                 'arrows left out': fitter.dropped, 'not placed': fitter.unplaced}
+    (facility.data / 'placement.json').write_text(json.dumps(placement, indent=2) + '\n', encoding='utf-8')
     print(f'Fitted {facility.id} in {monotonic()-started:.0f} seconds after {fitter.tests} trial drawings.')
-    print(f"Added: {names(key for key, row in layout.items() if row[0] == 'Map' and key not in fitter.bridges)}")
-    print(f'Added to link them: {names(fitter.bridges)}')
-    print(f'Removed to make room: {names(fitter.evicted)}')
-    print('Arrows left out: ' + (', '.join(f'{fitter.name(a)} → {fitter.name(b)}' for a, b in fitter.dropped) or 'none'))
-    for key, reason in fitter.unplaced.items():
-        print(f'Not on the map: {fitter.name(key)}. {reason}')

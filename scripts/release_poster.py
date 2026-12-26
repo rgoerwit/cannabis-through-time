@@ -93,4 +93,4 @@ def release():
 if __name__ == '__main__':
     release()
     import facilities
-    facilities.rebuild_all(facilities.active())
+    facilities.follow()

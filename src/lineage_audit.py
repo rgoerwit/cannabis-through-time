@@ -36,6 +36,29 @@ def expected_key(content):
     return boxes, lines
 
 
+def line_look(*groups):
+    """The dashes and arrowhead of one drawn line. Color, length and the pale outline behind it don't count."""
+    paths = [node for group in groups for node in group.iter() if node.tag.endswith('path')]
+    paths = [node for n, node in enumerate(paths) if node.get('d') not in {later.get('d') for later in paths[n+1:]}]
+    expect(paths, 'a relationship has no line')
+    heads = [('filled' if node.get('fill') == node.get('stroke') else 'open' if node.get('fill') != 'none' else 'none',
+              node.get('d').count('L')) for node in paths[1:]]
+    return paths[0].get('stroke-dasharray'), heads
+
+
+def check_line_styles(content, groups):
+    """Each arrow looks like the key's sample for its kind of evidence, so a disputed link can't pass for a sound one."""
+    key = {kind: line_look(groups[f'key-edge/{kind}']) for kind in expected_key(content)[1] - {'Cross'}}
+    drawn = {f"edge-{row['source_id']}-{row['target_id']}": (row['source_id'], row['target_id'])
+             for row in content.connectors if row['style'] == 'Route'}
+    drawn.update({f'panel-edge/{panel}/{a}/{b}': (a, b) for panel, a, b in content.panel_links()})
+    for name, pair in drawn.items():
+        head = groups.get('head-' + name[5:]) if name.startswith('edge-') else None
+        kind = mark(content.links[pair])
+        expect(line_look(*[group for group in (groups[name], head) if group is not None]) == key[kind],
+               f'{pair[0]} → {pair[1]} is not drawn as {kind}')
+
+
 def check_artwork(content, groups):
     """Every mark in the SVG matches a table row, and every drawn row has its mark."""
     drawn_entries = {key[6:] for key in groups if key.startswith('entry-')}
@@ -61,6 +84,7 @@ def check_artwork(content, groups):
     for prefix, expected in (('key-box/', boxes), ('key-edge/', lines)):
         printed = {key[len(prefix):] for key in groups if key.startswith(prefix)}
         expect(printed == expected, f'the key and the poster disagree on {sorted(printed ^ expected)}')
+    check_line_styles(content, groups)
 
 
 def placements(content):
