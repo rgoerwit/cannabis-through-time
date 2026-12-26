@@ -58,20 +58,20 @@ For a chat that cannot see this folder, attach the PDF and [the reconstruction g
 
 [The research process](docs/research-intake.md) · [Adding to the chart, step by step](docs/architecture.md#add-an-entry-step-by-step) · [Sharing a change](CONTRIBUTING.md)
 
-## Make your own version
+## Build a facility- or business-specific version
 
-You can build the poster around the plants you grow, study or teach about. The facts stay the same. What changes is which plants appear and where.
+You can build the poster around the plants a store stocks, a grower raises or a lab studies. The facts stay the same. What changes is which cultivars appear and where. Treat it as a teaching aid: leave out prices, brands and promotion.
 
-1. **Start a local branch**, such as `git switch -c local/my-poster`. Commit your changes there, and don't push it if the version is private.
-2. **Choose the plants.** Look for each one in [data/cultivars.tsv](data/cultivars.tsv) and [data/entries.tsv](data/entries.tsv). If one is missing, [research it](docs/research-intake.md) and add it first. Match a label to a plant only when you're sure they are the same.
+1. **Start a local branch**, such as `git switch -c local/our-poster`. Commit your changes there, and don't push it if the version is private.
+2. **Choose the plants.** Start from the facility's own list or menu, and note the date. Look for each plant in [data/cultivars.tsv](data/cultivars.tsv) and [data/entries.tsv](data/entries.tsv). If one is missing, [research it](docs/research-intake.md) and add it first. Match a label to a plant only when you're sure they are the same.
 3. **Show or hide them.** In `entries.tsv`, set `placement` to `Map` to draw a plant and `Register` to leave it off. Remove a hidden plant's rows from the next two tables.
 4. **Place them.** Give each new plant a `slot` and `x` in [data/map-layout.tsv](data/map-layout.tsv), and its arrows in [data/map-connectors.tsv](data/map-connectors.tsv). An arrow needs a matching row in [data/relationships.tsv](data/relationships.tsv).
 5. **Set the title line and size.** Change `SUBTITLE` in [src/poster.py](src/poster.py), and use `make SIZE=32x24` for the smaller sheet.
 6. **Build and look.** `make` stops with a reason if a card or arrow doesn't fit. About five extra plants stay easy to read.
 
-To keep it current, merge `main` into your branch now and then, check your plant list again, and rebuild. The [data dictionary](docs/data-dictionary.md) explains every field.
+To keep it current, merge `main` into your branch now and then, check the facility's list again, and rebuild. The [data dictionary](docs/data-dictionary.md) explains every field.
 
-An assistant can do most of this. Try "Make a local version of the poster around these plants, and don't push it."
+An assistant can do most of this. Try "Build a local version of the poster for our business around these plants, and don't push it."
 
 ## Commands
 
