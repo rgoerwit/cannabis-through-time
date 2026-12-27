@@ -25,8 +25,8 @@ SUBTITLE = 'How the plant evolved, was domesticated and became part of human lif
 COVERAGE = 'Coverage through December 2026'
 # The release tag belongs to this exact rendering of the chart. Leave both empty
 # until the first print release. See CONTRIBUTING.md.
-PRINT_RELEASE_TAG = 'print-2026-12-27'
-PRINT_RELEASE_ARTWORK_SHA256 = 'ed4a6f3a1611b1447c9a5fedaa87f85f10e471b6c2535ad546e659ec433864b5'
+PRINT_RELEASE_TAG = 'print-2026-12-27-r2'
+PRINT_RELEASE_ARTWORK_SHA256 = '80d1274c1c243382ad117591e88f8351764292c85f47d1c8014c016452319eca'
 
 FACILITY = open_facility()
 if FACILITY:

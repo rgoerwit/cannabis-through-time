@@ -20,7 +20,7 @@
     "src/facility.py": "922a171005b7c1e9ca36a92ecc5cd712f8534921972dcc493d98f6d18c78adc7",
     "src/lineage_audit.py": "7337bee47ef38f75019a37c3137ff3eb92e8e28adafef8116e495dd1d48e8cf4",
     "src/map_routing.py": "3f64de7c52dfa656ac8853c39fdb32a6c32ace7559aefb92e772bc63b914a967",
-    "src/poster.py": "ec13052ee4793c9424835dd547f04fb1f51408f5b7387a8737f352a052e5c0a0"
+    "src/poster.py": "5852909b23dc5dbc81b403807d0231997cd778ee7eb8365d5a388e4cecefb06f"
   },
   "outputs": {
     "data/reference/chronology.tsv": "8669b29eb22f7ebfc8bb93db28c431c3b4956fa33d5c6ce2c2359666141d6582",
@@ -32,9 +32,9 @@
     "data/reference/ranked-inputs.tsv": "72cce0e28dde55c72c3bc8b1065a5fba2a8a426fe6b1c136abcedefb767c77a6",
     "data/reference/relationships.tsv": "8bc7baf92363d5b3816e1e69d69f725183d6cdc24e00b505408af4f6ce9f428e",
     "data/reference/turning-points.tsv": "0da7b9440e6438672273ce0396be47a042c36edd2a74744b5cb947cb53588e29",
-    "poster/cannabis-through-time.pdf": "1821525c3939dd97803519eaa3b7823ad771d44e7cdca55ba7f918afca31fca8",
-    "poster/cannabis-through-time.svg": "a8e7db7233875a9a5ce813a9d0243e2b7a0314938284cde2a97feaac6942e217",
-    "poster/preview.png": "119cfdf48d2ce3333f0aca223aa7c7ffb899bf7f4d93dcbeb323c4e9d556acbf"
+    "poster/cannabis-through-time.pdf": "50a48ceec9afdac9532f89acb7d32d3a5ef14b70d2a551947afa86d8cef72952",
+    "poster/cannabis-through-time.svg": "a4dc11e283aa0011977abd5c772716e23a9a23e38a0e8b357cc350bdca1bd697",
+    "poster/preview.png": "fef711c973303b1fce545387b4bcfd111f6b5dd6f1b37dd136d7bf259d7f209c"
   },
   "size": "48x32"
 }

@@ -2,6 +2,14 @@
 
 Add one section for each tagged release, newest first, with one to three short bullets about changes a reader can see. See [print releases](CONTRIBUTING.md#print-releases).
 
+## print-2026-12-27-r2
+
+Sixth print edition, 48 × 32 inches.
+
+- Names the person, text or institution behind more cards, with a country or people beside unfamiliar names. Archaeological cards say what was found.
+- Corrects two claims: people in China and Latvia still ate hempseed when the West rediscovered it, and no source links the Ethiopian pipes to the Atlantic crossing, so that arrow is gone.
+- Adds a reading rule beside the dates and fuller labels in the numbered index, where Uruguay replaces the genome count.
+
 ## print-2026-12-27
 
 Fifth print edition, 48 × 32 inches.
