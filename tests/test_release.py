@@ -39,6 +39,10 @@ class ReleaseCheckTests(TestCase):
         self.assertNotEqual(result.returncode, 0, result.stdout)
         self.assertIn(problem, result.stderr)
 
+    def test_a_how_to_title_is_refused(self):
+        self.replace('data/map-layout.tsv', 'Hemp papermaking described', 'How to make hemp paper')
+        self.assert_rejected('hemp_paper_recipe is titled "How to make hemp paper"')
+
     def test_who_must_be_printed_on_the_card(self):
         self.replace('data/map-layout.tsv', 'Gallup poll: 12%', 'Poll: 12%')
         self.assert_rejected('gallup_support records "Gallup" as its who')

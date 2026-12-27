@@ -13,6 +13,6 @@ Work from the repository root. Read [Finding cannabis in old texts](../../../doc
 4. **Read.** Open the original passage. Copy the key words, translate them, and note the edition, page and scan quality. If only a translation or modern study was opened, say so.
 5. **Test.** Confirm the plant. Separate the dates of the event, composition, manuscript and edition. Ask whether the author copied an older book.
 6. **Check.** Have each proposed claim tested against the original by someone who has not seen your reasoning.
-7. **Record.** Follow [add-research](../add-research/SKILL.md) for sources, candidates and competing answers. Then update the guide with new words, libraries, dead ends and unread works.
+7. **Record.** Follow [add-research](../add-research/SKILL.md) for sources, candidates and competing answers. Word a find as something recorded at a date and place: a manual's instructions become “Hemp papermaking described”, not “How to make hemp paper”. Then update the guide with new words, libraries, dead ends and unread works.
 
 Report the finds, the doubts, what was searched without result and what was not opened. Use [update-poster](../update-poster/SKILL.md) only when asked to change the chart.

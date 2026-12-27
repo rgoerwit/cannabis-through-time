@@ -9,7 +9,7 @@ jirzankal	2	1		Burnt cannabis found at graves	Pamirs	Residue in wooden braziers,
 linnaeus	1	0.8				Botanist Linnaeus gives the species its name	Linnaeus	Named by Linnaeus
 lamarck	2	1		C. indica proposed		French naturalist Lamarck names it for drug plants	Lamarck	
 small_cronquist	1	0.3	yes	One species, two subspecies	Canada, US	Small and Cronquist’s 0.3% THC line enters US law later	Small and Cronquist	
-inheritance	1	0.2		THC or CBD is inherited	Netherlands, Italy	Crosses point to one controlling gene region	-	
+inheritance	1	0.2		THC/CBD inheritance traced	Netherlands, Italy	Crosses point to one controlling gene region	-	
 genome_map	0	0		THC and CBD genes mapped	Canada, US	Separate genes, inherited together	-	
 label_test	2	1	yes	“Sativa” vs “Indica” labels	Canada, Netherlands	The labels say little about a plant’s overall DNA	-	
 oshaughnessy_trials	1	0.2		An Indian remedy goes West	Calcutta	Dr. O’Shaughnessy’s trials reach Western medicine	O’Shaughnessy	
@@ -41,7 +41,7 @@ gsc	4	0.5				OG Kush × Durban line?
 gelato	5	1						
 charlottes_web	2	1				Credited to the Stanley brothers. On CNN in 2013	Stanley brothers	
 lowryder	0	0				The Joint Doctor’s autoflower: blooms by age	The Joint Doctor	
-hemp_types	1	0.3		Some hemp has the THC gene		Up to 35% of plants in some varieties	-	
+hemp_types	1	0.3		THC gene found in some hemp		Up to 35% of plants in some varieties	-	
 us_hemp_amended	1	0.95		US tightens hemp limit	US	0.3% now counts THCA. Cap: 0.4 mg THC per container	US	US tightens hemp limit
 dronabinol	1	0.3		Synthetic THC approved	US	For nausea from cancer chemotherapy	US	
 nasem	0	0.6		Medical evidence weighed	US	National Academies: modest help for pain and nausea	National Academies	
@@ -53,7 +53,7 @@ sour_tsunami	0	1				Lawrence Ringo: four years breeding for CBD · Type III	Lawr
 hemp_hearts	1	0.1		West rediscovers hempseed	Canada, US	Hulled “hemp hearts.” Seed still eaten in China, Latvia	-	
 eu_hemp_area	0	0.5			EU	EU figures: 33,020 hectares, up 60% since 2015	EU figures	
 us_hemp_crop	1	1		Fiber leads US hemp acres	US	USDA: 21,693 acres for fiber, 16,880 for flower	USDA	
-strain_names	1	0		Same name, different plant	US	Of 30 store strains, most had a DNA mismatch	-	
+strain_names	1	0		Store strain names tested	US	Of 30 store strains, most had a DNA mismatch	-	
 auto_gene	0	1		Second route to autoflowering	Canada, Ireland	FINOLA and drug autoflowers differ. Ruderalis link unproven	-	
 italian_hemp	0					Farm strains like Carmagnola feed modern breeding	-	
 kentucky_hemp	2				US	Bred from Chinese hemp, now extinct		
@@ -81,8 +81,8 @@ chinese_landraces				Closest kin of the first crop		DNA points to some feral pla
 finola						By Callaway and Laakkonen. Flowers in any day length	Callaway and Laakkonen	
 cloning	0	0		Cloning narrows the pool	-	Identical plants share the same weaknesses	-	
 lushi_sowing	0	0.9				Compendium Lüshi Chunqiu: timing gives tall plants	Lüshi Chunqiu	
-qimin_males	0	0		When to pull the male hemp		Farm manual Qimin Yaoshu: too early, and no seed forms	Qimin Yaoshu	
-anandakanda_ganja	1	0.7				Sanskrit Ānandakanda says so. Sexes were long known	Ānandakanda	
+qimin_males	0	0		Male hemp removal described		Farm manual Qimin Yaoshu: too early, and no seed forms	Qimin Yaoshu	
+anandakanda_ganja	1	0.7		Female hemp’s effects described		Sanskrit Ānandakanda: it intoxicates. Sexes long known	Ānandakanda	
 cairo_uproots	2	0.9				Historian al-Maqrizi: an emir has many users’ teeth pulled	al-Maqrizi	
 henry_hemp_act	0	0.1		Henry VIII orders flax or hemp		A quarter acre per 60 tilled. For linen, not the navy	Henry VIII	
 safavid_ban	1	0.2		Iran’s shah bans cannabis		Shah Tahmasp shuts houses serving it. The ban fails	Shah Tahmasp	
@@ -107,7 +107,7 @@ ruderalis_seed	0	0.8		“Ruderalis” enters seed lists	Netherlands	Dutch firm u
 syriac_galen_hemp	0	0		Hemp in a Syriac drug book	Syria	Translator Sergius: Greek kannabis is Syriac qenpa	Sergius	
 hemp_sackcloth	0	0.1		A holy man wears hemp	Roman East	In a Syriac story, he sells his clothes for the poor	Syriac story	
 slone_retting	1	0.4		Hemp fibers found in lake mud		Likely waste from soaking stalks to free the fiber	-	
-hemp_paper_recipe	2	0.8		How to make hemp paper		An Arabic book for scribes gives the steps	Arabic book	
+hemp_paper_recipe	2	0.8		Hemp papermaking described		An Arabic book for scribes gives the steps	Arabic book	
 awa_hemp	0	0.2		Hemp for each new emperor		Awa province sends cloth for the enthronement rite	Awa province	
 weed_wine_debate	2	1		A tale pits Weed against Wine		Yusuf Amiri’s Turkic tale. They trade insults, neither wins	Yusuf Amiri	
 charlemagne_hemp	0	0.2		Charlemagne counts hemp		Estates must report it each year, like wool	Charlemagne	
