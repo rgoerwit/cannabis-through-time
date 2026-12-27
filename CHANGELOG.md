@@ -2,6 +2,13 @@
 
 Add one section for each tagged release, newest first, with one to three short bullets about changes a reader can see. See [print releases](CONTRIBUTING.md#print-releases).
 
+## print-2026-12-27
+
+Fifth print edition, 48 × 32 inches.
+
+- Corrects the 1690 card from Rheede’s own text: he draws both sexes and calls the male’s leaves stronger.
+- Every other card is the same as in `print-2026-12-25`.
+
 ## project-2026-12-26-r2
 
 Project release. The poster is unchanged from `project-2026-12-26`.
