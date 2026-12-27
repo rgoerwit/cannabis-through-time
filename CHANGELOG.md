@@ -2,6 +2,14 @@
 
 Add one section for each tagged release, newest first, with one to three short bullets about changes a reader can see. See [print releases](CONTRIBUTING.md#print-releases).
 
+## print-2026-12-27-r3
+
+Seventh print edition, 48 × 32 inches.
+
+- Corrects the 2019 vape card: vitamin E acetate was in some illicit THC vapes, not all of them.
+- Corrects the 2024 autoflowering card: there are at least two genetic routes, and a link to ruderalis is unproven.
+- Explains the 1937 tax act, wartime hemp and Schedule I in plainer words.
+
 ## print-2026-12-27-r2
 
 Sixth print edition, 48 × 32 inches.

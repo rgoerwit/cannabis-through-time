@@ -3,16 +3,16 @@
     "data/before-chart.tsv": "80b4be9396fb735153d69bd1524bf43972644309c24ab00b61247ae4a858d86f",
     "data/chemical-types.tsv": "484745a88ba336ec84667c9094798c91df6bb10ebe4a09a0b0f3c7209d3d80e7",
     "data/cultivars.tsv": "adce103959e6d563e0d33730ac1d6d5139c243785674bf8d3f7c6a3d5f39a734",
-    "data/entries.tsv": "cb2f8f91373b445421d13be7af13645765c1821a7e372fcb248faf254a2fafab",
+    "data/entries.tsv": "ba391b77a77cdc972ae28bea3171389f922bfb8860f311115388f179c55a7876",
     "data/lanes.tsv": "8bf7b982f5a6f9f571ed637a3f557a857d9fa3c29c3584fe27e8b7b4b66bb2f7",
     "data/lineage-rows.tsv": "b000a3d5242487a1568f3628b28ed4ebc68c9527e38a7d4a7b239e4e5f52b3a2",
     "data/lineages.tsv": "b2d0febc40bc879e101d6affaa869768c606a2f04fd17a004dc4fa2377d966e6",
     "data/map-connectors.tsv": "b2f1d6d4840e7f8c8ae9418d3cf1d3be0a952d394af38b1a6612a15590502893",
-    "data/map-layout.tsv": "ac04c84c1d6c40337c8d1950bd2c6a571033ed05970e4d167eac07ddf1980f93",
+    "data/map-layout.tsv": "665f2096837ec37f74e34b31998af87ace01822276197db1d10be822405d1ff2",
     "data/market-snapshot.tsv": "b6194a6b87ea779d8c0f4e15b6bdcc58f224dd3bafd033db950ac228a868a6ac",
     "data/periods.tsv": "636e0b2ffa225dda491266c36b6a0b6678f89c804dd5ad818108ce892f386077",
     "data/relationships.tsv": "b304c40d106f955dedfd72a482ef7e1bb96824498637409d9f7513ae91f0bd62",
-    "data/sources.tsv (claim links)": "8bae7641150c03f58e67269696f9b28975fcebdeb3e347ed9b9010ecd6ee8e52",
+    "data/sources.tsv (claim links)": "2195bde8ef1cdb599dbf2bead2e9624052ae669f97101ed7312015a8247f91d4",
     "data/time-bands.tsv": "69d1cee53ab238ac4769e96adf742fda4640348c6be6522f35784685123a07a5",
     "requirements.txt": "dd7fa4b61829b70eb7c68a967dc07e9ec9f10383087082bcb2c4470c188367c4",
     "scripts/export_tables.py": "d96fa867a36e0aaa2a990cdcdf080c8f963a84682e295d69fbfcfd8b656b3f1a",
@@ -20,21 +20,21 @@
     "src/facility.py": "922a171005b7c1e9ca36a92ecc5cd712f8534921972dcc493d98f6d18c78adc7",
     "src/lineage_audit.py": "7337bee47ef38f75019a37c3137ff3eb92e8e28adafef8116e495dd1d48e8cf4",
     "src/map_routing.py": "3f64de7c52dfa656ac8853c39fdb32a6c32ace7559aefb92e772bc63b914a967",
-    "src/poster.py": "5852909b23dc5dbc81b403807d0231997cd778ee7eb8365d5a388e4cecefb06f"
+    "src/poster.py": "fc7591e2c2b182d12776eab40b57b8cc6e0e02e8a176fee7151db50bc3b2c4b3"
   },
   "outputs": {
     "data/reference/chronology.tsv": "8669b29eb22f7ebfc8bb93db28c431c3b4956fa33d5c6ce2c2359666141d6582",
     "data/reference/cultivar-roster.tsv": "2861d2b660909e6865181fcd4fe0a8db1d32349e253045900f243e22c8444b1c",
-    "data/reference/entry-roster.tsv": "9285123db3876a2bdd9529a27bfeafff79a32aa94b735a96d240c5e18c973dd2",
+    "data/reference/entry-roster.tsv": "65292a077c9baf1ce72dc3b2173ee00bf173bb589e37a43be72f154f24798c2e",
     "data/reference/lineage-rows.tsv": "fc6efa672dbde2c198e5c35c263a20ef7b12c8c296746e07a3d3d16666d0ba39",
-    "data/reference/map-entries.tsv": "7324d00a3a8021555f94c8bac82d829bc8b3b00a4dcff2afb1041189c8cec0d6",
+    "data/reference/map-entries.tsv": "0102682cec368209235eeef9481d6bb5c3c402b5b904b0132843678faa87a6d7",
     "data/reference/map-routes.tsv": "82660bbf3f6c8d864b2e7238645b3272cefc6d3bad75b7dd1f82bf2fbf7c9850",
     "data/reference/ranked-inputs.tsv": "72cce0e28dde55c72c3bc8b1065a5fba2a8a426fe6b1c136abcedefb767c77a6",
     "data/reference/relationships.tsv": "8bc7baf92363d5b3816e1e69d69f725183d6cdc24e00b505408af4f6ce9f428e",
     "data/reference/turning-points.tsv": "0da7b9440e6438672273ce0396be47a042c36edd2a74744b5cb947cb53588e29",
-    "poster/cannabis-through-time.pdf": "50a48ceec9afdac9532f89acb7d32d3a5ef14b70d2a551947afa86d8cef72952",
-    "poster/cannabis-through-time.svg": "a4dc11e283aa0011977abd5c772716e23a9a23e38a0e8b357cc350bdca1bd697",
-    "poster/preview.png": "fef711c973303b1fce545387b4bcfd111f6b5dd6f1b37dd136d7bf259d7f209c"
+    "poster/cannabis-through-time.pdf": "4dc2819f36bf4d6e4bd0fbd59be8b001161a28bd452c428b719ec00571a79dac",
+    "poster/cannabis-through-time.svg": "29ad83d2a0cea80f0a730aa218a9886772e2b1aaa744c2cab95fb65116de0db6",
+    "poster/preview.png": "713db831d4d734727fc0b8d586be6fbea172550f7891727fd0f2955f3e86c15c"
   },
   "size": "48x32"
 }
