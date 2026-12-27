@@ -8,7 +8,7 @@
     "data/lineage-rows.tsv": "b000a3d5242487a1568f3628b28ed4ebc68c9527e38a7d4a7b239e4e5f52b3a2",
     "data/lineages.tsv": "b2d0febc40bc879e101d6affaa869768c606a2f04fd17a004dc4fa2377d966e6",
     "data/map-connectors.tsv": "3cf59330b82a2c0d0c97835e63fb2a91cdbfd92ed555e67f21eb1180a23a65f2",
-    "data/map-layout.tsv": "7fb155fa1e213a9da34814805f20aa8fa651ce5d4779188cbfddf0a70a0aac8a",
+    "data/map-layout.tsv": "3036505b672a9294b6dd5f6db8882a5497e84e0390858ed87b94075944f369c1",
     "data/market-snapshot.tsv": "b6194a6b87ea779d8c0f4e15b6bdcc58f224dd3bafd033db950ac228a868a6ac",
     "data/periods.tsv": "636e0b2ffa225dda491266c36b6a0b6678f89c804dd5ad818108ce892f386077",
     "data/relationships.tsv": "8af794975a9f46ad2eec0f1f9ac72bfb8f0958ab6e558c0516afd86afa121a91",
@@ -16,25 +16,25 @@
     "data/time-bands.tsv": "69d1cee53ab238ac4769e96adf742fda4640348c6be6522f35784685123a07a5",
     "requirements.txt": "dd7fa4b61829b70eb7c68a967dc07e9ec9f10383087082bcb2c4470c188367c4",
     "scripts/export_tables.py": "d96fa867a36e0aaa2a990cdcdf080c8f963a84682e295d69fbfcfd8b656b3f1a",
-    "src/content.py": "00775a47205ab337cc4d30cc97e387c28eb67b8843631c8af067775b33dfc2fc",
+    "src/content.py": "0c9c0231f4c7660d6fe5964cd0d579dbd79db7907b1e7610f612f9c374d88b2e",
     "src/facility.py": "922a171005b7c1e9ca36a92ecc5cd712f8534921972dcc493d98f6d18c78adc7",
     "src/lineage_audit.py": "991a0f16398940d7ac8c9277ccaf09825ad4090f9b87c40f8700452d243ee0a0",
     "src/map_routing.py": "3f64de7c52dfa656ac8853c39fdb32a6c32ace7559aefb92e772bc63b914a967",
-    "src/poster.py": "674900a5a1269f48e6f785933993184f72e5ed5442fc422c28e38cb03a39cc73"
+    "src/poster.py": "0a071655afdad2e5235f2c720df48d3c155b66c50777e6423f207cd37655e565"
   },
   "outputs": {
     "data/reference/chronology.tsv": "8669b29eb22f7ebfc8bb93db28c431c3b4956fa33d5c6ce2c2359666141d6582",
     "data/reference/cultivar-roster.tsv": "2861d2b660909e6865181fcd4fe0a8db1d32349e253045900f243e22c8444b1c",
     "data/reference/entry-roster.tsv": "80600238cd49381843c64adf57525b772f8350f37dc3474c9988302e6252b93e",
     "data/reference/lineage-rows.tsv": "fc6efa672dbde2c198e5c35c263a20ef7b12c8c296746e07a3d3d16666d0ba39",
-    "data/reference/map-entries.tsv": "44e607ea021e37b71e20ae7d327beb620fe5ff53926914a6c2926f28538f4a61",
+    "data/reference/map-entries.tsv": "f09d7bf04b047295f6197cde85eb33743b67d68bfe0436e5621a4763d2aca599",
     "data/reference/map-routes.tsv": "85b9acfc3d8e72b475a044577e78faa910c9d3a9d47c566c0db73c2eb1669936",
     "data/reference/ranked-inputs.tsv": "9385a036d4a2c9407fa448620276464e288616b1b7f9238bcb244186f7f74b83",
     "data/reference/relationships.tsv": "d40d39a4732c49cbc5a46c5865de20f3514c295c91d12a0c660c282ceb5d7d48",
     "data/reference/turning-points.tsv": "900f7be5644b3cf04cf67edb09dad861982e735b38767ae96f439d1ea78c1257",
-    "poster/cannabis-through-time.pdf": "e83fcc29a3672add66a664a882f5f3eb4b44d58deee72f7288614680bbe1653b",
-    "poster/cannabis-through-time.svg": "5c43bd79a70afca8707e79aba911220fbbe35b99c146ba1d8810bd1a9bf6e0fb",
-    "poster/preview.png": "f4f39a72fa53e2dd47f8fe83dd1ad962a9080b4bc468bf0af7a40c1776f5939f"
+    "poster/cannabis-through-time.pdf": "d39653d15ed739d4dc5235024cbdb61efa8b069fd40851fef7628fd47c467bcb",
+    "poster/cannabis-through-time.svg": "8725caaf832fd23cb81f2999a2e0eecc7501d26e789e85273dbd0f1d78c8a248",
+    "poster/preview.png": "cd721eb2c23ad041e537deb8477ca968232b77d423e66c6683efde2b38f7d5f9"
   },
   "size": "48x32"
 }

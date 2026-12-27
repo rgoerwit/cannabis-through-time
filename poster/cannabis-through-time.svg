@@ -790,21 +790,21 @@
 <rect x="866" y="530" width="3" height="20" rx="1" fill="#325D83" stroke="none" stroke-width="0"/>
 <text x="873" y="532.4444444444445" fill="#325D83" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">before 536 · Syria · D</text>
 <text x="873" y="544.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Hemp in a Syriac drug book</text>
-<text x="873" y="553.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.89" font-weight="normal" text-anchor="start">Translator equates Greek kannabis with local qenpa</text>
+<text x="873" y="553.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.97" font-weight="normal" text-anchor="start">Translator Sergius: Greek kannabis is Syriac qenpa</text>
 </g>
 <g id="entry-anandakanda_ganja">
 <rect x="864" y="564" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="866" y="570" width="3" height="20" rx="1" fill="#325D83" stroke="none" stroke-width="0"/>
 <text x="873" y="572.4444444444445" fill="#325D83" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 12th–14th c. · India · D</text>
 <text x="873" y="584.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Female hemp intoxicates</text>
-<text x="873" y="593.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.89" font-weight="normal" text-anchor="start">A Sanskrit text says so. The sexes were long known</text>
+<text x="873" y="593.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.32" font-weight="normal" text-anchor="start">Sanskrit Ānandakanda says so. Sexes were long known</text>
 </g>
 <g id="entry-hortus_malabaricus">
 <rect x="1104" y="524" width="184" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="1106" y="530" width="3" height="20" rx="1" fill="#325D83" stroke="none" stroke-width="0"/>
 <text x="1113" y="532.4444444444445" fill="#325D83" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1690 · India · D</text>
 <text x="1113" y="544.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.61" font-weight="bold" text-anchor="start">Dutch book on Indian hemp</text>
-<text x="1113" y="553.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.32" font-weight="normal" text-anchor="start">Draws both sexes. Calls the male’s leaves stronger</text>
+<text x="1113" y="553.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="6.95" font-weight="normal" text-anchor="start">Rheede draws both sexes. Calls male leaves stronger</text>
 </g>
 <g id="entry-linnaeus">
 <rect x="1104" y="564" width="184" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -836,7 +836,7 @@
 <rect x="1946" y="570" width="3" height="20" rx="1" fill="#325D83" stroke="none" stroke-width="0"/>
 <text x="1953" y="572.4444444444445" fill="#325D83" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1976 · Canada, US · D</text>
 <text x="1953" y="584.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">One species, two subspecies</text>
-<text x="1953" y="593.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Its 0.3% THC line later enters US law</text>
+<text x="1953" y="593.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.23" font-weight="normal" text-anchor="start">Small and Cronquist’s 0.3% THC line enters US law later</text>
 </g>
 <g id="entry-ruderalis_seed">
 <rect x="2072" y="524" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -901,7 +901,7 @@
 <rect x="618" y="730" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
 <text x="625" y="732.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">Han-era account · China · D</text>
 <text x="625" y="744.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Hemp, one of five key grains</text>
-<text x="625" y="753.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Its seed is on a Han scholar’s list. Others differ</text>
+<text x="625" y="753.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.13" font-weight="normal" text-anchor="start">Scholar Zheng Xuan lists its seed. Other lists differ</text>
 </g>
 <g id="entry-hemp_sackcloth">
 <rect x="864" y="644" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -966,7 +966,7 @@
 <rect x="1750.2222222222222" y="685.3333333333334" width="23.11111111111111" height="8.444444444444445" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
 <text x="1761.7777777777778" y="692.17" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.43" font-weight="bold" text-anchor="middle" data-target="p1">P1</text>
 <text x="1585" y="704.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Fibrimon</text>
-<text x="1585" y="713.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.01" font-weight="normal" text-anchor="start">Each plant is male and female, so all ripen together</text>
+<text x="1585" y="713.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.06" font-weight="normal" text-anchor="start">By von Sengbusch. Male-and-female plants ripen together</text>
 </g>
 <g id="entry-kompolti">
 <rect x="1584" y="644" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
@@ -975,7 +975,7 @@
 <rect x="1758.2222222222222" y="645.3333333333334" width="23.11111111111111" height="8.444444444444445" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
 <text x="1769.7777777777778" y="652.17" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.43" font-weight="bold" text-anchor="middle" data-target="p1">P1</text>
 <text x="1593" y="664.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Kompolti</text>
-<text x="1593" y="673.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Bred for fiber: rope and technical fabric</text>
+<text x="1593" y="673.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.54" font-weight="normal" text-anchor="start">By Hungary’s GATE institute: rope and technical fabric</text>
 </g>
 <g id="entry-felina">
 <rect x="1624" y="724" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
@@ -985,7 +985,7 @@
 <text x="1809.7777777777778" y="732.17" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.43" font-weight="bold" text-anchor="middle" data-target="p1">P1</text>
 <circle cx="1791.11" cy="729.7777777777778" r="3.022222222222222" fill="#3E8E41" stroke="#3E8E41" stroke-width="0.5"/>
 <text x="1633" y="744.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Félina</text>
-<text x="1633" y="753.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Each plant is male and female. Seed still on sale</text>
+<text x="1633" y="753.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.09" font-weight="normal" text-anchor="start">By French seed group FNPC: each plant male and female</text>
 </g>
 <g id="entry-soviet_hemp_collection">
 <rect x="2016" y="644" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1001,7 +1001,7 @@
 <rect x="2302.222222222222" y="725.3333333333334" width="23.11111111111111" height="8.444444444444445" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
 <text x="2313.777777777778" y="732.17" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.43" font-weight="bold" text-anchor="middle" data-target="p1">P1</text>
 <text x="2137" y="744.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">FINOLA</text>
-<text x="2137" y="753.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.35" font-weight="normal" text-anchor="start">Grown for seed. Flowers whatever the day length</text>
+<text x="2137" y="753.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.42" font-weight="normal" text-anchor="start">By Callaway and Laakkonen. Flowers in any day length</text>
 </g>
 <g id="entry-hemp_hearts">
 <rect x="2392" y="684" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1024,14 +1024,14 @@
 <rect x="3034" y="650" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
 <text x="3041" y="652.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2022 · EU · D</text>
 <text x="3041" y="664.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">European fiber hemp</text>
-<text x="3041" y="673.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">33,020 hectares, up 60% since 2015</text>
+<text x="3041" y="673.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">EU figures: 33,020 hectares, up 60% since 2015</text>
 </g>
 <g id="entry-us_hemp_crop">
 <rect x="3176" y="684" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="3178" y="690" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
 <text x="3185" y="692.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2025 · US · D</text>
 <text x="3185" y="704.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Fiber leads US hemp acres</text>
-<text x="3185" y="713.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">21,693 acres for fiber, 16,880 for flower</text>
+<text x="3185" y="713.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">USDA: 21,693 acres for fiber, 16,880 for flower</text>
 </g>
 <g id="entry-tunnug">
 <rect x="568" y="764" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1066,14 +1066,14 @@
 <rect x="866" y="810" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
 <text x="873" y="812.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 1320 · Africa (Ethiopia) · C</text>
 <text x="873" y="824.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Smoking practiced</text>
-<text x="873" y="833.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Perhaps local practices applied to cannabis</text>
+<text x="873" y="833.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.93" font-weight="normal" text-anchor="start">Residue in two water-pipe bowls from Lalibela Cave</text>
 </g>
 <g id="entry-weed_wine_debate">
 <rect x="864" y="844" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="866" y="850" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
 <text x="873" y="852.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">early 1400s · Central Asia · D</text>
 <text x="873" y="864.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.84" font-weight="bold" text-anchor="start">A tale pits Weed against Wine</text>
-<text x="873" y="873.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">In Turkic. They trade insults, and neither wins</text>
+<text x="873" y="873.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.26" font-weight="normal" text-anchor="start">Yusuf Amiri’s Turkic tale. They trade insults, neither wins</text>
 </g>
 <g id="entry-nanak_bhang">
 <rect x="1104" y="764" width="184" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1087,7 +1087,7 @@
 <rect x="1106" y="850" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
 <text x="1113" y="852.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1714 · England · D</text>
 <text x="1113" y="864.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">A hempseed love charm</text>
-<text x="1113" y="873.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">In a poem, a girl sows it to find her true love</text>
+<text x="1113" y="873.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.14" font-weight="normal" text-anchor="start">English poet John Gay: a girl sows it to find true love</text>
 </g>
 <g id="entry-africa_atlantic">
 <rect x="1336" y="804" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1101,7 +1101,7 @@
 <rect x="1626" y="810" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
 <text x="1633" y="812.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1969–2025 · US · D</text>
 <text x="1633" y="824.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">US support for legalizing</text>
-<text x="1633" y="833.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">12% in favor in 1969, 64% in 2025</text>
+<text x="1633" y="833.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Gallup poll: 12% in favor in 1969, 64% in 2025</text>
 </g>
 <g id="entry-dioscorides_hemp">
 <rect x="616" y="884" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1115,7 +1115,7 @@
 <rect x="618" y="930" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
 <text x="625" y="932.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1st–2nd c. CE · China · D</text>
 <text x="625" y="944.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.6" font-weight="bold" text-anchor="start">Cannabis in Chinese medicine</text>
-<text x="625" y="953.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Its drug, mafen: male plant, fruit or flower?</text>
+<text x="625" y="953.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.87" font-weight="normal" text-anchor="start">In an early herbal, mafen: male plant, fruit or flower?</text>
 </g>
 <g id="entry-tomb_childbirth">
 <rect x="616" y="964" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1136,14 +1136,14 @@
 <rect x="866" y="930" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
 <text x="873" y="932.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 12th–14th c. · India · D</text>
 <text x="873" y="944.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Nine stages of intoxication</text>
-<text x="873" y="953.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.83" font-weight="normal" text-anchor="start">Sanskrit text on taking too much: red eyes to fainting</text>
+<text x="873" y="953.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.63" font-weight="normal" text-anchor="start">Sanskrit Ānandakanda on excess: red eyes to fainting</text>
 </g>
 <g id="entry-amasiatsi_hashish">
 <rect x="864" y="964" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="866" y="970" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
 <text x="873" y="972.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">begun 1478 · Anatolia · D</text>
-<text x="873" y="984.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Physician weighs hashish</text>
-<text x="873" y="993.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.46" font-weight="normal" text-anchor="start">Armenian “Useless for the Ignorant”(?): joy or madness</text>
+<text x="873" y="984.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="11.57" font-weight="bold" text-anchor="start">Armenian doctor weighs hashish</text>
+<text x="873" y="993.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.25" font-weight="normal" text-anchor="start">Amirdovlat, “Useless for the Ignorant”(?): joy or madness</text>
 </g>
 <g id="entry-orta_bhang">
 <rect x="1104" y="884" width="184" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1171,7 +1171,7 @@
 <rect x="1618" y="890" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
 <text x="1625" y="892.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1964 · Israel · C</text>
 <text x="1625" y="904.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">THC structure published</text>
-<text x="1625" y="913.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.33" font-weight="normal" text-anchor="start">Chemists pin down the main intoxicant in hashish</text>
+<text x="1625" y="913.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.29" font-weight="normal" text-anchor="start">By chemists Gaoni and Mechoulam. The main intoxicant</text>
 <path d="M 1607.44 885.00 L 1615.00 877.44 L 1622.56 885.00 L 1615.00 892.56 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="1615" y="887.78" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.93" font-weight="bold" text-anchor="middle">8</text>
 </g>
@@ -1217,7 +1217,7 @@
 <rect x="2542.222222222222" y="925.3333333333334" width="23.11111111111111" height="8.444444444444445" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
 <text x="2553.777777777778" y="932.17" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.43" font-weight="bold" text-anchor="middle" data-target="p9">P9</text>
 <text x="2377" y="944.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cannatonic</text>
-<text x="2377" y="953.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Early CBD-rich plant · Type II</text>
+<text x="2377" y="953.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Resin Seeds’ early CBD-rich plant · Type II</text>
 </g>
 <g id="entry-harlequin">
 <rect x="2368" y="964" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
@@ -1233,7 +1233,7 @@
 <rect x="2814.222222222222" y="885.3333333333334" width="23.11111111111111" height="8.444444444444445" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
 <text x="2825.777777777778" y="892.17" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.43" font-weight="bold" text-anchor="middle" data-target="p9">P9</text>
 <text x="2649" y="904.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Sour Tsunami</text>
-<text x="2649" y="913.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Four years of breeding for CBD · Type III</text>
+<text x="2649" y="913.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.44" font-weight="normal" text-anchor="start">Lawrence Ringo: four years breeding for CBD · Type III</text>
 </g>
 <g id="entry-acdc">
 <rect x="2640" y="924" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
@@ -1251,7 +1251,7 @@
 <rect x="2814.222222222222" y="965.3333333333334" width="23.11111111111111" height="8.444444444444445" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
 <text x="2825.777777777778" y="972.17" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.43" font-weight="bold" text-anchor="middle" data-target="p9">P9</text>
 <text x="2649" y="984.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Charlotte’s Web</text>
-<text x="2649" y="993.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Featured in a 2013 CNN story</text>
+<text x="2649" y="993.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.27" font-weight="normal" text-anchor="start">Credited to the Stanley brothers. On CNN in 2013</text>
 </g>
 <g id="entry-cbd_trial">
 <rect x="2912" y="924" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1272,12 +1272,12 @@
 <rect x="3058" y="890" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
 <text x="3065" y="892.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2017 · US · D</text>
 <text x="3065" y="904.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Medical evidence weighed</text>
-<text x="3065" y="913.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Modest help for pain, nausea and spasticity</text>
+<text x="3065" y="913.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.58" font-weight="normal" text-anchor="start">National Academies: modest help for pain and nausea</text>
 </g>
 <g id="entry-white_cbg">
 <rect x="3176" y="924" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#192B2B" stroke-width="1.9"/>
 <rect x="3178" y="930" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
-<text x="3185" y="932.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">by 2020 · R</text>
+<text x="3185" y="932.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">by 2020 · Oregon · R</text>
 <text x="3185" y="944.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">White CBG</text>
 <text x="3185" y="953.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">CBG leads, little THC · Oregon CBD</text>
 </g>
@@ -1286,7 +1286,7 @@
 <rect x="3178" y="970" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
 <text x="3185" y="972.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2022–25 · Minnesota · D</text>
 <text x="3185" y="984.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Patients mostly inhale</text>
-<text x="3185" y="993.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">76% of buys are inhaled. Pain is the top reason</text>
+<text x="3185" y="993.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.47" font-weight="normal" text-anchor="start">State data: 76% of buys inhaled. Pain is the top reason</text>
 </g>
 <g id="entry-south_asian">
 <rect x="1352" y="1052" width="168" height="40" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1798,21 +1798,21 @@
 <rect x="618" y="1346" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
 <text x="625" y="1348.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 239 BCE · China · D</text>
 <text x="625" y="1360.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Hemp sown in season</text>
-<text x="625" y="1369.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Good timing gives tall plants and even fiber</text>
+<text x="625" y="1369.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.93" font-weight="normal" text-anchor="start">Compendium Lüshi Chunqiu: timing gives tall plants</text>
 </g>
 <g id="entry-qimin_males">
 <rect x="864" y="1340" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="866" y="1346" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
 <text x="873" y="1348.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">6th c. CE · China · D</text>
 <text x="873" y="1360.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">When to pull the male hemp</text>
-<text x="873" y="1369.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Farm manual: too early, and no seed forms</text>
+<text x="873" y="1369.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.09" font-weight="normal" text-anchor="start">Farm manual Qimin Yaoshu: too early, and no seed forms</text>
 </g>
 <g id="entry-nabataean_hemp">
 <rect x="864" y="1380" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="866" y="1386" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
 <text x="873" y="1388.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">translated 903–904 · Iraq · D</text>
 <text x="873" y="1400.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">A farm book on sowing hemp</text>
-<text x="873" y="1409.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Late winter, in damp soil. Greek advice matches</text>
+<text x="873" y="1409.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.81" font-weight="normal" text-anchor="start">Iraq’s “Nabataean Agriculture”: late winter, damp soil</text>
 </g>
 <g id="entry-linnaeus_hemp_test">
 <rect x="1104" y="1380" width="184" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1858,7 +1858,7 @@
 <text x="2377" y="1360.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Lowryder</text>
 <path d="M 2416.83 1345.78 L 2425.83 1345.78" fill="none" stroke="#245475" stroke-width="1.4400000000000002" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.5 2"/>
 <text x="2428.826103515625" y="1348.4444444444443" fill="#245475" font-family="Arial, sans-serif" font-size="7.82" font-weight="bold" text-anchor="start" data-target="entry-autoflower">A from C. ruderalis named</text>
-<text x="2377" y="1369.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Autoflower. Northern Lights × “Mexican Rudy”</text>
+<text x="2377" y="1369.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">The Joint Doctor’s autoflower: blooms by age</text>
 </g>
 <g id="entry-sinsemilla">
 <rect x="2368" y="1380" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1909,7 +1909,7 @@
 <rect x="3178" y="1386" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
 <text x="3185" y="1388.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">by 2021 · Oregon · D</text>
 <text x="3185" y="1400.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Hemp bred to set less seed</text>
-<text x="3185" y="1409.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Three sets of chromosomes instead of two</text>
+<text x="3185" y="1409.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.06" font-weight="normal" text-anchor="start">From Oregon CBD: three chromosome sets instead of two</text>
 </g>
 <g id="entry-charlemagne_hemp">
 <rect x="864" y="1420" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1923,28 +1923,28 @@
 <rect x="866" y="1466" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
 <text x="873" y="1468.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 1250 · Egypt · D</text>
 <text x="873" y="1480.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Hashish taxed in Egypt</text>
-<text x="873" y="1489.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">A later chronicler reports it, and sales near Cairo</text>
+<text x="873" y="1489.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.83" font-weight="normal" text-anchor="start">Reported much later by Egyptian historian al-Maqrizi</text>
 </g>
 <g id="entry-cairo_uproots">
 <rect x="864" y="1500" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="866" y="1506" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
 <text x="873" y="1508.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 1378 · Egypt · D</text>
 <text x="873" y="1520.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cairo uproots its hemp</text>
-<text x="873" y="1529.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">An emir also has many users’ teeth pulled</text>
+<text x="873" y="1529.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.15" font-weight="normal" text-anchor="start">Historian al-Maqrizi: an emir has many users’ teeth pulled</text>
 </g>
 <g id="entry-henry_hemp_act">
 <rect x="1104" y="1420" width="184" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="1106" y="1426" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
 <text x="1113" y="1428.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1533 · England · D</text>
-<text x="1113" y="1440.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="11.76" font-weight="bold" text-anchor="start">Farms must sow flax or hemp</text>
+<text x="1113" y="1440.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="11.67" font-weight="bold" text-anchor="start">Henry VIII orders flax or hemp</text>
 <text x="1113" y="1449.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.47" font-weight="normal" text-anchor="start">A quarter acre per 60 tilled. For linen, not the navy</text>
 </g>
 <g id="entry-safavid_ban">
 <rect x="1104" y="1460" width="184" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="1106" y="1466" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
 <text x="1113" y="1468.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1532–35 · Iran · D</text>
-<text x="1113" y="1480.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">A shah shuts bang houses</text>
-<text x="1113" y="1489.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">They served cannabis. The campaign failed</text>
+<text x="1113" y="1480.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Iran’s shah bans cannabis</text>
+<text x="1113" y="1489.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.06" font-weight="normal" text-anchor="start">Shah Tahmasp shuts houses serving it. The ban fails</text>
 </g>
 <g id="entry-ihdc">
 <rect x="1336" y="1420" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -3078,11 +3078,11 @@
 <text x="55" y="2248" fill="#4B605D" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Doubts: a “?” follows parents or dates that accounts dispute. “Disputed” beside a date means the breeder is disputed. The project lists every source. Not medical or legal advice.</text>
 </g>
 <g id="version-label">
-<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Print edition print-2026-12-27</text>
-<text x="349.27294921875" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
+<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof e56b1ea38ee0 · Based on print-2026-12-27</text>
+<text x="576.98828125" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
 </g>
 <g id="print-provenance">
-<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Print edition print-2026-12-27</text>
-<text x="297.4921875" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Original PDF · https://github.com/rgoerwit/cannabis-through-time/releases/download/print-2026-12-27/cannabis-through-time.pdf</text>
+<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof e56b1ea38ee0 · Based on print-2026-12-27</text>
+<text x="511.8125" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Base edition PDF · https://github.com/rgoerwit/cannabis-through-time/releases/download/print-2026-12-27/cannabis-through-time.pdf</text>
 </g>
 </svg>

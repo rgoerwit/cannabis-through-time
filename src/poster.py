@@ -15,7 +15,8 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
-from content import (PAGE_POINTS, REPOSITORY_URL, ROOT, SHEET_INCHES, SHEET_LABEL, SIZE, STEM, TITLE, UNLISTED, Content,
+from content import (LATEST_PDF_URL, PAGE_POINTS, REPOSITORY_URL, ROOT, SHEET_INCHES, SHEET_LABEL, SIZE, STEM, TITLE, UNLISTED,
+                     Content,
                      joining, mark, named_plants, parse_sequence, split)
 from facility import open_facility
 from map_routing import HEAD_SPREAD, MAP_HEAD_SIZE, MAP_LINE_WIDTH, Router, check_arrivals, check_fan, head_length
@@ -318,9 +319,7 @@ def print_title(entry):
 
 
 def print_place(entry):
-    """Where it happened, for the date line. A dash in map-layout.tsv leaves it off."""
-    place = CONTENT.layout.get(entry, {}).get('print_place') or ENTRIES[entry]['region']
-    return '' if place in ('-', 'Not stated', 'International') else place
+    return CONTENT.printed_place(entry)
 
 
 def pedigree_cards(members, lane, band, rows):
@@ -981,7 +980,9 @@ def version_stamp(d, fingerprint, printed):
         edition, label = f'Working proof {fingerprint[:12]}', 'Project'
         if PRINT_RELEASE_TAG:
             edition, label = f'{edition} · Based on {PRINT_RELEASE_TAG}', 'Base edition PDF'
-    url = f'{REPOSITORY_URL}/releases/download/{PRINT_RELEASE_TAG}/{STEM}.pdf' if PRINT_RELEASE_TAG and not FACILITY else REPOSITORY_URL
+    url = f'{REPOSITORY_URL}/releases/download/{PRINT_RELEASE_TAG}/{STEM}.pdf' if PRINT_RELEASE_TAG else REPOSITORY_URL
+    if FACILITY:
+        label, url = 'Main poster', LATEST_PDF_URL  # A facility poster is never published, so point to the one that is.
     d.group('version-label')
     d.text(99, 204, edition, 'strong', 17, NAVY)
     d.text(115+width(edition, 'strong', 17), 204, COVERAGE, 'body', 15, MUTED)

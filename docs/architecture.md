@@ -97,7 +97,8 @@ When a request would add many boxes or lines, explain the cost before editing: s
 
 A reader sees a card for a few seconds and has only its words. The date line prints when and where. The title and note should then answer two questions: who did what, and what does that show about how people used or understood the plant?
 
-- Name the actor or the kind of source, such as a Chinese doctor, a Sanskrit text or a farm manual. Give a name with a role: “French naturalist Lamarck”.
+- Name the actor or the kind of source, such as a Chinese doctor, a Sanskrit text or a farm manual. Give a name with a role: “French naturalist Lamarck”. When few readers would know the name, put the country or people beside it: “Iran’s shah” in the title, “Shah Tahmasp” in the note.
+- A named text, poll or dug-up object can answer “who”. Record the printed words in the `who` field of `map-layout.tsv`. `make research` lists cards that leave out who or where.
 - Explain a foreign or technical word, or leave it out.
 - Cut a colorful detail that needs a story the card can't tell.
 - Say what is in dispute. “Male plant, fruit or flower?” tells a reader more than “debated”.

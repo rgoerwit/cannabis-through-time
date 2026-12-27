@@ -32,6 +32,10 @@ def main():
         if row['assessment'] == 'Preferred' and row['field'] == 'Date' and entry and row['value'] != entry['date_label']:
             print(f"  Review {row['claim_id']}: preferred {row['value']} differs from chart label {entry['date_label']}.")
 
+    print('\nCards that do not answer (see "Write each card for a stranger" in docs/architecture.md):')
+    for question, keys in content.unanswered().items():
+        print(f"  {question + '?':<7} {', '.join(keys) or 'none'}")
+
     print('\nDraft entries that need a source read directly:')
     for key, row in content.entries.items():
         if row['status'] == 'draft':

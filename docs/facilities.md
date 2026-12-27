@@ -65,6 +65,8 @@ A plant needs a recorded parent or descendant to go on the family tree. About fi
 
 The plants on the menu decide what appears, never how it's described. Leave out prices, offers, product brands and "best seller" claims. Print a place's name only if it agrees.
 
+The footer prints the address of the main poster's latest print edition on GitHub, since a facility poster has no public copy.
+
 ## Fine tuning
 
 The files in `data/` are tables with one tab between fields.
