@@ -14,5 +14,5 @@ Read `.agents/skills/update-poster/SKILL.md` and follow its steps. It is the sha
 For Claude:
 
 - Check every tab when editing a TSV. A row with the wrong number of fields stops the build with its line number.
-- After `make`, open `build/preview.png` with Read. Then crop the changed region from the PDF at full scale and look at that too.
+- After `make`, open `build/preview.png` with Read. Then crop the changed region from the PDF at full scale and look at that too. After `make sizes`, the two previews are `build/48x32/preview.png` and `build/32x24/preview.png`.
 - If the user sent a photo of a marked-up print, list your reading of each mark before editing, and ask only about marks that could change the result.

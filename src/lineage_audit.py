@@ -65,6 +65,10 @@ def check_artwork(content, groups):
     expect(drawn_entries == content.on_map(), 'map entries differ from entries.tsv')
     routes = {f"edge-{row['source_id']}-{row['target_id']}" for row in content.connectors if row['style'] == 'Route'}
     expect({key for key in groups if key.startswith('edge-')} == routes, 'map routes differ from map-connectors.tsv')
+    for entry in content.on_map():
+        who = content.layout.get(entry, {}).get('who', '')
+        printed = ' '.join(node.text or '' for node in groups[f'entry-{entry}'].iter() if node.tag.endswith('text'))
+        expect(who in ('', '-') or who in ' '.join(printed.split()), f'{entry} does not print its who, "{who}"')
     for row in content.connectors:
         if row['style'] == 'Route':
             continue

@@ -41,8 +41,9 @@
 <text x="58" y="290" fill="#4B605D" font-family="Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start">c. 87 million years ago</text>
 </g>
 <g id="Periods">
-<text x="58" y="334" fill="#245A55" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start">PERIODS OVERLAP</text>
-<text x="58" y="350" fill="#4B605D" font-family="Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start">Broken ends are approximate.</text>
+<text x="58" y="318" fill="#245A55" font-family="Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="start">TIME RUNS LEFT TO RIGHT</text>
+<text x="58" y="334" fill="#4B605D" font-family="Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start">Within a time band, go by the card’s date.</text>
+<text x="58" y="350" fill="#4B605D" font-family="Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="start">Periods overlap. Broken ends: approximate.</text>
 <rect x="320.3" y="264" width="203.7" height="15" rx="0" fill="#22675D" stroke="none" stroke-width="1"/>
 <rect x="528.0" y="264" width="8" height="15" rx="0" fill="#22675D" stroke="none" stroke-width="1"/>
 <rect x="539.0" y="264" width="4" height="15" rx="0" fill="#22675D" stroke="none" stroke-width="1"/>
@@ -103,7 +104,7 @@
 <g id="turning-divergence">
 <path d="M 699.00 240.00 L 712.00 227.00 L 725.00 240.00 L 712.00 253.00 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="712.0" y="244.78" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="13.65" font-weight="bold" text-anchor="middle" data-target="entry-divergence">3</text>
-<text x="730.0" y="237" fill="#192B2B" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" data-target="entry-divergence">Types diverge</text>
+<text x="730.0" y="237" fill="#192B2B" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" data-target="entry-divergence">Hemp and drug types diverge</text>
 <text x="730.0" y="253" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">c. 4,000 years ago</text>
 </g>
 <g id="turning-linnaeus">
@@ -142,29 +143,29 @@
 <text x="1883" y="237" fill="#192B2B" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" data-target="entry-skunk1">Skunk #1 hybrid</text>
 <text x="1883" y="253" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">late 1970s</text>
 </g>
-<g id="turning-potency">
+<g id="turning-uruguay">
 <path d="M 2352.00 240.00 L 2365.00 227.00 L 2378.00 240.00 L 2365.00 253.00 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="2365" y="243.91" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11.18" font-weight="bold" text-anchor="middle" data-target="entry-potency">10</text>
-<text x="2383" y="237" fill="#192B2B" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" data-target="entry-potency">Average THC triples</text>
-<text x="2383" y="253" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">1995–2014</text>
+<text x="2365" y="243.91" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11.18" font-weight="bold" text-anchor="middle" data-target="entry-uruguay">10</text>
+<text x="2383" y="237" fill="#192B2B" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" data-target="entry-uruguay">Uruguay legalizes</text>
+<text x="2383" y="253" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">2013</text>
+</g>
+<g id="turning-potency">
+<path d="M 2539.96 240.00 L 2552.96 227.00 L 2565.96 240.00 L 2552.96 253.00 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2552.96" y="243.91" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11.18" font-weight="bold" text-anchor="middle" data-target="entry-potency">11</text>
+<text x="2570.96" y="237" fill="#192B2B" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" data-target="entry-potency">Average THC triples in US seizures</text>
+<text x="2570.96" y="253" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">1995–2014</text>
 </g>
 <g id="turning-us_law">
 <path d="M 2872.00 240.00 L 2885.00 227.00 L 2898.00 240.00 L 2885.00 253.00 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="2885" y="243.91" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11.18" font-weight="bold" text-anchor="middle" data-target="entry-us_law">11</text>
+<text x="2885" y="243.91" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11.18" font-weight="bold" text-anchor="middle" data-target="entry-us_law">12</text>
 <text x="2903" y="237" fill="#192B2B" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" data-target="entry-us_law">US redefines hemp</text>
 <text x="2903" y="253" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">2018</text>
 </g>
-<g id="turning-pangenome">
-<path d="M 3054.36 240.00 L 3067.36 227.00 L 3080.36 240.00 L 3067.36 253.00 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="3067.36" y="243.91" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11.18" font-weight="bold" text-anchor="middle" data-target="entry-pangenome">12</text>
-<text x="3085.36" y="237" fill="#192B2B" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" data-target="entry-pangenome">193 genomes</text>
-<text x="3085.36" y="253" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">2025</text>
-</g>
 <g id="turning-us_hemp_amended">
-<path d="M 3193.34 240.00 L 3206.34 227.00 L 3219.34 240.00 L 3206.34 253.00 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="3206.34" y="243.91" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11.18" font-weight="bold" text-anchor="middle" data-target="entry-us_hemp_amended">13</text>
-<text x="3224.34" y="237" fill="#192B2B" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" data-target="entry-us_hemp_amended">US tightens hemp limit</text>
-<text x="3224.34" y="253" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">2025–26</text>
+<path d="M 3138.00 240.00 L 3151.00 227.00 L 3164.00 240.00 L 3151.00 253.00 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="3151.0" y="243.91" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11.18" font-weight="bold" text-anchor="middle" data-target="entry-us_hemp_amended">13</text>
+<text x="3169.0" y="237" fill="#192B2B" font-family="Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="start" data-target="entry-us_hemp_amended">US tightens hemp limit</text>
+<text x="3169.0" y="253" fill="#4B605D" font-family="Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start">2025–26</text>
 </g>
 <g id="Time bands and lanes">
 <rect x="54" y="360" width="3346" height="80" rx="0" fill="#F5F1E5" stroke="none" stroke-width="1"/>
@@ -436,10 +437,6 @@
 <path d="M 2681.00 1208.00 L 2688.00 1208.00 L 2688.00 1112.00 L 2877.00 1112.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 2681.00 1208.00 L 2688.00 1208.00 L 2688.00 1112.00 L 2877.00 1112.00" fill="none" stroke="#9A4A2A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 6"/>
 </g>
-<g id="edge-african_pipes-africa_atlantic">
-<path d="M 1065.00 816.00 L 1333.00 816.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M 1065.00 816.00 L 1333.00 816.00" fill="none" stroke="#245475" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 4 1.5 4"/>
-</g>
 <g id="edge-qimin_males-male_removal">
 <path d="M 1065.00 1352.00 L 1333.00 1352.00" fill="none" stroke="#F6F5EA" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 1065.00 1352.00 L 1333.00 1352.00" fill="none" stroke="#80551F" stroke-width="1.98" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
@@ -664,9 +661,6 @@
 <g id="head-gsc-tropicana_cookies">
 <path d="M 2868.00 1116.32 L 2877.00 1112.00 L 2868.00 1107.68 Z" fill="#9A4A2A" stroke="#9A4A2A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g id="head-african_pipes-africa_atlantic">
-<path d="M 1324.00 820.32 L 1333.00 816.00 L 1324.00 811.68" fill="none" stroke="#245475" stroke-width="1.9800000000000002" stroke-linecap="round" stroke-linejoin="round"/>
-</g>
 <g id="head-haze-super_silver_haze">
 <path d="M 2356.00 1068.32 L 2365.00 1064.00 L 2356.00 1059.68 Z" fill="#426158" stroke="#426158" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
@@ -782,8 +776,8 @@
 <rect x="3032" y="484" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="3034" y="490" width="3" height="20" rx="1" fill="#52642F" stroke="none" stroke-width="0"/>
 <text x="3041" y="492.44444444444446" fill="#52642F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2021 · China · G</text>
-<text x="3041" y="504.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Oldest gene pool survives</text>
-<text x="3041" y="513.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Some feral and farm plants are its closest kin</text>
+<text x="3041" y="504.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Closest kin of the first crop</text>
+<text x="3041" y="513.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.87" font-weight="normal" text-anchor="start">DNA points to some feral plants and old farm strains</text>
 </g>
 <g id="entry-syriac_galen_hemp">
 <rect x="864" y="524" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -872,8 +866,6 @@
 <text x="3129" y="572.4444444444445" fill="#325D83" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2025 · G</text>
 <text x="3129" y="584.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">193 genomes compared</text>
 <text x="3129" y="593.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Diverse plants, but little variety in THC genes</text>
-<path d="M 3111.44 565.00 L 3119.00 557.44 L 3126.56 565.00 L 3119.00 572.56 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="3119" y="567.27" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">12</text>
 </g>
 <g id="entry-label_test">
 <rect x="3176" y="604" width="200" height="32" rx="6" fill="#E8EFF4" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1007,8 +999,8 @@
 <rect x="2392" y="684" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="2394" y="690" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
 <text x="2401" y="692.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">since 1998 · Canada, US · R</text>
-<text x="2401" y="704.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Hemp hearts as food</text>
-<text x="2401" y="713.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Hulled seed becomes a packaged food</text>
+<text x="2401" y="704.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">West rediscovers hempseed</text>
+<text x="2401" y="713.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.61" font-weight="normal" text-anchor="start">Hulled “hemp hearts.” Seed still eaten in China, Latvia</text>
 </g>
 <g id="entry-hemp_types">
 <rect x="2944" y="684" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1180,7 +1172,7 @@
 <rect x="1618" y="970" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
 <text x="1625" y="972.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 1970–2021 · Mississippi · D</text>
 <text x="1625" y="984.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="11.14" font-weight="bold" text-anchor="start">Single US farm supplies scientists</text>
-<text x="1625" y="993.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.15" font-weight="normal" text-anchor="start">One legal source, at a university, for over 50 years</text>
+<text x="1625" y="993.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.79" font-weight="normal" text-anchor="start">University of Mississippi, sole legal source 50+ years</text>
 </g>
 <g id="entry-dronabinol">
 <rect x="1944" y="924" width="200" height="32" rx="4" fill="#E5E9EF" stroke="#245475" stroke-width="1.5" stroke-dasharray="4 3"/>
@@ -1840,7 +1832,7 @@
 <rect x="1866" y="1386" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
 <text x="1873" y="1388.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1970s · US · R</text>
 <text x="1873" y="1400.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">US growers go seedless</text>
-<text x="1873" y="1409.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">They pull the males to get stronger flower</text>
+<text x="1873" y="1409.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Males pulled, so no seed and stronger flower</text>
 </g>
 <g id="entry-indoor">
 <rect x="2112" y="1340" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1881,7 +1873,7 @@
 <text x="2649" y="1400.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Average THC triples</text>
 <text x="2649" y="1409.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">THC in seized plants: 4% to 12%, as CBD falls</text>
 <path d="M 2631.44 1381.00 L 2639.00 1373.44 L 2646.56 1381.00 L 2639.00 1388.56 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="2639" y="1383.27" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">10</text>
+<text x="2639" y="1383.27" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">11</text>
 </g>
 <g id="entry-cloning">
 <rect x="2888" y="1340" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -2034,7 +2026,7 @@
 <rect x="2370" y="1426" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
 <text x="2377" y="1428.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1996 · California · D</text>
 <text x="2377" y="1440.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">California medical use</text>
-<text x="2377" y="1449.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Voters say yes after an AIDS-era campaign</text>
+<text x="2377" y="1449.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.06" font-weight="normal" text-anchor="start">Voters pass Prop. 215 after an AIDS-era campaign</text>
 </g>
 <g id="entry-uruguay">
 <rect x="2592" y="1460" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -2042,6 +2034,8 @@
 <text x="2601" y="1468.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2013 · Uruguay · D</text>
 <text x="2601" y="1480.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Uruguay legalizes adult use</text>
 <text x="2601" y="1489.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Modern world’s first: grow, join a club or buy</text>
+<path d="M 2583.44 1461.00 L 2591.00 1453.44 L 2598.56 1461.00 L 2591.00 1468.56 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="2591" y="1463.27" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">10</text>
 </g>
 <g id="entry-us_law">
 <rect x="2888" y="1420" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -2050,7 +2044,7 @@
 <text x="2897" y="1440.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">US law redefines hemp</text>
 <text x="2897" y="1449.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Limits delta-9 THC to 0.3%. Leaves out THCA</text>
 <path d="M 2879.44 1421.00 L 2887.00 1413.44 L 2894.56 1421.00 L 2887.00 1428.56 Z" fill="#A75437" stroke="#FFFCF6" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="2887" y="1423.27" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">11</text>
+<text x="2887" y="1423.27" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="6.5" font-weight="bold" text-anchor="middle">12</text>
 </g>
 <g id="entry-vaping_products_2019">
 <rect x="2888" y="1460" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -3078,11 +3072,11 @@
 <text x="55" y="2248" fill="#4B605D" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Doubts: a “?” follows parents or dates that accounts dispute. “Disputed” beside a date means the breeder is disputed. The project lists every source. Not medical or legal advice.</text>
 </g>
 <g id="version-label">
-<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof 9e2ac3c5ce2a · Based on print-2026-12-27</text>
-<text x="576.05859375" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
+<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof 80d1274c1c24 · Based on print-2026-12-27</text>
+<text x="576.98828125" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
 </g>
 <g id="print-provenance">
-<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof 9e2ac3c5ce2a · Based on print-2026-12-27</text>
-<text x="510.9375" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Base edition PDF · https://github.com/rgoerwit/cannabis-through-time/releases/download/print-2026-12-27/cannabis-through-time.pdf</text>
+<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof 80d1274c1c24 · Based on print-2026-12-27</text>
+<text x="511.8125" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Base edition PDF · https://github.com/rgoerwit/cannabis-through-time/releases/download/print-2026-12-27/cannabis-through-time.pdf</text>
 </g>
 </svg>

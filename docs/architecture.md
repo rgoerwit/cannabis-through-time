@@ -104,6 +104,10 @@ A reader sees a card for a few seconds and has only its words. The date line pri
 - Cut a colorful detail that needs a story the card can't tell.
 - Say what is in dispute. “Male plant, fruit or flower?” tells a reader more than “debated”.
 
+### Read the whole poster
+
+Before a print edition, read the whole sheet as a first-time visitor. Pick one development, such as pollen and seed from China's farm manual to US seedless flower, and follow it across several places and periods. You should be able to tell which lines mean descent, which mean documented influence, and which only compare two things. If two cards suggest a link that no source supports, take the arrow off and keep the idea in the register as `Proposed`.
+
 ### Two sheet sizes
 
 The same tables fill both sheet sizes. Use 48 × 32 inches for wall print and 32 × 24 for a compact preview. Some pedigree text falls below 6 points in the preview. Run `make sizes` after layout changes. Let the user decide any change of default.

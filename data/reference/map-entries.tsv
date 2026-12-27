@@ -4,7 +4,7 @@ oldest_pollen	c. 19.6 million years ago · China · F / Cannabis-like pollen fou
 wild_relatives	2025 · Asia · G / Wild cousins may survive / A DNA study expects them. None found yet	Wild origins	2016–26	3144	404	200	32	Cannabis	verified
 domestication	c. 12,000 years ago · East Asia · G / P1 / East Asian domestication / DNA points to one origin, which is debated / 2	Domestication	10,000 BCE–499 CE	568	484	200	32	Cannabis	verified
 divergence	c. 4,000 years ago · G / P1 / Hemp and drug types diverge / Farmers breed one crop two ways: fiber or drug / 3	Domestication	10,000 BCE–499 CE	616	444	200	32	Cannabis	verified
-chinese_landraces	2021 · China · G / Oldest gene pool survives / Some feral and farm plants are its closest kin	Domestication	2016–26	3032	484	200	32	Cannabis	verified
+chinese_landraces	2021 · China · G / Closest kin of the first crop / DNA points to some feral plants and old farm strains	Domestication	2016–26	3032	484	200	32	Cannabis	verified
 syriac_galen_hemp	before 536 · Syria · D / Hemp in a Syriac drug book / Translator Sergius: Greek kannabis is Syriac qenpa	Names & genomes	500–1499	864	524	200	32	Cannabis	verified
 anandakanda_ganja	c. 12th–14th c. · India · D / Female hemp intoxicates / Sanskrit Ānandakanda says so. Sexes were long known	Names & genomes	500–1499	864	564	200	32	Cannabis	verified
 hortus_malabaricus	1690 · India · D / Dutch book on Indian hemp / Rheede draws both sexes. Calls male leaves stronger	Names & genomes	1500–1799	1104	524	184	32	Cannabis	verified
@@ -16,7 +16,7 @@ ruderalis_seed	1984 · Netherlands · R / “Ruderalis” enters seed lists / Du
 inheritance	2003 · Netherlands, Italy · T / THC or CBD is inherited / Crosses point to one controlling gene region	Names & genomes	1996–2015	2416	564	200	32	Cannabis	verified
 genome_map	2019 · Canada, US · G / THC and CBD genes mapped / Separate genes, inherited together	Names & genomes	2016–26	2888	524	200	32	Cannabis	verified
 strain_names	2019 · US · G / Same name, different plant / Of 30 store strains, most had a DNA mismatch	Names & genomes	2016–26	2888	564	200	32	Cannabis	verified
-pangenome	2025 · G / 193 genomes compared / Diverse plants, but little variety in THC genes / 12	Names & genomes	2016–26	3120	564	200	32	Cannabis	verified
+pangenome	2025 · G / 193 genomes compared / Diverse plants, but little variety in THC genes	Names & genomes	2016–26	3120	564	200	32	Cannabis	verified
 label_test	2021 · Canada, Netherlands · G / “Sativa” vs “Indica” labels / The labels say little about a plant’s overall DNA	Names & genomes	2016–26	3176	604	200	32	Cannabis	verified
 early_seeds	c. 8000 BCE · Japan · F / Seeds uncovered at settlements / Gathered or farmed? Unclear. Chinese finds are later	Fiber, seed & food	10,000 BCE–499 CE	568	644	200	32	Cannabis	verified
 herodotus_hemp	c. 440 BCE · Thrace, Scythia · D / Herodotus on hemp / Greek historian reports hemp cloth and vapor baths	Fiber, seed & food	10,000 BCE–499 CE	608	684	200	32	Cannabis	verified
@@ -34,7 +34,7 @@ kompolti	1954 · Hungary · D / P1 / Kompolti / By Hungary’s GATE institute: r
 felina	1960s · France · D / P1 / Félina / By French seed group FNPC: each plant male and female	Fiber, seed & food	1937–69	1624	724	200	32	Cultivar	verified
 soviet_hemp_collection	1970–95 · Soviet Union · D / Soviet hemp fields shrink / Area halves by 1988. Later a seed bank loses funds	Fiber, seed & food	1970–95	2016	644	200	32	Cannabis	verified
 finola	1995 · Finland · D / P1 / FINOLA / By Callaway and Laakkonen. Flowers in any day length	Fiber, seed & food	1970–95	2128	724	200	32	Cultivar	verified
-hemp_hearts	since 1998 · Canada, US · R / Hemp hearts as food / Hulled seed becomes a packaged food	Fiber, seed & food	1996–2015	2392	684	200	32	Cannabis	reported
+hemp_hearts	since 1998 · Canada, US · R / West rediscovers hempseed / Hulled “hemp hearts.” Seed still eaten in China, Latvia	Fiber, seed & food	1996–2015	2392	684	200	32	Cannabis	reported
 hemp_types	2020 · Europe · G / P1 / Some hemp has the THC gene / Up to 35% of plants in some varieties	Fiber, seed & food	2016–26	2944	684	200	32	Cannabis	verified
 eu_hemp_area	2022 · EU · D / European fiber hemp / EU figures: 33,020 hectares, up 60% since 2015	Fiber, seed & food	2016–26	3032	644	200	32	Cannabis	verified
 us_hemp_crop	2025 · US · D / Fiber leads US hemp acres / USDA: 21,693 acres for fiber, 16,880 for flower	Fiber, seed & food	2016–26	3176	684	200	32	Cannabis	verified
@@ -58,7 +58,7 @@ orta_bhang	1563 · Goa, India · D / Portuguese doctor on bhang / Cannabis users
 hooke_bangue	1689 · England · D / London hears of bhang / Scientist Hooke: cannabis users laugh, sing, forget	Medicine & chemistry	1500–1799	1104	924	184	32	Cannabis	verified
 oshaughnessy_trials	1838 · Calcutta · D / An Indian remedy goes West / Dr. O’Shaughnessy’s trials reach Western medicine	Medicine & chemistry	1800–1936	1336	924	200	32	Cannabis	verified
 thc	1964 · Israel · C / THC structure published / By chemists Gaoni and Mechoulam. The main intoxicant / 8	Medicine & chemistry	1937–69	1616	884	200	32	Cannabis	verified
-federal_research_farm	c. 1970–2021 · Mississippi · D / Single US farm supplies scientists / One legal source, at a university, for over 50 years	Medicine & chemistry	1937–69	1616	964	200	32	Cannabis	verified
+federal_research_farm	c. 1970–2021 · Mississippi · D / Single US farm supplies scientists / University of Mississippi, sole legal source 50+ years	Medicine & chemistry	1937–69	1616	964	200	32	Cannabis	verified
 dronabinol	1985 · US · D / Synthetic THC approved / For nausea from cancer chemotherapy	Medicine & chemistry	1970–95	1944	924	200	32	Related	verified
 cb1	1990 · US · T / THC’s brain receptor cloned / The protein THC acts on in the brain, now called CB1	Medicine & chemistry	1970–95	2016	884	200	32	Related	verified
 anandamide	1992 · Israel, UK · C / Brain’s own THC-like molecule / Anandamide acts on the same receptor as THC	Medicine & chemistry	1970–95	2128	964	200	32	Related	verified
@@ -122,12 +122,12 @@ nabataean_hemp	translated 903–904 · Iraq · D / A farm book on sowing hemp / 
 linnaeus_hemp_test	1760 · Sweden · D / Linnaeus pulls male hemp / The females left alone set no seed	Growing methods	1500–1799	1104	1380	184	32	Cannabis	verified
 male_removal	by 1894 · British India · D / Seedless ganja in Bengal / Growers kept pollen away so no seed would form	Growing methods	1800–1936	1336	1340	200	32	Cannabis	verified
 fiber_field	reported 1913 · US · D / Hemp stalks left in the dew / Weather loosens the fiber from the stalk	Growing methods	1800–1936	1336	1380	200	32	Cannabis	verified
-sinsemilla_1970s	1970s · US · R / US growers go seedless / They pull the males to get stronger flower	Growing methods	1970–95	1864	1380	200	32	Cannabis	reported
+sinsemilla_1970s	1970s · US · R / US growers go seedless / Males pulled, so no seed and stronger flower	Growing methods	1970–95	1864	1380	200	32	Cannabis	reported
 indoor	1986–87 · California · D / More indoor grows seized / 112 in 1986, 167 in 1987, as raids hit outdoor plots	Growing methods	1970–95	2112	1340	200	32	Cannabis	verified
 lowryder	2003 · R / P9 / Lowryder / A from C. ruderalis named / The Joint Doctor’s autoflower: blooms by age	Growing methods	1996–2015	2368	1340	200	32	Cultivar	reported
 sinsemilla	1995–2014 · US · C / Seedless flower takes over / A growing share of what police seize	Growing methods	1996–2015	2368	1380	200	32	Cannabis	verified
 morocco_hybrids	by 2013 · Morocco · R / Hybrids crowd out local kif / Rif growers say the imports give more resin	Growing methods	1996–2015	2640	1340	200	32	Cannabis	reported
-potency	1995–2014 · US · C / Average THC triples / THC in seized plants: 4% to 12%, as CBD falls / 10	Growing methods	1996–2015	2640	1380	200	32	Cannabis	verified
+potency	1995–2014 · US · C / Average THC triples / THC in seized plants: 4% to 12%, as CBD falls / 11	Growing methods	1996–2015	2640	1380	200	32	Cannabis	verified
 cloning	reviewed 2016 · D / Cloning narrows the pool / Identical plants share the same weaknesses	Growing methods	2016–26	2888	1340	200	32	Cannabis	verified
 autoflower_hemp	by 2021 · US · G / Autoflower hemp goes on sale / Flowers by age. Five firms’ seed shares a gene region	Growing methods	2016–26	2888	1380	200	32	Cannabis	verified
 auto_gene	2024 · Canada · G / An autoflowering gene found / It lets plants bloom without waiting for long nights	Growing methods	2016–26	3176	1340	200	32	Cannabis	verified
@@ -148,9 +148,9 @@ camp_raids	from 1983 · California · D / California crop raids / Crews target o
 dutch_seed_trade	early 1980s · Netherlands · R / Dutch sell seed of US lines / Skunk, Haze and Northern Lights, from North America	Law & trade	1970–95	1944	1500	200	32	Cannabis	reported
 paraquat_scare	1978 · Mexico, US · D / Poisoned pot scare / US-backed weedkiller on Mexican crops reaches smokers	Law & trade	1970–95	2096	1420	200	32	Cannabis	verified
 green_merchant	1989 · US · D / Raids on grow suppliers / Operation Green Merchant targets seed and gear sellers	Law & trade	1970–95	2128	1460	200	32	Cannabis	verified
-california_prop215	1996 · California · D / California medical use / Voters say yes after an AIDS-era campaign	Law & trade	1996–2015	2368	1420	200	32	Cannabis	verified
-uruguay	2013 · Uruguay · D / Uruguay legalizes adult use / Modern world’s first: grow, join a club or buy	Law & trade	1996–2015	2592	1460	200	32	Cannabis	verified
-us_law	2018 · US · D / US law redefines hemp / Limits delta-9 THC to 0.3%. Leaves out THCA / 11	Law & trade	2016–26	2888	1420	200	32	Cannabis	verified
+california_prop215	1996 · California · D / California medical use / Voters pass Prop. 215 after an AIDS-era campaign	Law & trade	1996–2015	2368	1420	200	32	Cannabis	verified
+uruguay	2013 · Uruguay · D / Uruguay legalizes adult use / Modern world’s first: grow, join a club or buy / 10	Law & trade	1996–2015	2592	1460	200	32	Cannabis	verified
+us_law	2018 · US · D / US law redefines hemp / Limits delta-9 THC to 0.3%. Leaves out THCA / 12	Law & trade	2016–26	2888	1420	200	32	Cannabis	verified
 vaping_products_2019	2019 · US · D / Vape oil lung injuries / Tied to vitamin E acetate, added to THC vapes	Law & trade	2016–26	2888	1460	200	32	Cannabis	verified
 canada	2018 · Canada · D / Canada legalizes adult use / October 2018. Edibles a year later	Law & trade	2016–26	2912	1500	200	32	Cannabis	verified
 us_hemp_amended	2025–26 · US · D / US tightens hemp limit / 0.3% now counts THCA. Cap: 0.4 mg THC per container / 13	Law & trade	2016–26	3160	1460	200	32	Cannabis	verified

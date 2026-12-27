@@ -2,7 +2,7 @@ id	slot	x	highlight	print_title	print_place	print_note	who	turning_point
 hops_split	0	0	yes			Cannabis and hops share an ancestor	-	Splits from hops
 oldest_pollen	1	0.6		Cannabis-like pollen found	China	Similar pollen in Europe by 6 million years ago	-	
 domestication	1	0	yes			DNA points to one origin, which is debated	DNA	Domestication
-divergence	0	1			-	Farmers breed one crop two ways: fiber or drug	Farmers	Types diverge
+divergence	0	1			-	Farmers breed one crop two ways: fiber or drug	Farmers	Hemp and drug types diverge
 early_seeds	0	0.1				Gathered or farmed? Unclear. Chinese finds are later	-	
 tunnug	0	0		Cannabis found in burial mound	Siberia	Traces in human hair, and seeds in the mound	-	
 jirzankal	2	1		Burnt cannabis found at graves	Pamirs	Residue in wooden braziers, from funeral rites	-	
@@ -16,18 +16,18 @@ oshaughnessy_trials	1	0.2		An Indian remedy goes West	Calcutta	Dr. O’Shaughnes
 cb1	0	0.6		THC’s brain receptor cloned	US	The protein THC acts on in the brain, now called CB1	-	
 anandamide	2	1		Brain’s own THC-like molecule	Israel, UK	Anandamide acts on the same receptor as THC	-	
 cbd_trial	1	0.1		CBD trial cuts seizures		Beats a placebo in Dravet syndrome, a rare epilepsy	-	
-potency	1	1			US	THC in seized plants: 4% to 12%, as CBD falls	-	Average THC triples
+potency	1	1		Average THC triples	US	THC in seized plants: 4% to 12%, as CBD falls	-	Average THC triples in US seizures
 sinsemilla	1	0		Seedless flower takes over	US	A growing share of what police seize	police	
 ihdc	0	0.1		Indian Hemp Commission		British inquiry: little harm unless used to excess	British inquiry	Hemp Commission
 mexico_ban	1	0.6		Mexico’s national ban		Mostly home-grown reasons, with some foreign pressure	Mexico	Mexico ban
 geneva	2	1		Cannabis enters drug treaty	Geneva	Egypt puts hashish on the agenda	Egypt	
 us_law	0	0		US law redefines hemp	US	Limits delta-9 THC to 0.3%. Leaves out THCA	US	US redefines hemp
 germany	2	1		Germany eases its law		Adults may possess and grow limited amounts	Germany	
-uruguay	1	0.8		Uruguay legalizes adult use		Modern world’s first: grow, join a club or buy	Uruguay	
+uruguay	1	0.8		Uruguay legalizes adult use		Modern world’s first: grow, join a club or buy	Uruguay	Uruguay legalizes
 tax_act	1	0.2		US Marihuana Tax Act	US	$1 an ounce if registered, $100 if not. Dealing stalls	US	US Tax Act
 thc				THC structure published		By chemists Gaoni and Mechoulam. The main intoxicant	Gaoni and Mechoulam	THC structure
 skunk1	3	0	yes					Skunk #1 hybrid
-pangenome	1	0.8		193 genomes compared		Diverse plants, but little variety in THC genes	-	193 genomes
+pangenome	1	0.8		193 genomes compared		Diverse plants, but little variety in THC genes	-	
 south_asian	1	0.5		Ganja and charas plants		Type I · India and Nepal		
 tropical_landraces	3	0.5				Type I · Thailand to Mexico		
 afghan_landraces	5	0.5				Short, early. Reach the West in the 1970s		
@@ -50,7 +50,7 @@ acdc	1	1			US	Mostly CBD · From Cannatonic?
 cannatonic	1	0				Resin Seeds’ early CBD-rich plant · Type II	Resin Seeds	
 harlequin	2	0				CBD beside THC · Type II		
 sour_tsunami	0	1				Lawrence Ringo: four years breeding for CBD · Type III	Lawrence Ringo	
-hemp_hearts	1	0.1			Canada, US	Hulled seed becomes a packaged food	-	
+hemp_hearts	1	0.1		West rediscovers hempseed	Canada, US	Hulled “hemp hearts.” Seed still eaten in China, Latvia	-	
 eu_hemp_area	0	0.5			EU	EU figures: 33,020 hectares, up 60% since 2015	EU figures	
 us_hemp_crop	1	1		Fiber leads US hemp acres	US	USDA: 21,693 acres for fiber, 16,880 for flower	USDA	
 strain_names	1	0		Same name, different plant	US	Of 30 store strains, most had a DNA mismatch	-	
@@ -67,7 +67,7 @@ hindu_kush	5	0.6				Afghanistan, Pakistan
 granddaddy_purple	2	0				Mendo Purps, Skunk, Afghan		
 fiber_field				Hemp stalks left in the dew	US	Weather loosens the fiber from the stalk	-	
 male_removal				Seedless ganja in Bengal	British India	Growers kept pollen away so no seed would form	Growers	
-california_prop215				California medical use		Voters say yes after an AIDS-era campaign	Voters	
+california_prop215				California medical use		Voters pass Prop. 215 after an AIDS-era campaign	Voters	
 camp_raids	1	0.05		California crop raids		Crews target outdoor plants	Crews	
 indoor	0	0.95		More indoor grows seized		112 in 1986, 167 in 1987, as raids hit outdoor plots	raids	
 autoflower				C. ruderalis named		Botanist Janischevsky names weedy Russian hemp	Janischevsky	
@@ -77,7 +77,7 @@ hashish_islamic	1	0.7		Hashish taxed in Egypt		Reported much later by Egyptian h
 shennong	1	0.9				Early herbal lists mafen: male plant, fruit or flower?	Early herbal	
 blue_dream	0	0.5				Blueberry × Haze?		
 wild_relatives	1			Wild cousins may survive		A DNA study expects them. None found yet	DNA study	
-chinese_landraces				Oldest gene pool survives		Some feral and farm plants are its closest kin	-	
+chinese_landraces				Closest kin of the first crop		DNA points to some feral plants and old farm strains	-	
 finola						By Callaway and Laakkonen. Flowers in any day length	Callaway and Laakkonen	
 cloning	0	0		Cloning narrows the pool	-	Identical plants share the same weaknesses	-	
 lushi_sowing	0	0.9				Compendium Lüshi Chunqiu: timing gives tall plants	Lüshi Chunqiu	
@@ -89,12 +89,12 @@ safavid_ban	1	0.2		Iran’s shah bans cannabis		Shah Tahmasp shuts houses servin
 tomb_childbirth	2	1			near Jerusalem	She died giving birth. Perhaps burned to ease it	-	
 dioscorides_hemp	0	0.9			Greek world	Dioscorides: hemp for rope, and juice for earache	Dioscorides	
 dutch_seed_trade	2	0.3				Skunk, Haze and Northern Lights, from North America	Dutch	
-sinsemilla_1970s	1	0			US	They pull the males to get stronger flower	US growers	
+sinsemilla_1970s	1	0			US	Males pulled, so no seed and stronger flower	US growers	
 green_merchant	1	1			US	Operation Green Merchant targets seed and gear sellers	Operation Green Merchant	
 paraquat_scare	0	0.6			Mexico, US	US-backed weedkiller on Mexican crops reaches smokers	US-backed	
 gallup_support					US	Gallup poll: 12% in favor in 1969, 64% in 2025	Gallup	
 hyperemesis	0	0		Vomiting syndrome described		Doctors see it in some heavy, long-term users	Doctors	
-federal_research_farm	2	0.8			Mississippi	One legal source, at a university, for over 50 years	university	
+federal_research_farm	2	0.8			Mississippi	University of Mississippi, sole legal source 50+ years	University of Mississippi	
 vaping_products_2019	1	0			US	Tied to vitamin E acetate, added to THC vapes	-	
 canada	2	0.1				October 2018. Edibles a year later	Canada	
 naval_hemp	2	0.9		Hemp rigs the navies	Britain, Russia	Russia sold Britain nearly all its hemp, 1767–82	Britain	

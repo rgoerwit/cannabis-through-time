@@ -462,8 +462,9 @@ def year_x(year):
 def periods(d):
     """Named periods above the date bands. They overlap, and broken ends mark loose boundaries."""
     d.group('Periods')
-    d.text(LEFT+4, 334, 'PERIODS OVERLAP', 'strong', 13, TEAL)
-    d.text(LEFT+4, 350, 'Broken ends are approximate.', 'body', 12, MUTED)
+    d.text(LEFT+4, 318, 'TIME RUNS LEFT TO RIGHT', 'strong', 13, TEAL)
+    d.text(LEFT+4, 334, 'Within a time band, go by the card’s date.', 'body', 12, MUTED)
+    d.text(LEFT+4, 350, 'Periods overlap. Broken ends: approximate.', 'body', 12, MUTED)
     for row in CONTENT.periods:
         y, color = 264+int(row['row'])*18, CONTENT.lanes[row['lane']]['stripe']
         loose = [row[key] == 'Loose' for key in ('start_edge', 'end_edge')]
@@ -500,9 +501,11 @@ def turning_points(d):
         cells[CONTENT.band_index(int(ENTRIES[entry]['year']))].append(entry)
     for band, members in cells.items():
         room = BOUNDS[band+1]-BOUNDS[band]
+        following = min((other for other in cells if other > band), default=len(BOUNDS)-1)
+        spare = [0]*(len(members)-1)+[BOUNDS[following]-BOUNDS[band+1]]  # The last label can run on over an empty band.
         labels = [CONTENT.layout[entry]['turning_point'] for entry in members]
         shares, taken = [room/len(members)]*len(members), 42  # The number and the gap after the label.
-        if any(width(label, 'strong', 15) > shares[0]-taken for label in labels):
+        if any(width(label, 'strong', 15) > shares[0]-taken+extra for label, extra in zip(labels, spare)):
             # Equal shares would squeeze a label, so divide the band by the length of the text.
             needs = [max(width(label, 'strong', 15), width(ENTRIES[entry]['date_label'], 'body', 13))
                      for entry, label in zip(members, labels)]
@@ -512,7 +515,7 @@ def turning_points(d):
             x = BOUNDS[band]+sum(shares[:i])
             d.group(f'turning-{entry}')
             d.diamond(round(x+17, 2), 240, 13, TURNING[entry], target=f'entry-{entry}')
-            d.text(round(x+35, 2), 237, label, 'strong', fit(label, 'strong', 15, share-taken, 11, f'turning point {entry}'),
+            d.text(round(x+35, 2), 237, label, 'strong', fit(label, 'strong', 15, share-taken+spare[i], 11, f'turning point {entry}'),
                    INK, target=f'entry-{entry}')
             d.text(round(x+35, 2), 253, ENTRIES[entry]['date_label'], 'body', 13, MUTED)
             if ENTRIES[entry]['status'] == 'draft':
@@ -790,7 +793,9 @@ def map_entries(d):
             start = x+9+width(date+'   ', 'strong', date_size)
             space = x+w-(46 if marked else 32 if row['lineage'] else 6)*k-start-12
             if width(text, 'strong', 6.6*k) > space:
-                text = ' '.join(text.split(' ')[:2]+[ENTRIES[other]['date_label']])  # A narrow card names the date instead.
+                text = ' '.join(text.split(' ')[:4])  # A narrow card shortens the title, or names the date instead.
+            if width(text, 'strong', 6.6*k) > space:
+                text = ' '.join(text.split(' ')[:2]+[ENTRIES[other]['date_label']])
             color, weight, dash = LINE_STYLES[kind]
             d.lines_used.add(kind)
             d.path([(start, y+6.5*k), (start+9, y+6.5*k)], color, 1.6*weight, dash and [1.5, 2] if kind != 'Reported' else [3, 2])
