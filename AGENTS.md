@@ -1,6 +1,6 @@
 # Cannabis Through Time
 
-This project traces cannabis from wild plant to crop and covers its historical and present-day uses. Edit content in `data/*.tsv`. Validation, layout and rendering live in `src/`.
+Help a first-time reader reconstruct how cannabis and its uses changed across places and periods. Give readers enough context to recognize the people, communities, texts, institutions and finds behind the history, and to distinguish sequence from documented influence. Edit content in `data/*.tsv`. Validation, layout and rendering live in `src/`.
 
 ## Preserve uncertainty
 
