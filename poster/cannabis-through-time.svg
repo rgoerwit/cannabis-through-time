@@ -790,8 +790,8 @@
 <rect x="864" y="564" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="866" y="570" width="3" height="20" rx="1" fill="#325D83" stroke="none" stroke-width="0"/>
 <text x="873" y="572.4444444444445" fill="#325D83" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 12th–14th c. · India · D</text>
-<text x="873" y="584.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Female hemp intoxicates</text>
-<text x="873" y="593.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.32" font-weight="normal" text-anchor="start">Sanskrit Ānandakanda says so. Sexes were long known</text>
+<text x="873" y="584.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="11.57" font-weight="bold" text-anchor="start">Female hemp’s effects described</text>
+<text x="873" y="593.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.34" font-weight="normal" text-anchor="start">Sanskrit Ānandakanda: it intoxicates. Sexes long known</text>
 </g>
 <g id="entry-hortus_malabaricus">
 <rect x="1104" y="524" width="184" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -843,7 +843,7 @@
 <rect x="2416" y="564" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="2418" y="570" width="3" height="20" rx="1" fill="#325D83" stroke="none" stroke-width="0"/>
 <text x="2425" y="572.4444444444445" fill="#325D83" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2003 · Netherlands, Italy · T</text>
-<text x="2425" y="584.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">THC or CBD is inherited</text>
+<text x="2425" y="584.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">THC/CBD inheritance traced</text>
 <text x="2425" y="593.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Crosses point to one controlling gene region</text>
 </g>
 <g id="entry-genome_map">
@@ -857,7 +857,7 @@
 <rect x="2888" y="564" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="2890" y="570" width="3" height="20" rx="1" fill="#325D83" stroke="none" stroke-width="0"/>
 <text x="2897" y="572.4444444444445" fill="#325D83" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2019 · US · G</text>
-<text x="2897" y="584.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Same name, different plant</text>
+<text x="2897" y="584.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Store strain names tested</text>
 <text x="2897" y="593.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Of 30 store strains, most had a DNA mismatch</text>
 </g>
 <g id="entry-pangenome">
@@ -913,7 +913,7 @@
 <rect x="864" y="724" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="866" y="730" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
 <text x="873" y="732.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">11th c. · North Africa · D</text>
-<text x="873" y="744.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">How to make hemp paper</text>
+<text x="873" y="744.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.74" font-weight="bold" text-anchor="start">Hemp papermaking described</text>
 <text x="873" y="753.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">An Arabic book for scribes gives the steps</text>
 </g>
 <g id="entry-new_spain">
@@ -1008,7 +1008,7 @@
 <text x="2953" y="692.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2020 · Europe · G</text>
 <rect x="3118.222222222222" y="685.3333333333334" width="23.11111111111111" height="8.444444444444445" rx="2.5" fill="#245475" stroke="none" stroke-width="0"/>
 <text x="3129.777777777778" y="692.17" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="7.43" font-weight="bold" text-anchor="middle" data-target="p1">P1</text>
-<text x="2953" y="704.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.65" font-weight="bold" text-anchor="start">Some hemp has the THC gene</text>
+<text x="2953" y="704.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.36" font-weight="bold" text-anchor="start">THC gene found in some hemp</text>
 <text x="2953" y="713.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Up to 35% of plants in some varieties</text>
 </g>
 <g id="entry-eu_hemp_area">
@@ -1796,7 +1796,7 @@
 <rect x="864" y="1340" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="866" y="1346" width="3" height="20" rx="1" fill="#465F6C" stroke="none" stroke-width="0"/>
 <text x="873" y="1348.4444444444443" fill="#465F6C" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">6th c. CE · China · D</text>
-<text x="873" y="1360.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">When to pull the male hemp</text>
+<text x="873" y="1360.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.74" font-weight="bold" text-anchor="start">Male hemp removal described</text>
 <text x="873" y="1369.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.09" font-weight="normal" text-anchor="start">Farm manual Qimin Yaoshu: too early, and no seed forms</text>
 </g>
 <g id="entry-nabataean_hemp">
@@ -3072,11 +3072,11 @@
 <text x="55" y="2248" fill="#4B605D" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Doubts: a “?” follows parents or dates that accounts dispute. “Disputed” beside a date means the breeder is disputed. The project lists every source. Not medical or legal advice.</text>
 </g>
 <g id="version-label">
-<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Print edition print-2026-12-27-r3</text>
-<text x="371.00439453125" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
+<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof 6b0dd2ad47d4 · Based on print-2026-12-27-r3</text>
+<text x="602.4384765625" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
 </g>
 <g id="print-provenance">
-<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Print edition print-2026-12-27-r3</text>
-<text x="317.9453125" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Original PDF · https://github.com/rgoerwit/cannabis-through-time/releases/download/print-2026-12-27-r3/cannabis-through-time.pdf</text>
+<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof 6b0dd2ad47d4 · Based on print-2026-12-27-r3</text>
+<text x="535.765625" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Base edition PDF · https://github.com/rgoerwit/cannabis-through-time/releases/download/print-2026-12-27-r3/cannabis-through-time.pdf</text>
 </g>
 </svg>

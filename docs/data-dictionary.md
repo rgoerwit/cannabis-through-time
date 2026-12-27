@@ -9,7 +9,7 @@ Tables are UTF-8 text with tabs between fields and one header row. Quotation mar
 - `sources` fields hold source IDs, never web addresses. Register the source first.
 - Tier 5 sources can appear in the research tables. They cannot support an entry or relationship.
 - `year` is for sorting. Use `date_label` for approximate, bounded, disputed or unknown dates. Record sourced alternatives in `claim-variants.tsv`.
-- Printed notes fit in about 50 characters, and printed titles in about 28. Set `print_title` in `map-layout.tsv` when the full title is longer.
+- Printed notes fit in about 50 characters, and printed titles in about 28. Set `print_title` in `map-layout.tsv` when the full title is longer. [Word titles as history](architecture.md#write-each-card-for-a-stranger). A map card can't be titled “How…”, “When…”, “Where…”, “Why…” or “What…”.
 - Run `make research` to check every table. It reports the file and line at fault.
 
 ## Research tables

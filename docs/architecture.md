@@ -99,6 +99,8 @@ A reader sees a card for a few seconds and has only its words. The date line pri
 
 - Name the actor or the kind of source, such as a Chinese doctor, a Sanskrit text or a farm manual. Give a name with a role: “French naturalist Lamarck”. When few readers would know the name, put the country or people beside it: “Iran’s shah” in the title, “Shah Tahmasp” in the note.
 - A named text, poll or dug-up object can answer “who”. Record the printed words in the `who` field of `map-layout.tsv`. `make research` lists cards that leave out who or where.
+- Title the card as history: something happened, was made, found, named or written down. A reader should be able to put the title after its date. “How to make hemp paper” sounds like advice. “Hemp papermaking described” reports that someone wrote it down in the 11th century.
+- For a manual, recipe or medical text, the event is the writing. Say that a practice was described, recorded or advised, and put the source and its content in the note. Leave out instructions to the reader and the forms “How to…”, “When to…” and “Why…”, which the build refuses.
 - Explain a foreign or technical word, or leave it out.
 - For a dug-up find, say in the title what was found, and in the note what it may show about people then.
 - Cut a colorful detail that needs a story the card can't tell.

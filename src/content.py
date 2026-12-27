@@ -367,7 +367,10 @@ class Content:
             require(key in self.entries and self.entries[key]['placement'] == 'Map',
                     f'map-layout.tsv: {key} is not a map entry')
             who, entry = self.layout[key]['who'], self.entries[key]
-            card = ' '.join((self.layout[key]['print_title'] or entry['title'], self.layout[key]['print_note'] or entry['breeder'],
+            title = self.layout[key]['print_title'] or entry['title']
+            require(not re.match(r'(how|when|where|why|what)\b', title, re.I),
+                    f'map-layout.tsv: {key} is titled "{title}". Say what happened, as in "Hemp papermaking described"')
+            card = ' '.join((title, self.layout[key]['print_note'] or entry['breeder'],
                              self.printed_place(key)))
             require(who in ('', '-') or who in card, f'map-layout.tsv: {key} records "{who}" as its who, but the card does not print it')
 
