@@ -1,11 +1,11 @@
 id	slot	x	highlight	print_title	print_place	print_note	who	turning_point
 hops_split	0	0	yes			Cannabis and hops share an ancestor	-	Splits from hops
-oldest_pollen	1	0.6		Cannabis-like pollen	China	Similar pollen in Europe by 6 million years ago	-	
+oldest_pollen	1	0.6		Cannabis-like pollen found	China	Similar pollen in Europe by 6 million years ago	-	
 domestication	1	0	yes			DNA points to one origin, which is debated	DNA	Domestication
 divergence	0	1			-	Farmers breed one crop two ways: fiber or drug	Farmers	Types diverge
 early_seeds	0	0.1				Gathered or farmed? Unclear. Chinese finds are later	-	
-tunnug	0	0		Cannabis in a burial mound	Siberia	Traces in human hair, and seeds in the mound	-	
-jirzankal	2	1		Cannabis smoke at funerals	Pamirs	Intoxicating plants burned in wooden braziers	-	
+tunnug	0	0		Cannabis found in burial mound	Siberia	Traces in human hair, and seeds in the mound	-	
+jirzankal	2	1		Burnt cannabis found at graves	Pamirs	Residue in wooden braziers, from funeral rites	-	
 linnaeus	1	0.8				Botanist Linnaeus gives the species its name	Linnaeus	Named by Linnaeus
 lamarck	2	1		C. indica proposed		French naturalist Lamarck names it for drug plants	Lamarck	
 small_cronquist	1	0.3	yes	One species, two subspecies	Canada, US	Small and Cronquist’s 0.3% THC line enters US law later	Small and Cronquist	
@@ -23,7 +23,7 @@ mexico_ban	1	0.6		Mexico’s national ban		Mostly home-grown reasons, with some 
 geneva	2	1		Cannabis enters drug treaty	Geneva	Egypt puts hashish on the agenda	Egypt	
 us_law	0	0		US law redefines hemp	US	Limits delta-9 THC to 0.3%. Leaves out THCA	US	US redefines hemp
 germany	2	1		Germany eases its law		Adults may possess and grow limited amounts	Germany	
-uruguay	1	0.8		Uruguay legalizes adult use		World first: grow, join a club or buy	Uruguay	
+uruguay	1	0.8		Uruguay legalizes adult use		Modern world’s first: grow, join a club or buy	Uruguay	
 tax_act	1	0.2		US Marihuana Tax Act	US	$1 an ounce if registered, $100 if not. Dealing stalls	US	US Tax Act
 thc				THC structure published		By chemists Gaoni and Mechoulam. The main intoxicant	Gaoni and Mechoulam	THC structure
 skunk1	3	0	yes					Skunk #1 hybrid
@@ -74,7 +74,7 @@ autoflower				C. ruderalis named		Botanist Janischevsky names weedy Russian hemp
 five_grains	2	0.9		Hemp, one of five key grains		Scholar Zheng Xuan lists its seed. Other lists differ	Zheng Xuan	
 triploid_cultivars	1	1		Hemp bred to set less seed	Oregon	From Oregon CBD: three chromosome sets instead of two	Oregon CBD	
 hashish_islamic	1	0.7		Hashish taxed in Egypt		Reported much later by Egyptian historian al-Maqrizi	al-Maqrizi	
-shennong	1	0.9				In an early herbal, mafen: male plant, fruit or flower?	early herbal	
+shennong	1	0.9				Early herbal lists mafen: male plant, fruit or flower?	Early herbal	
 blue_dream	0	0.5				Blueberry × Haze?		
 wild_relatives	1			Wild cousins may survive		A DNA study expects them. None found yet	DNA study	
 chinese_landraces				Oldest gene pool survives		Some feral and farm plants are its closest kin	-	
@@ -86,7 +86,7 @@ anandakanda_ganja	1	0.7				Sanskrit Ānandakanda says so. Sexes were long known	
 cairo_uproots	2	0.9				Historian al-Maqrizi: an emir has many users’ teeth pulled	al-Maqrizi	
 henry_hemp_act	0	0.1		Henry VIII orders flax or hemp		A quarter acre per 60 tilled. For linen, not the navy	Henry VIII	
 safavid_ban	1	0.2		Iran’s shah bans cannabis		Shah Tahmasp shuts houses serving it. The ban fails	Shah Tahmasp	
-tomb_childbirth	2	1			near Jerusalem	Residue found with a girl who died giving birth	-	
+tomb_childbirth	2	1			near Jerusalem	She died giving birth. Perhaps burned to ease it	-	
 dioscorides_hemp	0	0.9			Greek world	Dioscorides: hemp for rope, and juice for earache	Dioscorides	
 dutch_seed_trade	2	0.3				Skunk, Haze and Northern Lights, from North America	Dutch	
 sinsemilla_1970s	1	0			US	They pull the males to get stronger flower	US growers	
@@ -106,7 +106,7 @@ morocco_hybrids	0	1		Hybrids crowd out local kif		Rif growers say the imports gi
 ruderalis_seed	0	0.8		“Ruderalis” enters seed lists	Netherlands	Dutch firm uses the name for Hungarian roadside hemp	Dutch firm	
 syriac_galen_hemp	0	0		Hemp in a Syriac drug book	Syria	Translator Sergius: Greek kannabis is Syriac qenpa	Sergius	
 hemp_sackcloth	0	0.1		A holy man wears hemp	Roman East	In a Syriac story, he sells his clothes for the poor	Syriac story	
-slone_retting	1	0.4		Hemp soaked to free fiber		Fibers in lake mud look like waste from the work	-	
+slone_retting	1	0.4		Hemp fibers found in lake mud		Likely waste from soaking stalks to free the fiber	-	
 hemp_paper_recipe	2	0.8		How to make hemp paper		An Arabic book for scribes gives the steps	Arabic book	
 awa_hemp	0	0.2		Hemp for each new emperor		Awa province sends cloth for the enthronement rite	Awa province	
 weed_wine_debate	2	1		A tale pits Weed against Wine		Yusuf Amiri’s Turkic tale. They trade insults, neither wins	Yusuf Amiri	
@@ -121,9 +121,9 @@ nanak_bhang	0	0				A Sikh hymn: awe of God is my cannabis	Guru Nanak
 hempseed_divination	2	0.8		A hempseed love charm		English poet John Gay: a girl sows it to find true love	John Gay	
 orta_bhang	0	0.2		Portuguese doctor on bhang		Cannabis users forget their cares, he reports	Portuguese doctor	
 hooke_bangue	1	0.6				Scientist Hooke: cannabis users laugh, sing, forget	Hooke	
-arad_altar	1	0.3		Cannabis on an altar	Judah	Perhaps for ecstasy. Frankincense on a second altar	-	
+arad_altar	1	0.3		Cannabis found on altar	Judah	Perhaps for ecstasy. Frankincense on a second altar	-	
 herodotus_hemp	1	0.8			Thrace, Scythia	Greek historian reports hemp cloth and vapor baths	Greek historian	
-african_pipes	1	0.4		Smoking practiced	Africa (Ethiopia)	Residue in two water-pipe bowls from Lalibela Cave	water-pipe bowls	
+african_pipes	1	0.4		Cannabis pipes found in cave	Lalibela, Ethiopia	Residue in two water-pipe bowls: early African smoking	water-pipe bowls	
 wartime_hemp	0	0.45			US	Jute and abaca imports stop, so Washington pays	Washington	
 single_convention	2	0.9			-	Medicine and science only. Fiber hemp is exempt	UN	
 us_schedule_one	0	0		US puts it in Schedule I	US	Strictest drug list, with heroin and LSD	US	

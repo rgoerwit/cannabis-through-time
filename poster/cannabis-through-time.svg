@@ -746,7 +746,7 @@
 <rect x="320" y="404" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="322" y="410" width="3" height="20" rx="1" fill="#22675D" stroke="none" stroke-width="0"/>
 <text x="329" y="412.44444444444446" fill="#22675D" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 19.6 million years ago · China · F</text>
-<text x="329" y="424.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cannabis-like pollen</text>
+<text x="329" y="424.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cannabis-like pollen found</text>
 <text x="329" y="433.15555555555557" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Similar pollen in Europe by 6 million years ago</text>
 </g>
 <g id="entry-wild_relatives">
@@ -886,7 +886,7 @@
 <rect x="568" y="644" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="570" y="650" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
 <text x="577" y="652.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 8000 BCE · Japan · F</text>
-<text x="577" y="664.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Seeds at settlements</text>
+<text x="577" y="664.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="11.91" font-weight="bold" text-anchor="start">Seeds uncovered at settlements</text>
 <text x="577" y="673.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.72" font-weight="normal" text-anchor="start">Gathered or farmed? Unclear. Chinese finds are later</text>
 </g>
 <g id="entry-herodotus_hemp">
@@ -914,8 +914,8 @@
 <rect x="864" y="684" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="866" y="690" width="3" height="20" rx="1" fill="#8B4D2F" stroke="none" stroke-width="0"/>
 <text x="873" y="692.4444444444445" fill="#8B4D2F" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">7th–8th c. · Poland · F</text>
-<text x="873" y="704.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Hemp soaked to free fiber</text>
-<text x="873" y="713.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Fibers in lake mud look like waste from the work</text>
+<text x="873" y="704.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.45" font-weight="bold" text-anchor="start">Hemp fibers found in lake mud</text>
+<text x="873" y="713.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Likely waste from soaking stalks to free the fiber</text>
 </g>
 <g id="entry-hemp_paper_recipe">
 <rect x="864" y="724" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1037,22 +1037,22 @@
 <rect x="568" y="764" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="570" y="770" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
 <text x="577" y="772.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 800 BCE · Siberia · C</text>
-<text x="577" y="784.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cannabis in a burial mound</text>
+<text x="577" y="784.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="11.87" font-weight="bold" text-anchor="start">Cannabis found in burial mound</text>
 <text x="577" y="793.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Traces in human hair, and seeds in the mound</text>
 </g>
 <g id="entry-arad_altar">
 <rect x="584" y="804" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="586" y="810" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
 <text x="593" y="812.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 750–715 BCE · Judah · C</text>
-<text x="593" y="824.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cannabis on an altar</text>
+<text x="593" y="824.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cannabis found on altar</text>
 <text x="593" y="833.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.8" font-weight="normal" text-anchor="start">Perhaps for ecstasy. Frankincense on a second altar</text>
 </g>
 <g id="entry-jirzankal">
 <rect x="616" y="844" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="618" y="850" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
 <text x="625" y="852.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 500 BCE · Pamirs · C</text>
-<text x="625" y="864.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cannabis smoke at funerals</text>
-<text x="625" y="873.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Intoxicating plants burned in wooden braziers</text>
+<text x="625" y="864.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.13" font-weight="bold" text-anchor="start">Burnt cannabis found at graves</text>
+<text x="625" y="873.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Residue in wooden braziers, from funeral rites</text>
 </g>
 <g id="entry-awa_hemp">
 <rect x="864" y="764" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1064,9 +1064,9 @@
 <g id="entry-african_pipes">
 <rect x="864" y="804" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="866" y="810" width="3" height="20" rx="1" fill="#644B80" stroke="none" stroke-width="0"/>
-<text x="873" y="812.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 1320 · Africa (Ethiopia) · C</text>
-<text x="873" y="824.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Smoking practiced</text>
-<text x="873" y="833.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.93" font-weight="normal" text-anchor="start">Residue in two water-pipe bowls from Lalibela Cave</text>
+<text x="873" y="812.4444444444445" fill="#644B80" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">c. 1320 · Lalibela, Ethiopia · C</text>
+<text x="873" y="824.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.9" font-weight="bold" text-anchor="start">Cannabis pipes found in cave</text>
+<text x="873" y="833.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.44" font-weight="normal" text-anchor="start">Residue in two water-pipe bowls: early African smoking</text>
 </g>
 <g id="entry-weed_wine_debate">
 <rect x="864" y="844" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -1114,15 +1114,15 @@
 <rect x="616" y="924" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="618" y="930" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
 <text x="625" y="932.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">1st–2nd c. CE · China · D</text>
-<text x="625" y="944.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.6" font-weight="bold" text-anchor="start">Cannabis in Chinese medicine</text>
-<text x="625" y="953.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="7.87" font-weight="normal" text-anchor="start">In an early herbal, mafen: male plant, fruit or flower?</text>
+<text x="625" y="944.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="11.57" font-weight="bold" text-anchor="start">Chinese medicine adds cannabis</text>
+<text x="625" y="953.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.11" font-weight="normal" text-anchor="start">Early herbal lists mafen: male plant, fruit or flower?</text>
 </g>
 <g id="entry-tomb_childbirth">
 <rect x="616" y="964" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
 <rect x="618" y="970" width="3" height="20" rx="1" fill="#985550" stroke="none" stroke-width="0"/>
 <text x="625" y="972.4444444444445" fill="#985550" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">4th c. CE · near Jerusalem · C</text>
-<text x="625" y="984.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Cannabis at a hard birth?</text>
-<text x="625" y="993.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Residue found with a girl who died giving birth</text>
+<text x="625" y="984.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.9" font-weight="bold" text-anchor="start">Cannabis found in girl’s tomb</text>
+<text x="625" y="993.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">She died giving birth. Perhaps burned to ease it</text>
 </g>
 <g id="entry-sun_simiao_hemp">
 <rect x="864" y="884" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -2041,7 +2041,7 @@
 <rect x="2594" y="1466" width="3" height="20" rx="1" fill="#8D424E" stroke="none" stroke-width="0"/>
 <text x="2601" y="1468.4444444444443" fill="#8D424E" font-family="Arial, sans-serif" font-size="8.53" font-weight="bold" text-anchor="start">2013 · Uruguay · D</text>
 <text x="2601" y="1480.0" fill="#192B2B" font-family="Arial, sans-serif" font-size="12.98" font-weight="bold" text-anchor="start">Uruguay legalizes adult use</text>
-<text x="2601" y="1489.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">World first: grow, join a club or buy</text>
+<text x="2601" y="1489.1555555555556" fill="#4B605D" font-family="Arial, sans-serif" font-size="8.36" font-weight="normal" text-anchor="start">Modern world’s first: grow, join a club or buy</text>
 </g>
 <g id="entry-us_law">
 <rect x="2888" y="1420" width="200" height="32" rx="6" fill="#FFFCF6" stroke="#AEB6A6" stroke-width="0.9"/>
@@ -3078,11 +3078,11 @@
 <text x="55" y="2248" fill="#4B605D" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Doubts: a “?” follows parents or dates that accounts dispute. “Disputed” beside a date means the breeder is disputed. The project lists every source. Not medical or legal advice.</text>
 </g>
 <g id="version-label">
-<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof e56b1ea38ee0 · Based on print-2026-12-27</text>
-<text x="576.98828125" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
+<text x="99" y="204" fill="#245475" font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="start">Working proof 9e2ac3c5ce2a · Based on print-2026-12-27</text>
+<text x="576.05859375" y="204" fill="#4B605D" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="start">Coverage through December 2026</text>
 </g>
 <g id="print-provenance">
-<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof e56b1ea38ee0 · Based on print-2026-12-27</text>
-<text x="511.8125" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Base edition PDF · https://github.com/rgoerwit/cannabis-through-time/releases/download/print-2026-12-27/cannabis-through-time.pdf</text>
+<text x="55" y="2279" fill="#245475" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="start">Working proof 9e2ac3c5ce2a · Based on print-2026-12-27</text>
+<text x="510.9375" y="2279" fill="#245A55" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="start">Base edition PDF · https://github.com/rgoerwit/cannabis-through-time/releases/download/print-2026-12-27/cannabis-through-time.pdf</text>
 </g>
 </svg>

@@ -1,6 +1,6 @@
 id	printed_text	lane	band	x	y	width	height	box	status
 hops_split	c. 28 million years ago · Asia · G / Split from hops / Cannabis and hops share an ancestor / 1	Wild origins	Before 10,000 BCE	320	364	200	32	Cannabis	verified
-oldest_pollen	c. 19.6 million years ago · China · F / Cannabis-like pollen / Similar pollen in Europe by 6 million years ago	Wild origins	Before 10,000 BCE	320	404	200	32	Cannabis	verified
+oldest_pollen	c. 19.6 million years ago · China · F / Cannabis-like pollen found / Similar pollen in Europe by 6 million years ago	Wild origins	Before 10,000 BCE	320	404	200	32	Cannabis	verified
 wild_relatives	2025 · Asia · G / Wild cousins may survive / A DNA study expects them. None found yet	Wild origins	2016–26	3144	404	200	32	Cannabis	verified
 domestication	c. 12,000 years ago · East Asia · G / P1 / East Asian domestication / DNA points to one origin, which is debated / 2	Domestication	10,000 BCE–499 CE	568	484	200	32	Cannabis	verified
 divergence	c. 4,000 years ago · G / P1 / Hemp and drug types diverge / Farmers breed one crop two ways: fiber or drug / 3	Domestication	10,000 BCE–499 CE	616	444	200	32	Cannabis	verified
@@ -18,11 +18,11 @@ genome_map	2019 · Canada, US · G / THC and CBD genes mapped / Separate genes, 
 strain_names	2019 · US · G / Same name, different plant / Of 30 store strains, most had a DNA mismatch	Names & genomes	2016–26	2888	564	200	32	Cannabis	verified
 pangenome	2025 · G / 193 genomes compared / Diverse plants, but little variety in THC genes / 12	Names & genomes	2016–26	3120	564	200	32	Cannabis	verified
 label_test	2021 · Canada, Netherlands · G / “Sativa” vs “Indica” labels / The labels say little about a plant’s overall DNA	Names & genomes	2016–26	3176	604	200	32	Cannabis	verified
-early_seeds	c. 8000 BCE · Japan · F / Seeds at settlements / Gathered or farmed? Unclear. Chinese finds are later	Fiber, seed & food	10,000 BCE–499 CE	568	644	200	32	Cannabis	verified
+early_seeds	c. 8000 BCE · Japan · F / Seeds uncovered at settlements / Gathered or farmed? Unclear. Chinese finds are later	Fiber, seed & food	10,000 BCE–499 CE	568	644	200	32	Cannabis	verified
 herodotus_hemp	c. 440 BCE · Thrace, Scythia · D / Herodotus on hemp / Greek historian reports hemp cloth and vapor baths	Fiber, seed & food	10,000 BCE–499 CE	608	684	200	32	Cannabis	verified
 five_grains	Han-era account · China · D / Hemp, one of five key grains / Scholar Zheng Xuan lists its seed. Other lists differ	Fiber, seed & food	10,000 BCE–499 CE	616	724	200	32	Cannabis	verified
 hemp_sackcloth	560s · Roman East · D / A holy man wears hemp / In a Syriac story, he sells his clothes for the poor	Fiber, seed & food	500–1499	864	644	200	32	Cannabis	verified
-slone_retting	7th–8th c. · Poland · F / Hemp soaked to free fiber / Fibers in lake mud look like waste from the work	Fiber, seed & food	500–1499	864	684	200	32	Cannabis	verified
+slone_retting	7th–8th c. · Poland · F / Hemp fibers found in lake mud / Likely waste from soaking stalks to free the fiber	Fiber, seed & food	500–1499	864	684	200	32	Cannabis	verified
 hemp_paper_recipe	11th c. · North Africa · D / How to make hemp paper / An Arabic book for scribes gives the steps	Fiber, seed & food	500–1499	864	724	200	32	Cannabis	verified
 new_spain	1545 · Spanish America · D / Spain orders hemp sown / A settler said he was already growing it	Fiber, seed & food	1500–1799	1104	684	184	32	Cannabis	verified
 naval_hemp	1700s · Britain, Russia · D / Hemp rigs the navies / Russia sold Britain nearly all its hemp, 1767–82	Fiber, seed & food	1500–1799	1104	724	184	32	Cannabis	verified
@@ -38,19 +38,19 @@ hemp_hearts	since 1998 · Canada, US · R / Hemp hearts as food / Hulled seed be
 hemp_types	2020 · Europe · G / P1 / Some hemp has the THC gene / Up to 35% of plants in some varieties	Fiber, seed & food	2016–26	2944	684	200	32	Cannabis	verified
 eu_hemp_area	2022 · EU · D / European fiber hemp / EU figures: 33,020 hectares, up 60% since 2015	Fiber, seed & food	2016–26	3032	644	200	32	Cannabis	verified
 us_hemp_crop	2025 · US · D / Fiber leads US hemp acres / USDA: 21,693 acres for fiber, 16,880 for flower	Fiber, seed & food	2016–26	3176	684	200	32	Cannabis	verified
-tunnug	c. 800 BCE · Siberia · C / Cannabis in a burial mound / Traces in human hair, and seeds in the mound	Ritual & social use	10,000 BCE–499 CE	568	764	200	32	Cannabis	verified
-arad_altar	c. 750–715 BCE · Judah · C / Cannabis on an altar / Perhaps for ecstasy. Frankincense on a second altar	Ritual & social use	10,000 BCE–499 CE	584	804	200	32	Cannabis	verified
-jirzankal	c. 500 BCE · Pamirs · C / Cannabis smoke at funerals / Intoxicating plants burned in wooden braziers	Ritual & social use	10,000 BCE–499 CE	616	844	200	32	Cannabis	verified
+tunnug	c. 800 BCE · Siberia · C / Cannabis found in burial mound / Traces in human hair, and seeds in the mound	Ritual & social use	10,000 BCE–499 CE	568	764	200	32	Cannabis	verified
+arad_altar	c. 750–715 BCE · Judah · C / Cannabis found on altar / Perhaps for ecstasy. Frankincense on a second altar	Ritual & social use	10,000 BCE–499 CE	584	804	200	32	Cannabis	verified
+jirzankal	c. 500 BCE · Pamirs · C / Burnt cannabis found at graves / Residue in wooden braziers, from funeral rites	Ritual & social use	10,000 BCE–499 CE	616	844	200	32	Cannabis	verified
 awa_hemp	807 · Japan · D / Hemp for each new emperor / Awa province sends cloth for the enthronement rite	Ritual & social use	500–1499	864	764	200	32	Cannabis	verified
-african_pipes	c. 1320 · Africa (Ethiopia) · C / Smoking practiced / Residue in two water-pipe bowls from Lalibela Cave	Ritual & social use	500–1499	864	804	200	32	Cannabis	verified
+african_pipes	c. 1320 · Lalibela, Ethiopia · C / Cannabis pipes found in cave / Residue in two water-pipe bowls: early African smoking	Ritual & social use	500–1499	864	804	200	32	Cannabis	verified
 weed_wine_debate	early 1400s · Central Asia · D / A tale pits Weed against Wine / Yusuf Amiri’s Turkic tale. They trade insults, neither wins	Ritual & social use	500–1499	864	844	200	32	Cannabis	verified
 nanak_bhang	c. 1500 · Punjab · D / Guru Nanak on bhang / A Sikh hymn: awe of God is my cannabis	Ritual & social use	1500–1799	1104	764	184	32	Cannabis	verified
 hempseed_divination	1714 · England · D / A hempseed love charm / English poet John Gay: a girl sows it to find true love	Ritual & social use	1500–1799	1104	844	184	32	Cannabis	verified
 africa_atlantic	by the 1800s · Africa to Brazil · D / Drug cannabis goes west / Likely carried by enslaved Central Africans	Ritual & social use	1800–1936	1336	804	200	32	Cannabis	verified
 gallup_support	1969–2025 · US · D / US support for legalizing / Gallup poll: 12% in favor in 1969, 64% in 2025	Ritual & social use	1937–69	1624	804	200	32	Cannabis	verified
 dioscorides_hemp	1st c. CE · Greek world · D / A Greek book of remedies / Dioscorides: hemp for rope, and juice for earache	Medicine & chemistry	10,000 BCE–499 CE	616	884	200	32	Cannabis	verified
-shennong	1st–2nd c. CE · China · D / Cannabis in Chinese medicine / In an early herbal, mafen: male plant, fruit or flower?	Medicine & chemistry	10,000 BCE–499 CE	616	924	200	32	Cannabis	verified
-tomb_childbirth	4th c. CE · near Jerusalem · C / Cannabis at a hard birth? / Residue found with a girl who died giving birth	Medicine & chemistry	10,000 BCE–499 CE	616	964	200	32	Cannabis	verified
+shennong	1st–2nd c. CE · China · D / Chinese medicine adds cannabis / Early herbal lists mafen: male plant, fruit or flower?	Medicine & chemistry	10,000 BCE–499 CE	616	924	200	32	Cannabis	verified
+tomb_childbirth	4th c. CE · near Jerusalem · C / Cannabis found in girl’s tomb / She died giving birth. Perhaps burned to ease it	Medicine & chemistry	10,000 BCE–499 CE	616	964	200	32	Cannabis	verified
 sun_simiao_hemp	c. 652–682 · China · D / A Chinese doctor uses hemp / Sun Simiao: seed for fits, root for broken bones	Medicine & chemistry	500–1499	864	884	200	32	Cannabis	verified
 anandakanda_excess	c. 12th–14th c. · India · D / Nine stages of intoxication / Sanskrit Ānandakanda on excess: red eyes to fainting	Medicine & chemistry	500–1499	864	924	200	32	Cannabis	verified
 amasiatsi_hashish	begun 1478 · Anatolia · D / Armenian doctor weighs hashish / Amirdovlat, “Useless for the Ignorant”(?): joy or madness	Medicine & chemistry	500–1499	864	964	200	32	Cannabis	verified
@@ -149,7 +149,7 @@ dutch_seed_trade	early 1980s · Netherlands · R / Dutch sell seed of US lines /
 paraquat_scare	1978 · Mexico, US · D / Poisoned pot scare / US-backed weedkiller on Mexican crops reaches smokers	Law & trade	1970–95	2096	1420	200	32	Cannabis	verified
 green_merchant	1989 · US · D / Raids on grow suppliers / Operation Green Merchant targets seed and gear sellers	Law & trade	1970–95	2128	1460	200	32	Cannabis	verified
 california_prop215	1996 · California · D / California medical use / Voters say yes after an AIDS-era campaign	Law & trade	1996–2015	2368	1420	200	32	Cannabis	verified
-uruguay	2013 · Uruguay · D / Uruguay legalizes adult use / World first: grow, join a club or buy	Law & trade	1996–2015	2592	1460	200	32	Cannabis	verified
+uruguay	2013 · Uruguay · D / Uruguay legalizes adult use / Modern world’s first: grow, join a club or buy	Law & trade	1996–2015	2592	1460	200	32	Cannabis	verified
 us_law	2018 · US · D / US law redefines hemp / Limits delta-9 THC to 0.3%. Leaves out THCA / 11	Law & trade	2016–26	2888	1420	200	32	Cannabis	verified
 vaping_products_2019	2019 · US · D / Vape oil lung injuries / Tied to vitamin E acetate, added to THC vapes	Law & trade	2016–26	2888	1460	200	32	Cannabis	verified
 canada	2018 · Canada · D / Canada legalizes adult use / October 2018. Edibles a year later	Law & trade	2016–26	2912	1500	200	32	Cannabis	verified

@@ -86,8 +86,8 @@ class PosterTests(TestCase):
         # A change to the main poster reaches both posters, with one command.
         cards = self.copy / 'data' / 'entries.tsv'
         old = cards.read_text(encoding='utf-8')
-        self.assertIn('\tSeeds at settlements\t', old)
-        cards.write_text(old.replace('\tSeeds at settlements\t', '\tSeeds at old sites\t'), encoding='utf-8')
+        self.assertIn('\tSeeds uncovered at settlements\t', old)
+        cards.write_text(old.replace('\tSeeds uncovered at settlements\t', '\tSeeds at old sites\t'), encoding='utf-8')
         self.make('make')
         for poster in (self.copy / 'build' / 'cannabis-through-time.pdf', self.pdf):
             self.assertIn('Seeds at old sites', printed(poster), poster)
