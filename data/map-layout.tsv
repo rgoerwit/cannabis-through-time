@@ -24,7 +24,7 @@ geneva	2	1		Cannabis enters drug treaty	Geneva	Egypt puts hashish on the agenda	
 us_law	0	0		US law redefines hemp	US	Limits delta-9 THC to 0.3%. Leaves out THCA	US	US redefines hemp
 germany	2	1		Germany eases its law		Adults may possess and grow limited amounts	Germany	
 uruguay	1	0.8		Uruguay legalizes adult use		Modern world’s first: grow, join a club or buy	Uruguay	Uruguay legalizes
-tax_act	1	0.2		US Marihuana Tax Act	US	$1 an ounce if registered, $100 if not. Dealing stalls	US	US Tax Act
+tax_act	1	0.2		US Marihuana Tax Act	US	Steep tax acts like a ban. Hemp fiber and seed oil exempt	US	US Tax Act
 thc				THC structure published		By chemists Gaoni and Mechoulam. The main intoxicant	Gaoni and Mechoulam	THC structure
 skunk1	3	0	yes					Skunk #1 hybrid
 pangenome	1	0.8		193 genomes compared		Diverse plants, but little variety in THC genes	-	
@@ -54,7 +54,7 @@ hemp_hearts	1	0.1		West rediscovers hempseed	Canada, US	Hulled “hemp hearts.�
 eu_hemp_area	0	0.5			EU	EU figures: 33,020 hectares, up 60% since 2015	EU figures	
 us_hemp_crop	1	1		Fiber leads US hemp acres	US	USDA: 21,693 acres for fiber, 16,880 for flower	USDA	
 strain_names	1	0		Same name, different plant	US	Of 30 store strains, most had a DNA mismatch	-	
-auto_gene	0	1		An autoflowering gene found		It lets plants bloom without waiting for long nights	-	
+auto_gene	0	1		Second route to autoflowering	Canada, Ireland	FINOLA and drug autoflowers differ. Ruderalis link unproven	-	
 italian_hemp	0					Farm strains like Carmagnola feed modern breeding	-	
 kentucky_hemp	2				US	Bred from Chinese hemp, now extinct		
 kompolti	0	0.2				By Hungary’s GATE institute: rope and technical fabric	GATE institute	
@@ -95,7 +95,7 @@ paraquat_scare	0	0.6			Mexico, US	US-backed weedkiller on Mexican crops reaches 
 gallup_support					US	Gallup poll: 12% in favor in 1969, 64% in 2025	Gallup	
 hyperemesis	0	0		Vomiting syndrome described		Doctors see it in some heavy, long-term users	Doctors	
 federal_research_farm	2	0.8			Mississippi	University of Mississippi, sole legal source 50+ years	University of Mississippi	
-vaping_products_2019	1	0			US	Tied to vitamin E acetate, added to THC vapes	-	
+vaping_products_2019	1	0		Tainted vapes, lung injuries	US	Linked to vitamin E acetate in some illicit THC vapes	-	
 canada	2	0.1				October 2018. Edibles a year later	Canada	
 naval_hemp	2	0.9		Hemp rigs the navies	Britain, Russia	Russia sold Britain nearly all its hemp, 1767–82	Britain	
 new_spain	1	0.2		Spain orders hemp sown		A settler said he was already growing it	Spain	
@@ -124,9 +124,9 @@ hooke_bangue	1	0.6				Scientist Hooke: cannabis users laugh, sing, forget	Hooke
 arad_altar	1	0.3		Cannabis found on altar	Judah	Perhaps for ecstasy. Frankincense on a second altar	-	
 herodotus_hemp	1	0.8			Thrace, Scythia	Greek historian reports hemp cloth and vapor baths	Greek historian	
 african_pipes	1	0.4		Cannabis pipes found in cave	Lalibela, Ethiopia	Residue in two water-pipe bowls: early African smoking	water-pipe bowls	
-wartime_hemp	0	0.45			US	Jute and abaca imports stop, so Washington pays	Washington	
+wartime_hemp	0	0.45			US	Rope fiber imports cut off, so US pays for a hemp crop	US	
 single_convention	2	0.9			-	Medicine and science only. Fiber hemp is exempt	UN	
-us_schedule_one	0	0		US puts it in Schedule I	US	Strictest drug list, with heroin and LSD	US	
+us_schedule_one	0	0		US makes cannabis Schedule I	US	Strictest drug list, with heroin and LSD	US	
 us_schedule_three	0	1			US	Medical products leave the strictest list. The rest stay	US	
 blueberry	0	0						
 jack_herer	2	0.75						
