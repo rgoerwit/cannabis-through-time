@@ -175,7 +175,7 @@ The drawing is 3,456 units wide at both sizes and is scaled to the paper. Becaus
 | Card height, breeding lane | 46, 40 | 32, 40 |
 | Cards per row in one cell | One, or two in bands at least 344 wide. Three in the breeding lane. | Two, or three in the breeding lane |
 | Cultivar name in print | about 9 points | about 13 points |
-| Smallest text in this proof | 4.7 points | 6.5 points |
+| Smallest text in this proof | 5.2 points | 6.5 points |
 | Lineage card height | 164 | 188 |
 
 Measurements run from the upper left. Content spans x = 54 to 3400. Time bands start at x = 304, and lanes start at y = 360, below the period bars. `rows` in `lanes.tsv` sets the rows in each lane. Card edges and routes sit on an 8-unit grid that leaves a clear channel between rows. Lineage cards are 1106 units wide, in three columns and three rows below the map. A card holds three strands with paired parents, plus one plain strand.

@@ -15,6 +15,7 @@ DATA = ROOT / 'data'
 STEM = 'cannabis-through-time'
 TITLE = 'Cannabis Through Time'
 REPOSITORY_URL = 'https://github.com/rgoerwit/cannabis-through-time'
+LATEST_PDF_URL = f'{REPOSITORY_URL}/releases/latest/download/cannabis-through-time.pdf'  # Facility posters print this.
 
 # The same tables fill either sheet. DEFAULT_SIZE is the one released in poster/.
 # Run make SIZE=32x24 for a single build on the smaller one. See docs/reconstruction.md.
@@ -365,6 +366,22 @@ class Content:
         for key in self.layout:
             require(key in self.entries and self.entries[key]['placement'] == 'Map',
                     f'map-layout.tsv: {key} is not a map entry')
+            who, entry = self.layout[key]['who'], self.entries[key]
+            card = ' '.join((self.layout[key]['print_title'] or entry['title'], self.layout[key]['print_note'] or entry['breeder'],
+                             self.printed_place(key)))
+            require(who in ('', '-') or who in card, f'map-layout.tsv: {key} records "{who}" as its who, but the card does not print it')
+
+    def printed_place(self, key):
+        """Where it happened, for the date line. A dash in map-layout.tsv leaves it off."""
+        place = self.layout.get(key, {}).get('print_place') or self.entries[key]['region']
+        return '' if place in ('-', 'Not stated', 'International') else place
+
+    def unanswered(self):
+        """Map cards outside the breeding lane that leave out where, or who or what source, without a recorded reason."""
+        cards = [(key, self.layout.get(key, {})) for key, row in self.entries.items()
+                 if row['placement'] == 'Map' and row['lane'] != 'Breeding']
+        where = [key for key, layout in cards if not layout.get('print_place') and self.entries[key]['region'] == 'Not stated']
+        return {'where': sorted(where), 'who': sorted(key for key, layout in cards if not layout.get('who'))}
 
     def turning_points(self):
         """Numbered events above the time bands, oldest first."""

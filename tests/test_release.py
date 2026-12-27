@@ -39,8 +39,31 @@ class ReleaseCheckTests(TestCase):
         self.assertNotEqual(result.returncode, 0, result.stdout)
         self.assertIn(problem, result.stderr)
 
+    def test_who_must_be_printed_on_the_card(self):
+        self.replace('data/map-layout.tsv', 'Gallup poll: 12%', 'Poll: 12%')
+        self.assert_rejected('gallup_support records "Gallup" as its who')
+
+    def test_a_who_missing_from_the_drawing_is_caught(self):
+        content, groups = Content(), svg_groups(ROOT / 'poster' / 'cannabis-through-time.svg')
+        for node in groups['entry-gallup_support'].iter():
+            node.text = (node.text or '').replace('Gallup poll', 'Poll')
+        with self.assertRaisesRegex(SystemExit, 'gallup_support does not print its who'):
+            check_artwork(content, groups)
+
+    def test_cards_without_who_or_where_are_listed(self):
+        content = Content()
+        self.assertNotIn('gallup_support', content.unanswered()['who'])
+        content.layout['gallup_support']['who'] = ''
+        content.layout['gallup_support']['print_place'] = ''
+        content.entries['gallup_support']['region'] = 'Not stated'
+        missing = content.unanswered()
+        self.assertIn('gallup_support', missing['who'])
+        self.assertIn('gallup_support', missing['where'])
+        content.layout['gallup_support'].update(who='-', print_place='-')
+        self.assertFalse(any('gallup_support' in keys for keys in content.unanswered().values()))
+
     def test_layout_edit_stales_artwork(self):
-        self.replace('data/map-layout.tsv', 'Types diverge', 'The split')
+        self.replace('data/map-layout.tsv', 'Hemp and drug types diverge', 'The split')
         self.assert_rejected('Release inputs changed: data/map-layout.tsv')
 
     def test_caption_edit_stales_artwork(self):

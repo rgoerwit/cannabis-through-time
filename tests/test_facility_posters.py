@@ -13,7 +13,7 @@ from pypdf import PdfReader
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 
-from content import Content
+from content import LATEST_PDF_URL, Content
 from facility import Facility
 
 README = (ROOT / 'README.md').read_text(encoding='utf-8')
@@ -77,6 +77,7 @@ class PosterTests(TestCase):
         self.assertIn('Gushers', text)
         self.assertIn('Star: stocked here', text)
         self.assertNotIn(NAME, text)
+        self.assertIn(f'Main poster · {LATEST_PDF_URL}', text)
 
         # Correct the spelling, as the output suggests.
         menu.write_text(menu.read_text(encoding='utf-8').replace('Octain', 'Octane'), encoding='utf-8')
@@ -85,12 +86,14 @@ class PosterTests(TestCase):
         # A change to the main poster reaches both posters, with one command.
         cards = self.copy / 'data' / 'entries.tsv'
         old = cards.read_text(encoding='utf-8')
-        self.assertIn('\tSeeds at settlements\t', old)
-        cards.write_text(old.replace('\tSeeds at settlements\t', '\tSeeds at old sites\t'), encoding='utf-8')
+        self.assertIn('\tSeeds uncovered at settlements\t', old)
+        cards.write_text(old.replace('\tSeeds uncovered at settlements\t', '\tSeeds at old sites\t'), encoding='utf-8')
         self.make('make')
         for poster in (self.copy / 'build' / 'cannabis-through-time.pdf', self.pdf):
             self.assertIn('Seeds at old sites', printed(poster), poster)
-        self.assertNotIn('Star: stocked here', printed(self.copy / 'build' / 'cannabis-through-time.pdf'))
+        main = printed(self.copy / 'build' / 'cannabis-through-time.pdf')
+        self.assertNotIn('Star: stocked here', main)
+        self.assertNotIn(LATEST_PDF_URL, main)
 
     def test_release_and_check_cover_a_small_grower_poster(self):
         self.make(f'make facility NAME={NAME} KIND=Cultivation')
