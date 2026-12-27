@@ -2,6 +2,12 @@
 
 Add one section for each tagged release, newest first, with one to three short bullets about changes a reader can see. See [print releases](CONTRIBUTING.md#print-releases).
 
+## project-2026-12-26-r2
+
+Project release. The poster is unchanged from `project-2026-12-26`.
+
+- Updates the two GitHub actions that run the automatic checks, replacing versions built for the retiring Node.js 20.
+
 ## project-2026-12-26
 
 Project release. The poster is a working proof based on `print-2026-12-25`.
