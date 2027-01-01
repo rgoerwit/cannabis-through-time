@@ -284,7 +284,7 @@ class FacilityTests(TestCase):
     def test_only_a_misspelling_gets_a_suggestion(self):
         base = Content()
         self.assertEqual(facilities.likely('Purple Octain', base), 'Purple Octane')
-        for other in ('Chocolate Diamond Biscotti', 'Mystery Kush', 'MAC Stomper', 'Blue Zushi'):
+        for other in ('Chocolate Diamond Biscotti', 'Mystery Kush', 'MAC V2', 'Blue Zushi'):
             self.assertEqual(facilities.likely(other, base), '')
 
     def test_plants_are_placed_again_only_when_the_request_changes(self):

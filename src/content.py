@@ -363,7 +363,12 @@ class Content:
                 raise SystemExit(f'Data problem: {label}: year must be a whole number, negative for BCE')
             self._check_status(row, label)
         require(self.on_map(), 'the map has no entries')
-        for key in self.layout:
+        for key, row in self.layout.items():
+            kept = self.entries.get(key, {})
+            if kept.get('placement') == 'Register' and kept['box'] == 'Cultivar':  # Used if a facility poster adds the plant.
+                require({name for name, value in row.items() if value} == {'id', 'print_note'},
+                        f'map-layout.tsv: {key} is off the map, so its row can hold only a print_note')
+                continue
             require(key in self.entries and self.entries[key]['placement'] == 'Map',
                     f'map-layout.tsv: {key} is not a map entry')
             who, entry = self.layout[key]['who'], self.entries[key]
