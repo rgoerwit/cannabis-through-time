@@ -74,6 +74,8 @@ pineapple_express	Pineapple Express	2	hawaiian	Hawaiian plants	Descent	Parent	Ma
 super_lemon_haze	Super Lemon Haze	1	super_silver_haze	Super Silver Haze	Descent	Parent	Map route / P4
 animal_cookies	Animal Cookies	1	gsc	Girl Scout Cookies	Descent	Parent	Map route
 tangie	Tangie	1	skunk1	Skunk #1	Descent	Parent	Map route
+original_glue	Original Glue	1	chemdog	Chemdog	Descent	Earlier ancestor	Register only
+original_glue	Original Glue	2	sour_diesel	Sour Diesel	Descent	Earlier ancestor	Register only
 gmo	GMO Cookies	1	chemdog	Chemdog	Descent	Parent	P6
 gmo	GMO Cookies	2	gsc	Girl Scout Cookies	Descent	Parent	P6
 animal_mints	Animal Mints	1	animal_cookies	Animal Cookies	Descent	Parent	Map route / P8
@@ -126,3 +128,8 @@ super_sour_diesel	Super Sour Diesel	1	super_silver_haze	Super Silver Haze	Descen
 super_sour_diesel	Super Sour Diesel	2	sour_diesel	Sour Diesel	Descent	Parent	Register only
 gushers	Gushers	1	gelato	Gelato	Descent	Parent	Register only
 gushers	Gushers	2	triangle_kush	Triangle Kush	Descent	Parent	Register only
+gorilla_zkittlez	Gorilla Zkittlez	1	original_glue	Original Glue	Descent	Parent	Register only
+gorilla_zkittlez	Gorilla Zkittlez	2	zkittlez	Zkittlez	Descent	Parent	Register only
+mac_stomper	Mac Stomper	1	mac	MAC	Descent	One parent	Register only
+mac_stomper	Mac Stomper	2	gsc	Girl Scout Cookies	Descent	Earlier ancestor	Register only
+skywalker_og	Skywalker OG	1	og_kush	OG Kush	Descent	Parent or same plant	Register only

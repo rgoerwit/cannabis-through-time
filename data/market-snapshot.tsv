@@ -9,9 +9,9 @@ observed_on	source	signal	name	cultivar_id	match	market	rank	form	detail
 2026-12	leafly_top2026	Orders	Gelato	gelato	Same name	US	8	All forms	
 2026-12	blackbear_menu	Store menu	Lemon Fresh			Minnesota		Flower	
 2026-12	blackbear_menu	Store menu	Gummibears			Minnesota		Flower	
-2026-12	blackbear_menu	Store menu	MAC Stomper	mac	Descendant	Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	MAC Stomper	mac_stomper	Same name	Minnesota		Flower	
 2026-12	blackbear_menu	Store menu	Forbidden Blueprint			Minnesota		Flower	
-2026-12	blackbear_menu	Store menu	Gorilla Zkittlez	zkittlez	Descendant	Minnesota		Flower	
+2026-12	blackbear_menu	Store menu	Gorilla Zkittlez	gorilla_zkittlez	Same name	Minnesota		Flower	
 2026-12	blackbear_menu	Store menu	Super Boof	super_boof	Same name	Minnesota		Flower	
 2026-12	blackbear_menu	Store menu	Fat Bomb			Minnesota		Flower	
 2026-12	blackbear_menu	Store menu	Gastronaut			Minnesota		Flower	
@@ -41,7 +41,7 @@ observed_on	source	signal	name	cultivar_id	match	market	rank	form	detail
 2026-12	blackbear_menu	Store menu	Grape Canyon Zkittlez	zkittlez	Descendant	Minnesota		Preroll	
 2026-12	blackbear_menu	Store menu	Gogurtz			Minnesota		Preroll	
 2026-12	blackbear_menu	Store menu	Super Sour Diesel	super_sour_diesel	Same name	Minnesota		Vape	
-2026-12	blackbear_menu	Store menu	Skywalker OG			Minnesota		Vape	
+2026-12	blackbear_menu	Store menu	Skywalker OG	skywalker_og	Same name	Minnesota		Vape	
 2026-12	blackbear_menu	Store menu	OG Kush	og_kush	Same name	Minnesota		Vape	
 2026-12	blackbear_menu	Store menu	Grand Daddy Purple	granddaddy_purple	Same name	Minnesota		Vape	
 2026-12	blackbear_menu	Store menu	Maui Wowie	maui_wowie	Same name	Minnesota		Vape	
@@ -56,7 +56,7 @@ observed_on	source	signal	name	cultivar_id	match	market	rank	form	detail
 2026-12	mnthc_menu	Store menu	Fight Club			Minnesota		Flower	
 2026-12	mnthc_menu	Store menu	Gods Breath			Minnesota		Flower	
 2026-12	mnthc_menu	Store menu	Bangkok Purple			Minnesota		Flower	
-2026-12	mnthc_menu	Store menu	MAC Stomper	mac	Descendant	Minnesota		Flower	
+2026-12	mnthc_menu	Store menu	MAC Stomper	mac_stomper	Same name	Minnesota		Flower	
 2026-12	mnthc_menu	Store menu	Blue Limeade			Minnesota		Flower	
 2026-12	mnthc_menu	Store menu	Blue Nrdz			Minnesota		Flower	
 2026-12	mnthc_menu	Store menu	Lemon Meringue			Minnesota		Flower	

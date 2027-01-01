@@ -126,3 +126,10 @@ super_silver_haze	super_sour_diesel	Descent	Reported	Parent	1	Parent	reported	Pa
 sour_diesel	super_sour_diesel	Descent	Reported	Parent	2	Parent	reported	Pages agree on the parents. The breeder and date are not settled.	leafly_super_sour_diesel,weedmaps_super_sour
 gelato	gushers	Descent	Reported	Parent	1	Parent	reported	Pages agree on the parents, naming Gelato #41. They differ on whether White Gushers is the same plant.	leafly_tk41,seedfinder_gushers,weedmaps_gushers
 triangle_kush	gushers	Descent	Reported	Parent	2	Parent	reported	Pages agree on the parents, naming Gelato #41. They differ on whether White Gushers is the same plant.	leafly_tk41,seedfinder_gushers,weedmaps_gushers
+chemdog	original_glue	Descent	Reported	Ancestor	1	Earlier ancestor	reported	Through Chem’s Sister, which Leafly calls a variation of Chemdog.	leafly_chems_sister,leafly_original_glue,seedfinder_original_glue
+sour_diesel	original_glue	Descent	Disputed	Ancestor	2	Earlier ancestor	reported	Through Chocolate Diesel, which some accounts leave out, and perhaps Sour Dubb, whose own parents are uncertain.	leafly_chocolate_diesel,leafly_sour_dubble,leafly_original_glue
+original_glue	gorilla_zkittlez	Descent	Reported	Parent	1	Parent	reported	Pages agree on the parents. No date.	leafly_gorilla_zkittlez,seedfinder_gorilla_zkittlez
+zkittlez	gorilla_zkittlez	Descent	Reported	Parent	2	Parent	reported	Pages agree on the parents. No date.	leafly_gorilla_zkittlez,seedfinder_gorilla_zkittlez
+mac	mac_stomper	Descent	Reported	Parent	1	One parent	reported	The other is Grape Stomper OG.	leafly_mac_stomper,seedfinder_mac_stomper
+gsc	mac_stomper	Descent	Reported	Ancestor	2	Earlier ancestor	reported	Through Alien Cookies and MAC.	leafly_alien_cookies,leafly_mac,leafly_mac_stomper
+og_kush	skywalker_og	Descent	Reported	Parent	1	Parent or same plant	reported	Every account includes OG Kush. One makes Skywalker OG a cut of it and not a cross.	leafly_skywalker_og,weedmaps_skywalker_og,seedfinder_skywalker_og

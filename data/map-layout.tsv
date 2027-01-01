@@ -82,7 +82,7 @@ finola						By Callaway and Laakkonen. Flowers in any day length	Callaway and La
 cloning	0	0		Cloning narrows the pool	-	Identical plants share the same weaknesses	-	
 lushi_sowing	0	0.9				Compendium Lüshi Chunqiu: timing gives tall plants	Lüshi Chunqiu	
 qimin_males	0	0		Male hemp removal described		Farm manual Qimin Yaoshu: too early, and no seed forms	Qimin Yaoshu	
-anandakanda_ganja	1	0.7		Female hemp’s effects described		Sanskrit Ānandakanda: it intoxicates. Sexes long known	Ānandakanda	
+anandakanda_ganja	1	0.7		Female hemp’s effects described		Sanskrit Ānandakanda calls female hemp intoxicating	Ānandakanda	
 cairo_uproots	2	0.9				Historian al-Maqrizi: an emir has many users’ teeth pulled	al-Maqrizi	
 henry_hemp_act	0	0.1		Henry VIII orders flax or hemp		A quarter acre per 60 tilled. For linen, not the navy	Henry VIII	
 safavid_ban	1	0.2		Iran’s shah bans cannabis		Shah Tahmasp shuts houses serving it. The ban fails	Shah Tahmasp	
@@ -156,3 +156,4 @@ autoflower_hemp	1	0			US	Flowers by age. Five firms’ seed shares a gene region
 sherbert	5	0.5						
 maui_wowie	6	0						
 hawaiian	6	0.6				Grown from imported seed?		
+biscotti						Gelato × disputed parent		

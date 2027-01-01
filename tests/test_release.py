@@ -43,6 +43,10 @@ class ReleaseCheckTests(TestCase):
         self.replace('data/map-layout.tsv', 'Hemp papermaking described', 'How to make hemp paper')
         self.assert_rejected('hemp_paper_recipe is titled "How to make hemp paper"')
 
+    def test_a_plant_off_the_map_keeps_only_a_note(self):
+        self.replace('data/map-layout.tsv', 'biscotti\t\t', 'biscotti\t2\t')
+        self.assert_rejected('biscotti is off the map, so its row can hold only a print_note')
+
     def test_who_must_be_printed_on_the_card(self):
         self.replace('data/map-layout.tsv', 'Gallup poll: 12%', 'Poll: 12%')
         self.assert_rejected('gallup_support records "Gallup" as its who')
