@@ -2,6 +2,13 @@
 
 Add one section for each tagged release, newest first, with one to three short bullets about changes a reader can see. See [print releases](CONTRIBUTING.md#print-releases).
 
+## print-2027-01-01
+
+Eighth print edition, 48 × 32 inches.
+
+- Titles six cards as historical events, such as “Hemp papermaking described” and “Store strain names tested”.
+- Says that the Sanskrit Ānandakanda calls female hemp intoxicating, and that Cap Junky is a joint cross by the breeders Seed Junky and Capulator.
+
 ## print-2026-12-27-r3
 
 Seventh print edition, 48 × 32 inches.
